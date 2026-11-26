@@ -1,1065 +1,986 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Muenchner Kulturkurator//Woche 2026//DE
+PRODID:-//Muenchner Kulturtipps//DE
 CALSCALE:GREGORIAN
-METHOD:PUBLISH
-X-WR-CALNAME:Münchner Kultur 19.-25.11.2026
+X-WR-CALNAME:Münchner Kulturtipps
+X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VTIMEZONE
 TZID:Europe/Berlin
-X-LIC-LOCATION:Europe/Berlin
 BEGIN:DAYLIGHT
 TZOFFSETFROM:+0100
 TZOFFSETTO:+0200
 TZNAME:CEST
-DTSTART:19960331T020000
+DTSTART:19700329T020000
 RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
 END:DAYLIGHT
 BEGIN:STANDARD
 TZOFFSETFROM:+0200
 TZOFFSETTO:+0100
 TZNAME:CET
-DTSTART:19961027T030000
+DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:5dca2e3f-4359-5f2e-9994-f692a5724685@muc-kultur
-DTSTAMP:20261119T072349Z
-DTSTART;TZID=Europe/Berlin:20261119T170000
-DTEND;TZID=Europe/Berlin:20261119T180000
-SUMMARY:Rachel Salamanders Archiv – Kurator*innenführung
-LOCATION:Monacensia im Hildebrandhaus\, Maria-Theresia-Straße 23\, 81675 M
- ünchen\, Deutschland
-DESCRIPTION:Kuratorisch geleitete Tour durch Rachel Salamanders einzigartig
- es Archiv jüdischen Literaturlebens.\nPreis: Eintritt frei\, Anmeldung\nT
- icket-/Anmeldestatus: Anmeldeplätze trotz Recherche nicht feststellbar\nG
- eprüfter Buchungsweg: Offizielle Veranstaltungsseite und angegebener E-Ma
- il-Anmeldeweg bzw. Webshop geprüft\; eine verbindliche Echtzeit-Auskunft 
- über freie Pflichtanmeldeplätze ist nicht verfügbar.\nHinweis: Anmeldun
- g per monacensia.programm@muenchen.de.\nVeranstaltungslink: https://www.mu
- enchner-stadtbibliothek.de/veranstaltungen/details/literatur-haltung-rache
- l-salamanders-archiv-45440
-URL:https://www.muenchner-stadtbibliothek.de/veranstaltungen/details/litera
- tur-haltung-rachel-salamanders-archiv-45440
-STATUS:CONFIRMED
+UID:e32e9e52-9509-5bf0-97bd-f6a52d95c7f9@muc-cal
+DTSTAMP:20261126T075351Z
+DTSTART;TZID=Europe/Berlin:20261126T170000
+DTEND;TZID=Europe/Berlin:20261126T190000
+SUMMARY:Hildebrandhaus – Geschichte einer Künstler*innenvilla
+LOCATION:Monacensia
+DESCRIPTION:Architektur und wechselvolle Geschichte eines Künstlerhauses.\
+ nEintritt frei\nAnmeldeplätze trotz Recherche nicht feststellbar\nE-Mail-
+ Anmeldung laut Veranstalter\; Platzbestand nicht öffentlich\nhttps://www.
+ muenchner-stadtbibliothek.de/veranstaltungen/details/das-hildebrandhaus-ge
+ schichte-einer-kuenstlerinnenvilla-45956
+URL:https://www.muenchner-stadtbibliothek.de/veranstaltungen/details/das-hi
+ ldebrandhaus-geschichte-einer-kuenstlerinnenvilla-45956
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Rachel Salamanders Archiv – Kurator*innenführung
 TRIGGER:-P1D
+DESCRIPTION:Erinnerung: Hildebrandhaus – Geschichte einer Künstler*innen
+ villa
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Rachel Salamanders Archiv – Kurator*innenführung
 TRIGGER:-PT2H
+DESCRIPTION:Erinnerung: Hildebrandhaus – Geschichte einer Künstler*innen
+ villa
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:55bbbe43-ba4a-548a-9659-86f085fc4a26@muc-kultur
-DTSTAMP:20261119T072349Z
-DTSTART;TZID=Europe/Berlin:20261119T183000
-DTEND;TZID=Europe/Berlin:20261119T193000
-SUMMARY:Steina: Playback – Ausstellungsführung
-LOCATION:Haus der Kunst\, Prinzregentenstraße 1\, 80538 München\, Deutsch
- land
-DESCRIPTION:Pionierin der Videokunst übersetzt Töne in bewegte Bilder\; F
- ührung über die Klang-Bild-Praxis.\nPreis: 5 € zzgl. Museumseintritt\n
- Ticket-/Anmeldestatus: Ticketverfügbarkeit trotz Recherche nicht feststel
- lbar\nGeprüfter Buchungsweg: Offizielle Veranstaltungsdetailseite und ang
- egebener autorisierter Ticket- oder Buchungslink geprüft\; ein aktueller\
- , tatsächlich buchbarer Platzbestand wurde nicht nachweisbar angezeigt (t
- eils dynamischer Shop).\nHinweis: Ticket: hdk-shop.gomus.de\; Gruppengrö
- ße höchstens 25.\nVeranstaltungslink: https://www.hausderkunst.de/en/eve
- nts/ausstellungsf%C3%BChrung-zu-steina-playback-325253
-URL:https://www.hausderkunst.de/en/events/ausstellungsf%C3%BChrung-zu-stein
- a-playback-325253
-STATUS:CONFIRMED
+UID:7d70ddee-6442-5cb6-abdc-b363652a97fc@muc-cal
+DTSTAMP:20261126T075351Z
+DTSTART;TZID=Europe/Berlin:20261126T180000
+DTEND;TZID=Europe/Berlin:20261126T190000
+SUMMARY:Emancipation of Wonder
+LOCATION:Staatliches Museum Ägyptischer Kunst
+DESCRIPTION:Künstlerisch verfremdete Museumsführung ausgehend von kindlic
+ hen Sichtweisen.\n10–15 €\nTicketverfügbarkeit trotz Recherche nicht 
+ feststellbar\nVeranstalter und verlinkter Ticketshop geprüft\; kein ausle
+ sbarer Platzbestand\nhttps://www.jointadventures.net/access-to-dance/navar
+ idas-deutinger
+URL:https://www.jointadventures.net/access-to-dance/navaridas-deutinger
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Steina: Playback – Ausstellungsführung
 TRIGGER:-P1D
+DESCRIPTION:Erinnerung: Emancipation of Wonder
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Steina: Playback – Ausstellungsführung
 TRIGGER:-PT2H
+DESCRIPTION:Erinnerung: Emancipation of Wonder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:352ab0e4-2611-5812-ae2e-01ed499e80aa@muc-kultur
-DTSTAMP:20261119T072349Z
-DTSTART;TZID=Europe/Berlin:20261119T190000
-DTEND;TZID=Europe/Berlin:20261119T204500
-SUMMARY:Ein Abend für Christa Reinig
-LOCATION:Monacensia im Hildebrandhaus\, Maria-Theresia-Straße 23\, 81675 M
- ünchen\, Deutschland
-DESCRIPTION:Kollektives Lesen\, persönliche Textwahl und queere Literaturg
- eschichte zum 100. Geburtstag.\nPreis: Eintritt frei\, Anmeldung\nTicket-/
- Anmeldestatus: Anmeldeplätze trotz Recherche nicht feststellbar\nGeprüft
- er Buchungsweg: Offizielle Veranstaltungsseite und angegebener E-Mail-Anme
- ldeweg bzw. Webshop geprüft\; eine verbindliche Echtzeit-Auskunft über f
- reie Pflichtanmeldeplätze ist nicht verfügbar.\nHinweis: Anmeldung per m
- onacensia.programm@muenchen.de.\nVeranstaltungslink: https://www.muenchner
- -stadtbibliothek.de/veranstaltungen/details/ein-abend-fuer-christa-reinig-
- 45220
-URL:https://www.muenchner-stadtbibliothek.de/veranstaltungen/details/ein-ab
- end-fuer-christa-reinig-45220
-STATUS:CONFIRMED
+UID:2f13d1ed-b88d-5acd-846c-425469c9aef3@muc-cal
+DTSTAMP:20261126T075351Z
+DTSTART;TZID=Europe/Berlin:20261126T181500
+DTEND;TZID=Europe/Berlin:20261126T183500
+SUMMARY:Venera Kazarova – JULA Performance
+LOCATION:Einstein Kultur\, Halle 03
+DESCRIPTION:Kurze Performance über Verletzlichkeit im Rahmen der Videokuns
+ t-Ausstellung.\nEintritt frei\nEintritt frei\; keine Pflichtanmeldung ausg
+ ewiesen\nOffizielle Ausstellungsseite\, kein Pflichtanmeldehinweis\nhttps:
+ //www.einsteinkultur.de/event/videokunst-ausstellung-jula/
+URL:https://www.einsteinkultur.de/event/videokunst-ausstellung-jula/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Ein Abend für Christa Reinig
 TRIGGER:-P1D
+DESCRIPTION:Erinnerung: Venera Kazarova – JULA Performance
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Ein Abend für Christa Reinig
 TRIGGER:-PT2H
+DESCRIPTION:Erinnerung: Venera Kazarova – JULA Performance
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:97bf89cb-278f-59ff-9e88-b4d86371388b@muc-kultur
-DTSTAMP:20261119T072349Z
-DTSTART;TZID=Europe/Berlin:20261119T190000
-DTEND;TZID=Europe/Berlin:20261119T203000
-SUMMARY:Markus Gabriel – Die radikale Freiheit der Kunst
-LOCATION:Museum Fünf Kontinente\, Maximilianstraße 42\, 80538 München\, 
- Deutschland
-DESCRIPTION:Der Philosoph diskutiert die Freiheit der Kunst und ihre politi
- schen Grenzen zur Bücherschau.\nPreis: 20 € / 15 € ermäßigt\nTicket
- -/Anmeldestatus: Ticketverfügbarkeit trotz Recherche nicht feststellbar\n
- Geprüfter Buchungsweg: Offizielle Veranstaltungsdetailseite und angegeben
- er autorisierter Ticket- oder Buchungslink geprüft\; ein aktueller\, tats
- ächlich buchbarer Platzbestand wurde nicht nachweisbar angezeigt (teils d
- ynamischer Shop).\nEndzeit geschätzt.\nVeranstaltungslink: https://www.mu
- seum-fuenf-kontinente.de/programm/kalender/2026/november/muenchner-buecher
- schau-markus-gabriel-radikale-freiheit-kunst
-URL:https://www.museum-fuenf-kontinente.de/programm/kalender/2026/november/
- muenchner-buecherschau-markus-gabriel-radikale-freiheit-kunst
-STATUS:CONFIRMED
+UID:eff164ce-b543-5124-a819-07ea1de1c1ee@muc-cal
+DTSTAMP:20261126T075351Z
+DTSTART;TZID=Europe/Berlin:20261126T183000
+DTEND;TZID=Europe/Berlin:20261126T203000
+SUMMARY:Rechte Gewalt und Antiziganismus
+LOCATION:NS-Dokumentationszentrum
+DESCRIPTION:Historische Forschung und Diskussion über Gewalt gegen Sinti u
+ nd Roma.\nEintritt frei\nEintritt frei\; keine Pflichtanmeldung ausgewiese
+ n\nVeranstalterseite\, freier Eintritt\nhttps://www.nsdoku.de/programm/akt
+ uell/detailseite/rechte-gewalt-und-antiziganismus-2739\nEndzeit geschätzt
+ .
+URL:https://www.nsdoku.de/programm/aktuell/detailseite/rechte-gewalt-und-an
+ tiziganismus-2739
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Markus Gabriel – Die radikale Freiheit der Kunst
 TRIGGER:-P1D
+DESCRIPTION:Erinnerung: Rechte Gewalt und Antiziganismus
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Markus Gabriel – Die radikale Freiheit der Kunst
 TRIGGER:-PT2H
+DESCRIPTION:Erinnerung: Rechte Gewalt und Antiziganismus
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:05478c42-77cd-59b0-90a1-89cb50702683@muc-kultur
-DTSTAMP:20261119T072349Z
-DTSTART;TZID=Europe/Berlin:20261119T190000
-DTEND;TZID=Europe/Berlin:20261119T204500
-SUMMARY:Odeon: Zwischen den Zeilen – Neudauer und Schostakowitsch
-LOCATION:Allerheiligen-Hofkirche\, Residenzstraße 1\, 80333 München\, Deu
- tschland
-DESCRIPTION:Exzellente Kammermusik im historisch und dramaturgisch kuratier
- ten Rahmen mit Schostakowitsch.\nPreis: 35–62 €\nTicket-/Anmeldestatus
- : Ticketverfügbarkeit trotz Recherche nicht feststellbar\nGeprüfter Buch
- ungsweg: Offizielle Veranstaltungsdetailseite und angegebener autorisierte
- r Ticket- oder Buchungslink geprüft\; ein aktueller\, tatsächlich buchba
- rer Platzbestand wurde nicht nachweisbar angezeigt (teils dynamischer Shop
- ).\nEndzeit geschätzt.\nVeranstaltungslink: https://hmtm.de/veranstaltung
- en/odeon-konzert-zwischen-den-zeilen/
-URL:https://hmtm.de/veranstaltungen/odeon-konzert-zwischen-den-zeilen/
-STATUS:CONFIRMED
+UID:266d1de3-ffdc-565f-8548-c6b0c671e852@muc-cal
+DTSTAMP:20261126T075351Z
+DTSTART;TZID=Europe/Berlin:20261126T190000
+DTEND;TZID=Europe/Berlin:20261126T210000
+SUMMARY:Poetik-Salon: Zukünfte der Kunst
+LOCATION:Monacensia
+DESCRIPTION:Kathrin Röggla und Steffen Martus über Kunst\, Industrie\, KI
+  und Imagination.\nEintritt frei\nEintritt frei\; keine Pflichtanmeldung a
+ usgewiesen\nOffizielle Veranstaltungsseite\nhttps://www.muenchner-stadtbib
+ liothek.de/veranstaltungen/details/zukuenfte-der-kunst-zwischen-industrie-
+ und-imagination-45226
+URL:https://www.muenchner-stadtbibliothek.de/veranstaltungen/details/zukuen
+ fte-der-kunst-zwischen-industrie-und-imagination-45226
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Odeon: Zwischen den Zeilen – Neudauer und Schosta
- kowitsch
 TRIGGER:-P1D
+DESCRIPTION:Erinnerung: Poetik-Salon: Zukünfte der Kunst
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Odeon: Zwischen den Zeilen – Neudauer und Schosta
- kowitsch
 TRIGGER:-PT2H
+DESCRIPTION:Erinnerung: Poetik-Salon: Zukünfte der Kunst
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:efd121d7-6290-56b3-b845-f2e21270e744@muc-kultur
-DTSTAMP:20261119T072349Z
-DTSTART;TZID=Europe/Berlin:20261119T190000
-DTEND;TZID=Europe/Berlin:20261119T203000
-SUMMARY:Zeitzeugengespräch: 85 Jahre Deportation nach Kaunas
-LOCATION:NS-Dokumentationszentrum\, Max-Mannheimer-Platz 1\, 80333 München
- \, Deutschland
-DESCRIPTION:Charlotte Knobloch und Ernst Grube erinnern an den 20.11.1941\;
-  historisch besonders gewichtige Zeitzeugenschaft.\nPreis: Eintritt frei\n
- Ticket-/Anmeldestatus: Eintritt frei\; keine Ticket- oder Pflichtanmeldung
-  ausgewiesen\nGeprüfter Buchungsweg: Offizielle Veranstaltungsseite best
- ätigt freien Eintritt bzw. nennt keine Anmeldepflicht.\nEndzeit geschätz
- t.\nVeranstaltungslink: https://www.nsdoku.de/programm/aktuell/detailseite
- /die-erste-deportation-von-juedinnen-und-juden-nach-kaunas-vor-85-jahren-2
- 716
-URL:https://www.nsdoku.de/programm/aktuell/detailseite/die-erste-deportatio
- n-von-juedinnen-und-juden-nach-kaunas-vor-85-jahren-2716
-STATUS:CONFIRMED
+UID:f58f8782-7545-5d86-8caa-90960e0a72b8@muc-cal
+DTSTAMP:20261126T075351Z
+DTSTART;TZID=Europe/Berlin:20261126T190000
+DTEND;TZID=Europe/Berlin:20261126T210000
+SUMMARY:Wenn ich deine Worte lese\, finde ich den Weg zurück nach Hause
+LOCATION:Habibi Kiosk
+DESCRIPTION:Literarische Auseinandersetzung mit Exil und Briefen\, u.a. Nin
+ o Haratischwili.\nEintritt frei\nEintritt frei\; keine Pflichtanmeldung au
+ sgewiesen\nOffizielle Veranstaltungsseite\nhttps://www.muenchner-kammerspi
+ ele.de/de/programm/53961-wenn-ich-deine-worte-lese-finde-ich-den-weg-zuruc
+ k-nach-hause\nEndzeit geschätzt.
+URL:https://www.muenchner-kammerspiele.de/de/programm/53961-wenn-ich-deine-
+ worte-lese-finde-ich-den-weg-zuruck-nach-hause
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Zeitzeugengespräch: 85 Jahre Deportation nach Kaun
- as
 TRIGGER:-P1D
+DESCRIPTION:Erinnerung: Wenn ich deine Worte lese\, finde ich den Weg zurü
+ ck nach Hause
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Zeitzeugengespräch: 85 Jahre Deportation nach Kaun
- as
 TRIGGER:-PT2H
+DESCRIPTION:Erinnerung: Wenn ich deine Worte lese\, finde ich den Weg zurü
+ ck nach Hause
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:794abafd-bac9-530d-aa18-c97c4934a85e@muc-kultur
-DTSTAMP:20261119T072349Z
-DTSTART;TZID=Europe/Berlin:20261119T200000
-DTEND;TZID=Europe/Berlin:20261119T211000
-SUMMARY:Mein kleines Prachttier – Leonie Böhm
-LOCATION:Münchner Kammerspiele (Schauspielhaus)\, Maximilianstraße 26-28\
- , 80539 München\, Deutschland
-DESCRIPTION:Unbequeme\, formal zugespitzte Romanadaption von Lucas Rijnevel
- d über Missbrauch und Macht.\nPreis: ab 18 €\nTicket-/Anmeldestatus: Ti
- cketverfügbarkeit trotz Recherche nicht feststellbar\nGeprüfter Buchungs
- weg: Offizielle Veranstaltungsdetailseite und angegebener autorisierter Ti
- cket- oder Buchungslink geprüft\; ein aktueller\, tatsächlich buchbarer 
- Platzbestand wurde nicht nachweisbar angezeigt (teils dynamischer Shop).\n
- Veranstaltungslink: https://www.muenchner-kammerspiele.de/de/programm/4287
- 1-mein-kleines-prachttier
-URL:https://www.muenchner-kammerspiele.de/de/programm/42871-mein-kleines-pr
- achttier
-STATUS:CONFIRMED
+UID:873ea6af-9687-565c-ac4f-140c475ff16a@muc-cal
+DTSTAMP:20261126T075351Z
+DTSTART;TZID=Europe/Berlin:20261126T193000
+DTEND;TZID=Europe/Berlin:20261126T203000
+SUMMARY:Ten Thousand Hours – Gravity & Other Myths
+LOCATION:Tollwood\, Grand Chapiteau
+DESCRIPTION:Zeitgenössischer Zirkus macht Übung und kollektive Körperarb
+ eit zum Gegenstand.\n39–59 €\nTicketverfügbarkeit trotz Recherche nic
+ ht feststellbar\nOffizielle Terminliste und München Ticket\; widersprüch
+ liche Momentaufnahmen\, kein gesicherter Platzbestand\nhttps://www.tollwoo
+ d.de/veranstaltungen/2026/ten-thousand-hours/
+URL:https://www.tollwood.de/veranstaltungen/2026/ten-thousand-hours/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Mein kleines Prachttier – Leonie Böhm
 TRIGGER:-P1D
+DESCRIPTION:Erinnerung: Ten Thousand Hours – Gravity & Other Myths
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Mein kleines Prachttier – Leonie Böhm
 TRIGGER:-PT2H
+DESCRIPTION:Erinnerung: Ten Thousand Hours – Gravity & Other Myths
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:2bd26f9b-8e15-5d53-9fc6-0ffc620c1dc5@muc-kultur
-DTSTAMP:20261119T072349Z
-DTSTART;TZID=Europe/Berlin:20261120T160000
-DTEND;TZID=Europe/Berlin:20261120T190000
-SUMMARY:Campus #31: Über Rechtsextremismus sprechen (Tag 1)
-LOCATION:Münchner Kammerspiele (Schauspielhaus)\, Maximilianstraße 26-28\
- , 80539 München\, Deutschland
-DESCRIPTION:Workshop über Rechtsextremismus und Erinnerung mit ästhetisch
- en Theatermethoden.\nPreis: Eintritt frei\, Anmeldung\nTicket-/Anmeldestat
- us: Anmeldeplätze trotz Recherche nicht feststellbar\nGeprüfter Buchungs
- weg: Offizielle Veranstaltungsseite und angegebener E-Mail-Anmeldeweg bzw.
-  Webshop geprüft\; eine verbindliche Echtzeit-Auskunft über freie Pflich
- tanmeldeplätze ist nicht verfügbar.\nHinweis: Teilnahme nur für Persone
- n bis 30 Jahre\; Anmeldung mitmachen@kammerspiele.de.\nVeranstaltungslink:
-  https://www.muenchner-kammerspiele.de/de/programm/54175-campus-31-uber-re
- chtsextremismus-sprechen
-URL:https://www.muenchner-kammerspiele.de/de/programm/54175-campus-31-uber-
- rechtsextremismus-sprechen
-STATUS:CONFIRMED
+UID:fd64b6fa-34b8-50c3-9866-5b024572cf00@muc-cal
+DTSTAMP:20261126T075351Z
+DTSTART;TZID=Europe/Berlin:20261126T200000
+DTEND;TZID=Europe/Berlin:20261126T213000
+SUMMARY:Salon Luitpold: Otfried Höffe – Die hohe Kunst der Gelassenheit
+LOCATION:Café Luitpold
+DESCRIPTION:Philosophie des guten Lebens von Seneca bis Nietzsche\; aktuell
+ e Shop-Uhrzeit 20 Uhr.\n6–52 €\nTicketverfügbarkeit trotz Recherche n
+ icht feststellbar\nOffizieller Produktshop\; Variantenbestand nicht nachwe
+ isbar\nhttps://www.cafe-luitpold.de/produkt/salon-luitpold-die-hohe-kunst-
+ der-gelassenheit-mit-otfried-hoeffe-moderation-stephan-j-meier-26-11-2026-
+ 20-uhr/\nEndzeit geschätzt.
+URL:https://www.cafe-luitpold.de/produkt/salon-luitpold-die-hohe-kunst-der-
+ gelassenheit-mit-otfried-hoeffe-moderation-stephan-j-meier-26-11-2026-20-u
+ hr/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Campus #31: Über Rechtsextremismus sprechen (Tag 1
- )
 TRIGGER:-P1D
+DESCRIPTION:Erinnerung: Salon Luitpold: Otfried Höffe – Die hohe Kunst d
+ er Gelassenheit
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Campus #31: Über Rechtsextremismus sprechen (Tag 1
- )
 TRIGGER:-PT2H
+DESCRIPTION:Erinnerung: Salon Luitpold: Otfried Höffe – Die hohe Kunst d
+ er Gelassenheit
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:5b994c05-34e1-5d7e-87cc-3495ae1046dd@muc-kultur
-DTSTAMP:20261119T072349Z
-DTSTART;TZID=Europe/Berlin:20261120T161500
-DTEND;TZID=Europe/Berlin:20261120T171500
-SUMMARY:Shifting the Silence – Kunstführung
-LOCATION:Lenbachhaus\, Luisenstraße 33\, 80333 München\, Deutschland
-DESCRIPTION:Kuratierte Führung durch eine anspruchsvolle Schau zu Bild\, S
- ichtbarkeit und Stille.\nPreis: 5 € zzgl. Museumseintritt\nTicket-/Anmel
- destatus: Ticketverfügbarkeit trotz Recherche nicht feststellbar\nGeprüf
- ter Buchungsweg: Offizielle Veranstaltungsdetailseite und angegebener auto
- risierter Ticket- oder Buchungslink geprüft\; ein aktueller\, tatsächlic
- h buchbarer Platzbestand wurde nicht nachweisbar angezeigt (teils dynamisc
- her Shop).\nVeranstaltungslink: https://www.lenbachhaus.de/en/visit/whats-
- on/date/fuehrung-durch-die-ausstellung-19061
-URL:https://www.lenbachhaus.de/en/visit/whats-on/date/fuehrung-durch-die-au
- sstellung-19061
-STATUS:CONFIRMED
+UID:216b2055-1bc8-5600-89f3-59e2634818e1@muc-cal
+DTSTAMP:20261126T075351Z
+DTSTART;TZID=Europe/Berlin:20261126T200000
+DTEND;TZID=Europe/Berlin:20261126T210000
+SUMMARY:How to build a monster? – Premiere
+LOCATION:schwere reiter
+DESCRIPTION:Choreografische Grenzverschiebung zwischen Mensch\, Tier und Ma
+ schine mit digitalen Medien.\n10–30 €\nTicketverfügbarkeit trotz Rech
+ erche nicht feststellbar\nVeranstalter und Ticketlink\; kein bestätigter 
+ Platzbestand\nhttps://schwerereiter.de/?tribe_events=side-kicks-alexandra-
+ rauh-stephanie-felber-how-to-build-a-monster-premiere
+URL:https://schwerereiter.de/?tribe_events=side-kicks-alexandra-rauh-stepha
+ nie-felber-how-to-build-a-monster-premiere
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Shifting the Silence – Kunstführung
 TRIGGER:-P1D
+DESCRIPTION:Erinnerung: How to build a monster? – Premiere
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Shifting the Silence – Kunstführung
 TRIGGER:-PT2H
+DESCRIPTION:Erinnerung: How to build a monster? – Premiere
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:a25a108d-b3c6-528d-b4f0-03915784e993@muc-kultur
-DTSTAMP:20261119T072349Z
-DTSTART;TZID=Europe/Berlin:20261120T170000
-DTEND;TZID=Europe/Berlin:20261120T183000
-SUMMARY:Alexandra Stanić – Ausländergöre
-LOCATION:Museum Fünf Kontinente\, Maximilianstraße 42\, 80538 München\, 
- Deutschland
-DESCRIPTION:Eine pointierte Stimme über Migration\, Macht\, Klassismus und
-  politische Gegenwart.\nPreis: 20 € / 15 € ermäßigt\nTicket-/Anmelde
- status: Ticketverfügbarkeit trotz Recherche nicht feststellbar\nGeprüfte
- r Buchungsweg: Offizielle Veranstaltungsdetailseite und angegebener autori
- sierter Ticket- oder Buchungslink geprüft\; ein aktueller\, tatsächlich 
- buchbarer Platzbestand wurde nicht nachweisbar angezeigt (teils dynamische
- r Shop).\nEndzeit geschätzt.\nVeranstaltungslink: https://www.museum-fuen
- f-kontinente.de/programm/kalender/2026/november/muenchner-buecherschau-ale
- xandra-stanic-auslaendergoere
-URL:https://www.museum-fuenf-kontinente.de/programm/kalender/2026/november/
- muenchner-buecherschau-alexandra-stanic-auslaendergoere
-STATUS:CONFIRMED
+UID:c2b7f9f9-fa57-504f-978a-c4be51be446c@muc-cal
+DTSTAMP:20261126T075351Z
+DTSTART;TZID=Europe/Berlin:20261126T200000
+DTEND;TZID=Europe/Berlin:20261126T214500
+SUMMARY:Heimkehr\, eine Tondichtung
+LOCATION:Münchner Kammerspiele\, Schauspielhaus
+DESCRIPTION:Musiktheater mit Henze\, Bachmann\, Kertész und neuer Komposit
+ ion von Judit Varga.\nab 18 €\nTicketverfügbarkeit trotz Recherche nich
+ t feststellbar\nOffizielle Aufführungsseite\; Ticketzugriff HTTP 403\nhtt
+ ps://www.muenchner-kammerspiele.de/de/programm/51949-heimkehr\nEndzeit ges
+ chätzt.
+URL:https://www.muenchner-kammerspiele.de/de/programm/51949-heimkehr
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Alexandra Stanić – Ausländergöre
 TRIGGER:-P1D
+DESCRIPTION:Erinnerung: Heimkehr\, eine Tondichtung
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Alexandra Stanić – Ausländergöre
 TRIGGER:-PT2H
+DESCRIPTION:Erinnerung: Heimkehr\, eine Tondichtung
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:341c8708-e90a-5183-ac86-225baf1b2239@muc-kultur
-DTSTAMP:20261119T072349Z
-DTSTART;TZID=Europe/Berlin:20261120T190000
-DTEND;TZID=Europe/Berlin:20261120T210000
-SUMMARY:Fragile Typen – Männlichkeiten verlernen
-LOCATION:Habibi Kiosk der Münchner Kammerspiele\, Maximilianstraße 26-28\
- , 80539 München\, Deutschland
-DESCRIPTION:Paul Brodowsky und Fikri Anıl Altıntaş über männliche Roll
- en\, Sprachlosigkeit und Veränderung.\nPreis: Eintritt frei\nTicket-/Anme
- ldestatus: Eintritt frei\; keine Ticket- oder Pflichtanmeldung ausgewiesen
- \nGeprüfter Buchungsweg: Offizielle Veranstaltungsseite bestätigt freien
-  Eintritt bzw. nennt keine Anmeldepflicht.\nEndzeit geschätzt.\nVeranstal
- tungslink: https://www.muenchner-kammerspiele.de/de/programm/53964-fragile
- -typen
-URL:https://www.muenchner-kammerspiele.de/de/programm/53964-fragile-typen
-STATUS:CONFIRMED
+UID:67f8f82d-dcc9-5040-b16e-ddd618f69885@muc-cal
+DTSTAMP:20261126T075351Z
+DTSTART;TZID=Europe/Berlin:20261127T170000
+DTEND;TZID=Europe/Berlin:20261127T190000
+SUMMARY:Theaterworkshop zu Danton
+LOCATION:Münchner Kammerspiele
+DESCRIPTION:Praktische Theaterarbeit zur Revolution\; Aufführungsticket se
+ parat.\nEintritt frei\nAnmeldeplätze trotz Recherche nicht feststellbar\n
+ Anmeldung per E-Mail\; Platzbestand nicht öffentlich\nhttps://www.muenchn
+ er-kammerspiele.de/de/programm/54039-theaterworkshop-zu-danton
+URL:https://www.muenchner-kammerspiele.de/de/programm/54039-theaterworkshop
+ -zu-danton
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Fragile Typen – Männlichkeiten verlernen
 TRIGGER:-P1D
+DESCRIPTION:Erinnerung: Theaterworkshop zu Danton
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Fragile Typen – Männlichkeiten verlernen
 TRIGGER:-PT2H
+DESCRIPTION:Erinnerung: Theaterworkshop zu Danton
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:3b816031-7838-5ed4-b08d-16236b6da3d6@muc-kultur
-DTSTAMP:20261119T072349Z
-DTSTART;TZID=Europe/Berlin:20261120T200000
-DTEND;TZID=Europe/Berlin:20261120T213000
-SUMMARY:Brahms: Ein deutsches Requiem – Fassung Heinrich Poos (Fr)
-LOCATION:Stephanuskirche\, Nibelungenstraße 51\, 80639 München\, Deutschl
- and
-DESCRIPTION:Zwei Klaviere und Pauken legen die kontrapunktische Architektur
-  des Brahms-Requiems frei.\nPreis: ca. 18–28 €\nTicket-/Anmeldestatus:
-  Ticketverfügbarkeit trotz Recherche nicht feststellbar\nGeprüfter Buchu
- ngsweg: Offizielle Veranstaltungsdetailseite und angegebener autorisierter
-  Ticket- oder Buchungslink geprüft\; ein aktueller\, tatsächlich buchbar
- er Platzbestand wurde nicht nachweisbar angezeigt (teils dynamischer Shop)
- .\nHinweis: Ticketweg München Ticket\; Freitag unter musikalischer Leitun
- g von Studierenden der HMTM.\nEndzeit geschätzt.\nVeranstaltungslink: htt
- ps://www.muenchenticket.de/event/johannes-brahms-ein-deutsches-requiem-398
- 17/
-URL:https://www.muenchenticket.de/event/johannes-brahms-ein-deutsches-requi
- em-39817/
-STATUS:CONFIRMED
+UID:bea55d7a-a866-5740-adac-b0424218490c@muc-cal
+DTSTAMP:20261126T075351Z
+DTSTART;TZID=Europe/Berlin:20261127T180000
+DTEND;TZID=Europe/Berlin:20261127T190000
+SUMMARY:Emancipation of Wonder
+LOCATION:Staatliches Museum Ägyptischer Kunst
+DESCRIPTION:Künstlerisch verfremdete Museumsführung ausgehend von kindlic
+ hen Sichtweisen.\n10–15 €\nTicketverfügbarkeit trotz Recherche nicht 
+ feststellbar\nVeranstalter und verlinkter Ticketshop\; kein auslesbarer Pl
+ atzbestand\nhttps://www.jointadventures.net/access-to-dance/navaridas-deut
+ inger
+URL:https://www.jointadventures.net/access-to-dance/navaridas-deutinger
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Brahms: Ein deutsches Requiem – Fassung Heinrich 
- Poos (Fr)
 TRIGGER:-P1D
+DESCRIPTION:Erinnerung: Emancipation of Wonder
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Brahms: Ein deutsches Requiem – Fassung Heinrich 
- Poos (Fr)
 TRIGGER:-PT2H
+DESCRIPTION:Erinnerung: Emancipation of Wonder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:2a16d565-2931-5541-9b2f-30a60d64eeda@muc-kultur
-DTSTAMP:20261119T072349Z
-DTSTART;TZID=Europe/Berlin:20261120T203000
-DTEND;TZID=Europe/Berlin:20261120T220000
-SUMMARY:Rabbithole – Premiere
-LOCATION:Münchner Kammerspiele (Werkraum)\, Hildegardstraße 1\, 80539 Mü
- nchen\, Deutschland
-DESCRIPTION:Persönliches dokumentarisches Triptychon über die NS-Patiente
- nmorde und jüdische Familiengeschichten.\nPreis: 12 €\nTicket-/Anmeldes
- tatus: Ticketverfügbarkeit trotz Recherche nicht feststellbar\nGeprüfter
-  Buchungsweg: Offizielle Veranstaltungsdetailseite und angegebener autoris
- ierter Ticket- oder Buchungslink geprüft\; ein aktueller\, tatsächlich b
- uchbarer Platzbestand wurde nicht nachweisbar angezeigt (teils dynamischer
-  Shop).\nVeranstaltungslink: https://www.muenchner-kammerspiele.de/de/prog
- ramm/51934-rabbithole
-URL:https://www.muenchner-kammerspiele.de/de/programm/51934-rabbithole
-STATUS:CONFIRMED
+UID:6d97d1d7-44a6-5894-813e-e06d36bfbc3f@muc-cal
+DTSTAMP:20261126T075351Z
+DTSTART;TZID=Europe/Berlin:20261127T180000
+DTEND;TZID=Europe/Berlin:20261127T200000
+SUMMARY:Klinik für alle
+LOCATION:Import Export
+DESCRIPTION:Gespräch über das selbstorganisierte Gesundheitswesen in Chia
+ pas.\nEintritt frei\nEintritt frei\; keine Pflichtanmeldung ausgewiesen\nO
+ ffizielle Programmseite\nhttps://import-export.cc/event/31722/\nEndzeit ge
+ schätzt.
+URL:https://import-export.cc/event/31722/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Rabbithole – Premiere
 TRIGGER:-P1D
+DESCRIPTION:Erinnerung: Klinik für alle
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Rabbithole – Premiere
 TRIGGER:-PT2H
+DESCRIPTION:Erinnerung: Klinik für alle
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:bbcaaf4b-9fb9-58f7-a5d8-bbb7c37e971d@muc-kultur
-DTSTAMP:20261119T072349Z
-DTSTART;TZID=Europe/Berlin:20261121T110000
-DTEND;TZID=Europe/Berlin:20261121T170000
-SUMMARY:Campus #31: Über Rechtsextremismus sprechen (Tag 2)
-LOCATION:Münchner Kammerspiele (Schauspielhaus)\, Maximilianstraße 26-28\
- , 80539 München\, Deutschland
-DESCRIPTION:Künstlerische Erinnerungsarbeit zu rechtsextremer Gewalt\, u. 
- a. mittels Klangcollage.\nPreis: Eintritt frei\, Anmeldung\nTicket-/Anmeld
- estatus: Anmeldeplätze trotz Recherche nicht feststellbar\nGeprüfter Buc
- hungsweg: Offizielle Veranstaltungsseite und angegebener E-Mail-Anmeldeweg
-  bzw. Webshop geprüft\; eine verbindliche Echtzeit-Auskunft über freie P
- flichtanmeldeplätze ist nicht verfügbar.\nHinweis: Teilnahme nur für Pe
- rsonen bis 30 Jahre\, ggf. Laptop nötig\; Anmeldung mitmachen@kammerspiel
- e.de.\nVeranstaltungslink: https://www.muenchner-kammerspiele.de/de/progra
- mm/54175-campus-31-uber-rechtsextremismus-sprechen
-URL:https://www.muenchner-kammerspiele.de/de/programm/54175-campus-31-uber-
- rechtsextremismus-sprechen
-STATUS:CONFIRMED
+UID:4930370a-ac2f-5cda-9110-09d046fb3a07@muc-cal
+DTSTAMP:20261126T075351Z
+DTSTART;TZID=Europe/Berlin:20261127T181500
+DTEND;TZID=Europe/Berlin:20261127T183500
+SUMMARY:Venera Kazarova – JULA Performance
+LOCATION:Einstein Kultur\, Halle 03
+DESCRIPTION:Kurze Performance über Verletzlichkeit im Rahmen der Videokuns
+ t-Ausstellung.\nEintritt frei\nEintritt frei\; keine Pflichtanmeldung ausg
+ ewiesen\nOffizielle Ausstellungsseite\, kein Pflichtanmeldehinweis\nhttps:
+ //www.einsteinkultur.de/event/videokunst-ausstellung-jula/
+URL:https://www.einsteinkultur.de/event/videokunst-ausstellung-jula/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Campus #31: Über Rechtsextremismus sprechen (Tag 2
- )
 TRIGGER:-P1D
+DESCRIPTION:Erinnerung: Venera Kazarova – JULA Performance
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Campus #31: Über Rechtsextremismus sprechen (Tag 2
- )
 TRIGGER:-PT2H
+DESCRIPTION:Erinnerung: Venera Kazarova – JULA Performance
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:a1cf9cc5-4acf-53d8-bb9b-269d9212535a@muc-kultur
-DTSTAMP:20261119T072349Z
-DTSTART;TZID=Europe/Berlin:20261121T193000
-DTEND;TZID=Europe/Berlin:20261121T210000
-SUMMARY:Rabbithole – mit Publikumsgespräch
-LOCATION:Münchner Kammerspiele (Werkraum)\, Hildegardstraße 1\, 80539 Mü
- nchen\, Deutschland
-DESCRIPTION:Dokumentarische Auseinandersetzung mit NS-Unrecht\; diese Vorst
- ellung mit Nachgespräch.\nPreis: 12 €\nTicket-/Anmeldestatus: Ticketver
- fügbarkeit trotz Recherche nicht feststellbar\nGeprüfter Buchungsweg: Of
- fizielle Veranstaltungsdetailseite und angegebener autorisierter Ticket- o
- der Buchungslink geprüft\; ein aktueller\, tatsächlich buchbarer Platzbe
- stand wurde nicht nachweisbar angezeigt (teils dynamischer Shop).\nHinweis
- : Das Publikumsgespräch schließt sich an\; die hier angenommene Endzeit 
- gilt ohne Gespräch.\nVeranstaltungslink: https://www.muenchner-kammerspie
- le.de/de/programm/51934-rabbithole
-URL:https://www.muenchner-kammerspiele.de/de/programm/51934-rabbithole
-STATUS:CONFIRMED
+UID:e9c37a29-21c7-517c-ad6e-df09592fe361@muc-cal
+DTSTAMP:20261126T075351Z
+DTSTART;TZID=Europe/Berlin:20261127T183000
+DTEND;TZID=Europe/Berlin:20261127T193000
+SUMMARY:Quindell Orton – Making of an Animal
+LOCATION:schwere reiter
+DESCRIPTION:Lecture-Demonstration verbindet Körper\, Video und Live-Klang.
+ \n10–30 €\nTicketverfügbarkeit trotz Recherche nicht feststellbar\nVe
+ ranstalter und Ticketlink\; kein bestätigter Platzbestand\nhttps://schwer
+ ereiter.de/?tribe_events=side-kicks-quindell-orton-making-of-an-animal-lec
+ ture-demonstration
+URL:https://schwerereiter.de/?tribe_events=side-kicks-quindell-orton-making
+ -of-an-animal-lecture-demonstration
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Rabbithole – mit Publikumsgespräch
 TRIGGER:-P1D
+DESCRIPTION:Erinnerung: Quindell Orton – Making of an Animal
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Rabbithole – mit Publikumsgespräch
 TRIGGER:-PT2H
+DESCRIPTION:Erinnerung: Quindell Orton – Making of an Animal
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:83f9eba9-5c4e-5cdb-a65d-9412ca63b754@muc-kultur
-DTSTAMP:20261119T072349Z
-DTSTART;TZID=Europe/Berlin:20261121T200000
-DTEND;TZID=Europe/Berlin:20261121T210000
-SUMMARY:Jefta van Dinther: Mercury Rising (Sa)
-LOCATION:schwere reiter\, Dachauer Straße 114a\, 80636 München\, Deutschl
- and
-DESCRIPTION:Eigenständige körperliche Übersetzung zwischen Gebärdenspra
- che und Bewegungsdramaturgie\; anschließend Artist Talk.\nPreis: ca. 18
- –25 €\nTicket-/Anmeldestatus: Ticketverfügbarkeit trotz Recherche nic
- ht feststellbar\nGeprüfter Buchungsweg: Offizielle Veranstaltungsdetailse
- ite und angegebener autorisierter Ticket- oder Buchungslink geprüft\; ein
-  aktueller\, tatsächlich buchbarer Platzbestand wurde nicht nachweisbar a
- ngezeigt (teils dynamischer Shop).\nHinweis: Veranstalter schwerereiter.de
- \, Buchungsweg Rausgegangen.\nVeranstaltungslink: https://schwerereiter.de
- /?tribe_events=jefta-van-dinther-mercury-rising-2
-URL:https://schwerereiter.de/?tribe_events=jefta-van-dinther-mercury-rising
- -2
-STATUS:CONFIRMED
+UID:eba4cd39-4bc8-54df-ba67-977d76f587bc@muc-cal
+DTSTAMP:20261126T075351Z
+DTSTART;TZID=Europe/Berlin:20261127T193000
+DTEND;TZID=Europe/Berlin:20261127T203000
+SUMMARY:Ten Thousand Hours – Gravity & Other Myths
+LOCATION:Tollwood\, Grand Chapiteau
+DESCRIPTION:Zeitgenössischer Zirkus macht Übung und kollektive Körperarb
+ eit zum Gegenstand.\n39–59 €\nTicketverfügbarkeit trotz Recherche nic
+ ht feststellbar\nOffizielle Terminliste und München Ticket\; kein gesiche
+ rter Platzbestand\nhttps://www.tollwood.de/veranstaltungen/2026/ten-thousa
+ nd-hours/
+URL:https://www.tollwood.de/veranstaltungen/2026/ten-thousand-hours/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Jefta van Dinther: Mercury Rising (Sa)
 TRIGGER:-P1D
+DESCRIPTION:Erinnerung: Ten Thousand Hours – Gravity & Other Myths
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Jefta van Dinther: Mercury Rising (Sa)
 TRIGGER:-PT2H
+DESCRIPTION:Erinnerung: Ten Thousand Hours – Gravity & Other Myths
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:d4f91a29-7083-520c-ae64-55238b7c1343@muc-kultur
-DTSTAMP:20261119T072349Z
-DTSTART;TZID=Europe/Berlin:20261121T200000
-DTEND;TZID=Europe/Berlin:20261121T213000
-SUMMARY:Salon Luitpold: Lena Christ – Die Rumplhanni
-LOCATION:Café Luitpold\, Brienner Straße 11\, 80333 München\, Deutschlan
- d
-DESCRIPTION:Monika Baumgartner liest Lena Christ\, verbunden mit ihrer eige
- nen Rolle in der Verfilmung von 1981.\nPreis: 6–52 €\nTicket-/Anmeldes
- tatus: Ticketverfügbarkeit trotz Recherche nicht feststellbar\nGeprüfter
-  Buchungsweg: Offizielle Veranstaltungsdetailseite und angegebener autoris
- ierter Ticket- oder Buchungslink geprüft\; ein aktueller\, tatsächlich b
- uchbarer Platzbestand wurde nicht nachweisbar angezeigt (teils dynamischer
-  Shop).\nHinweis: Offizieller WooCommerce-Shop zeigt Kategorien und Warenk
- orb\, aber keine gesicherte Live-Bestandsauskunft.\nVeranstaltungslink: ht
- tps://www.cafe-luitpold.de/produkt/salon-luitpold-lena-christ-die-rumplhan
- ni-lesung-mit-monika-baumgartner-21-11-2026-20-uhr/
-URL:https://www.cafe-luitpold.de/produkt/salon-luitpold-lena-christ-die-rum
- plhanni-lesung-mit-monika-baumgartner-21-11-2026-20-uhr/
-STATUS:CONFIRMED
+UID:2b65ba61-4ec2-5ee5-ade9-17d0fa749050@muc-cal
+DTSTAMP:20261126T075351Z
+DTSTART;TZID=Europe/Berlin:20261127T200000
+DTEND;TZID=Europe/Berlin:20261127T210000
+SUMMARY:How to build a monster?
+LOCATION:schwere reiter
+DESCRIPTION:Choreografische Grenzverschiebung zwischen Mensch\, Tier und Ma
+ schine mit digitalen Medien.\n10–30 €\nTicketverfügbarkeit trotz Rech
+ erche nicht feststellbar\nVeranstalter und Ticketlink\; kein bestätigter 
+ Platzbestand\nhttps://schwerereiter.de/?tribe_events=side-kicks-alexandra-
+ rauh-stephanie-felber-how-to-build-a-monster
+URL:https://schwerereiter.de/?tribe_events=side-kicks-alexandra-rauh-stepha
+ nie-felber-how-to-build-a-monster
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Salon Luitpold: Lena Christ – Die Rumplhanni
 TRIGGER:-P1D
+DESCRIPTION:Erinnerung: How to build a monster?
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Salon Luitpold: Lena Christ – Die Rumplhanni
 TRIGGER:-PT2H
+DESCRIPTION:Erinnerung: How to build a monster?
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:4e4498b9-3699-5c4b-8582-eaba34c50b45@muc-kultur
-DTSTAMP:20261119T072349Z
-DTSTART;TZID=Europe/Berlin:20261122T110000
-DTEND;TZID=Europe/Berlin:20261122T123000
-SUMMARY:Charlotte Knobloch – Trotzdem weiter
-LOCATION:Literaturhaus München\, Salvatorplatz 1\, 80333 München\, Deutsc
- hland
-DESCRIPTION:Begegnung mit einer herausragenden Zeitzeugin und jüdischen Pe
- rsönlichkeit.\nPreis: 16 € / 10 € ermäßigt\nTicket-/Anmeldestatus: 
- Ticketverfügbarkeit trotz Recherche nicht feststellbar\nGeprüfter Buchun
- gsweg: Offizielle Veranstaltungsdetailseite und angegebener autorisierter 
- Ticket- oder Buchungslink geprüft\; ein aktueller\, tatsächlich buchbare
- r Platzbestand wurde nicht nachweisbar angezeigt (teils dynamischer Shop).
- \nEndzeit geschätzt.\nVeranstaltungslink: https://www.literaturhaus-muenc
- hen.de/veranstaltung/trotzdem-weiter/
-URL:https://www.literaturhaus-muenchen.de/veranstaltung/trotzdem-weiter/
-STATUS:CONFIRMED
+UID:be28315a-b46a-5003-a88a-b84b41f70c7b@muc-cal
+DTSTAMP:20261126T075351Z
+DTSTART;TZID=Europe/Berlin:20261127T200000
+DTEND;TZID=Europe/Berlin:20261127T223000
+SUMMARY:Mycrotom – Fake Noise\, True Image
+LOCATION:Pasinger Fabrik
+DESCRIPTION:Vorführung kinetischer Klangmaschinen und Konzert mit analoger
+  Elektronik.\n13–15 €\nTicketverfügbarkeit trotz Recherche nicht fest
+ stellbar\nVeranstalter und München Ticket\; konkreter Bestand nicht nachw
+ eisbar\nhttps://pasinger-fabrik.de/veranstaltung/mycrotom-vorfuehrung-auss
+ tellung-fake-noise-true-image-konzert/\nEndzeit geschätzt.
+URL:https://pasinger-fabrik.de/veranstaltung/mycrotom-vorfuehrung-ausstellu
+ ng-fake-noise-true-image-konzert/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Charlotte Knobloch – Trotzdem weiter
 TRIGGER:-P1D
+DESCRIPTION:Erinnerung: Mycrotom – Fake Noise\, True Image
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Charlotte Knobloch – Trotzdem weiter
 TRIGGER:-PT2H
+DESCRIPTION:Erinnerung: Mycrotom – Fake Noise\, True Image
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:4ff8b024-368a-59bd-b33c-12bb10c6a5ca@muc-kultur
-DTSTAMP:20261119T072349Z
-DTSTART;TZID=Europe/Berlin:20261122T110000
-DTEND;TZID=Europe/Berlin:20261122T123000
-SUMMARY:Jüdische Isarvorstadt – Synagoge Reichenbachstraße (11 Uhr)
-LOCATION:Jüdisches Museum München\, Sankt-Jakobs-Platz 16\, 80331 Münche
- n\, Deutschland
-DESCRIPTION:Führung durch die aufwendig restaurierte Synagoge und jüdisch
- e Stadträume.\nPreis: Eintritt frei\, Anmeldung\nTicket-/Anmeldestatus: A
- nmeldeplätze trotz Recherche nicht feststellbar\nGeprüfter Buchungsweg: 
- Offizielle Veranstaltungsseite und angegebener E-Mail-Anmeldeweg bzw. Webs
- hop geprüft\; eine verbindliche Echtzeit-Auskunft über freie Pflichtanme
- ldeplätze ist nicht verfügbar.\nHinweis: Namentliche Pflichtbuchung im W
- ebshop jmm-shop.gomus.de\; max. 14 Plätze.\nVeranstaltungslink: https://w
- ww.juedisches-museum-muenchen.de/kalender/details/juedische-isarvorstadt-4
- 74/3523
-URL:https://www.juedisches-museum-muenchen.de/kalender/details/juedische-is
- arvorstadt-474/3523
-STATUS:CONFIRMED
+UID:9b49cbb5-3baf-5eb5-9b83-5c3c12d04588@muc-cal
+DTSTAMP:20261126T075351Z
+DTSTART;TZID=Europe/Berlin:20261128T100000
+DTEND;TZID=Europe/Berlin:20261128T130000
+SUMMARY:Das wird man doch mal sagen dürfen
+LOCATION:NS-Dokumentationszentrum
+DESCRIPTION:Seminar zur Normalisierung antidemokratischer Sprache und histo
+ rischen Parallelen.\nEintritt frei\nEintritt frei\; keine Pflichtanmeldung
+  ausgewiesen\nOffizielle Veranstaltungsseite\nhttps://www.nsdoku.de/progra
+ mm/aktuell/detailseite/das-wird-man-doch-mal-sagen-duerfen-radikalisierung
+ -der-mehrheitsgesellschaft-2703\nEndzeit geschätzt.
+URL:https://www.nsdoku.de/programm/aktuell/detailseite/das-wird-man-doch-ma
+ l-sagen-duerfen-radikalisierung-der-mehrheitsgesellschaft-2703
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Jüdische Isarvorstadt – Synagoge Reichenbachstra
- ße (11 Uhr)
 TRIGGER:-P1D
+DESCRIPTION:Erinnerung: Das wird man doch mal sagen dürfen
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Jüdische Isarvorstadt – Synagoge Reichenbachstra
- ße (11 Uhr)
 TRIGGER:-PT2H
+DESCRIPTION:Erinnerung: Das wird man doch mal sagen dürfen
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:1b57eb9a-bb61-5994-9767-deb6f9613302@muc-kultur
-DTSTAMP:20261119T072349Z
-DTSTART;TZID=Europe/Berlin:20261122T130000
-DTEND;TZID=Europe/Berlin:20261122T143000
-SUMMARY:Jüdische Isarvorstadt – Synagoge Reichenbachstraße (13 Uhr)
-LOCATION:Jüdisches Museum München\, Sankt-Jakobs-Platz 16\, 80331 Münche
- n\, Deutschland
-DESCRIPTION:Zweiter eigenständiger Rundgang zur restaurierten Synagoge und
-  jüdischer Stadtgeschichte.\nPreis: Eintritt frei\, Anmeldung\nTicket-/An
- meldestatus: Anmeldeplätze trotz Recherche nicht feststellbar\nGeprüfter
-  Buchungsweg: Offizielle Veranstaltungsseite und angegebener E-Mail-Anmeld
- eweg bzw. Webshop geprüft\; eine verbindliche Echtzeit-Auskunft über fre
- ie Pflichtanmeldeplätze ist nicht verfügbar.\nHinweis: Namentliche Pflic
- htbuchung im Webshop jmm-shop.gomus.de\; max. 14 Plätze.\nVeranstaltungsl
- ink: https://www.juedisches-museum-muenchen.de/kalender/details/juedische-
- isarvorstadt-474/3523
-URL:https://www.juedisches-museum-muenchen.de/kalender/details/juedische-is
- arvorstadt-474/3523
-STATUS:CONFIRMED
+UID:b87b6b59-5d55-5b07-a874-d01f93dc5b31@muc-cal
+DTSTAMP:20261126T075351Z
+DTSTART;TZID=Europe/Berlin:20261128T110000
+DTEND;TZID=Europe/Berlin:20261128T180000
+SUMMARY:Andere Bücher 26 – unabhängiger Verlagsmarkt
+LOCATION:Literaturhaus München
+DESCRIPTION:Kuratierte Kleinverlage\, Comic-Ausstellung und unabhängige Li
+ teratur.\nEintritt frei\nEintritt frei\; keine Pflichtanmeldung ausgewiese
+ n\nOffizielle Marktseite\nhttps://www.literaturhaus-muenchen.de/ausstellun
+ g/andere-buecher-26/
+URL:https://www.literaturhaus-muenchen.de/ausstellung/andere-buecher-26/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Jüdische Isarvorstadt – Synagoge Reichenbachstra
- ße (13 Uhr)
 TRIGGER:-P1D
+DESCRIPTION:Erinnerung: Andere Bücher 26 – unabhängiger Verlagsmarkt
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Jüdische Isarvorstadt – Synagoge Reichenbachstra
- ße (13 Uhr)
 TRIGGER:-PT2H
+DESCRIPTION:Erinnerung: Andere Bücher 26 – unabhängiger Verlagsmarkt
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ee1f89d3-46d1-5c56-9dfa-e718f4c744cf@muc-kultur
-DTSTAMP:20261119T072349Z
-DTSTART;TZID=Europe/Berlin:20261122T150000
-DTEND;TZID=Europe/Berlin:20261122T221500
-SUMMARY:Wallenstein – Ein Schlachtfest in sieben Gängen
-LOCATION:Münchner Kammerspiele (Schauspielhaus)\, Maximilianstraße 26-28\
- , 80539 München\, Deutschland
-DESCRIPTION:Preisgekrönte 7-stündige Theaterproduktion\, die Schillers Ma
- chtpolitik mit einem realen Schlachtfest verbindet.\nPreis: 30–85 €\nT
- icket-/Anmeldestatus: Ticketverfügbarkeit trotz Recherche nicht feststell
- bar\nGeprüfter Buchungsweg: Offizielle Veranstaltungsdetailseite und ange
- gebener autorisierter Ticket- oder Buchungslink geprüft\; ein aktueller\,
-  tatsächlich buchbarer Platzbestand wurde nicht nachweisbar angezeigt (te
- ils dynamischer Shop).\nVeranstaltungslink: https://www.muenchner-kammersp
- iele.de/de/programm/42815-wallenstein
-URL:https://www.muenchner-kammerspiele.de/de/programm/42815-wallenstein
-STATUS:CONFIRMED
+UID:065efec0-86dc-511b-bcfc-79c1328b0c49@muc-cal
+DTSTAMP:20261126T075351Z
+DTSTART;TZID=Europe/Berlin:20261128T151500
+DTEND;TZID=Europe/Berlin:20261128T153500
+SUMMARY:Venera Kazarova – JULA Performance
+LOCATION:Einstein Kultur\, Halle 03
+DESCRIPTION:Kurze Performance über Verletzlichkeit im Rahmen der Videokuns
+ t-Ausstellung.\nEintritt frei\nEintritt frei\; keine Pflichtanmeldung ausg
+ ewiesen\nOffizielle Ausstellungsseite\, kein Pflichtanmeldehinweis\nhttps:
+ //www.einsteinkultur.de/event/videokunst-ausstellung-jula/
+URL:https://www.einsteinkultur.de/event/videokunst-ausstellung-jula/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Wallenstein – Ein Schlachtfest in sieben Gängen
 TRIGGER:-P1D
+DESCRIPTION:Erinnerung: Venera Kazarova – JULA Performance
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Wallenstein – Ein Schlachtfest in sieben Gängen
 TRIGGER:-PT2H
+DESCRIPTION:Erinnerung: Venera Kazarova – JULA Performance
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:3e0c5407-b3a5-57d6-b7ef-71f388a8363a@muc-kultur
-DTSTAMP:20261119T072349Z
-DTSTART;TZID=Europe/Berlin:20261122T180000
-DTEND;TZID=Europe/Berlin:20261122T200000
-SUMMARY:Brahms: Ein deutsches Requiem – Fassung Heinrich Poos (So)
-LOCATION:Stephanuskirche\, Nibelungenstraße 51\, 80639 München\, Deutschl
- and
-DESCRIPTION:Zweite Aufführung der besonderen Reduktion für Chor\, Soli\, 
- zwei Klaviere und Pauken.\nPreis: ca. 22–32 €\nTicket-/Anmeldestatus: 
- Ticketverfügbarkeit trotz Recherche nicht feststellbar\nGeprüfter Buchun
- gsweg: Offizielle Veranstaltungsdetailseite und angegebener autorisierter 
- Ticket- oder Buchungslink geprüft\; ein aktueller\, tatsächlich buchbare
- r Platzbestand wurde nicht nachweisbar angezeigt (teils dynamischer Shop).
- \nHinweis: Ticketweg München Ticket.\nEndzeit geschätzt.\nVeranstaltungs
- link: https://www.muenchenticket.de/event/johannes-brahms-ein-deutsches-re
- quiem-39817/
-URL:https://www.muenchenticket.de/event/johannes-brahms-ein-deutsches-requi
- em-39817/
-STATUS:CONFIRMED
+UID:75d90d94-dbbd-56ef-8035-600fdcedf6e8@muc-cal
+DTSTAMP:20261126T075351Z
+DTSTART;TZID=Europe/Berlin:20261128T163000
+DTEND;TZID=Europe/Berlin:20261128T173000
+SUMMARY:Ten Thousand Hours – Gravity & Other Myths
+LOCATION:Tollwood\, Grand Chapiteau
+DESCRIPTION:Zeitgenössischer Zirkus macht Übung und kollektive Körperarb
+ eit zum Gegenstand.\n39–59 €\nTicketverfügbarkeit trotz Recherche nic
+ ht feststellbar\nOffizielle Terminliste und München Ticket\; kein gesiche
+ rter Platzbestand\nhttps://www.tollwood.de/veranstaltungen/2026/ten-thousa
+ nd-hours/
+URL:https://www.tollwood.de/veranstaltungen/2026/ten-thousand-hours/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Brahms: Ein deutsches Requiem – Fassung Heinrich 
- Poos (So)
 TRIGGER:-P1D
+DESCRIPTION:Erinnerung: Ten Thousand Hours – Gravity & Other Myths
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Brahms: Ein deutsches Requiem – Fassung Heinrich 
- Poos (So)
 TRIGGER:-PT2H
+DESCRIPTION:Erinnerung: Ten Thousand Hours – Gravity & Other Myths
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:aea20268-f262-5927-8002-1d10f90181b6@muc-kultur
-DTSTAMP:20261119T072349Z
-DTSTART;TZID=Europe/Berlin:20261122T190000
-DTEND;TZID=Europe/Berlin:20261122T213000
-SUMMARY:Sabbath Queen – Film und Gespräch mit Sandi DuBowski
-LOCATION:NS-Dokumentationszentrum\, Max-Mannheimer-Platz 1\, 80333 München
- \, Deutschland
-DESCRIPTION:21 Jahre Dokumentarfilm über Rabbi\, Dragkunst und Erfindung o
- ffener Ritualräume\, danach Regiegespräch.\nPreis: Eintritt frei\nTicket
- -/Anmeldestatus: Eintritt frei\; keine Ticket- oder Pflichtanmeldung ausge
- wiesen\nGeprüfter Buchungsweg: Offizielle Veranstaltungsseite bestätigt 
- freien Eintritt bzw. nennt keine Anmeldepflicht.\nEndzeit geschätzt.\nVer
- anstaltungslink: https://www.juedisches-museum-muenchen.de/kalender/detail
- s/sabbath-queen-501/3547
-URL:https://www.juedisches-museum-muenchen.de/kalender/details/sabbath-quee
- n-501/3547
-STATUS:CONFIRMED
+UID:25c04fdb-b476-5692-983f-95bea7217d0f@muc-cal
+DTSTAMP:20261126T075351Z
+DTSTART;TZID=Europe/Berlin:20261128T170000
+DTEND;TZID=Europe/Berlin:20261128T180000
+SUMMARY:Emancipation of Wonder
+LOCATION:Staatliches Museum Ägyptischer Kunst
+DESCRIPTION:Künstlerisch verfremdete Museumsführung ausgehend von kindlic
+ hen Sichtweisen.\n10–15 €\nTicketverfügbarkeit trotz Recherche nicht 
+ feststellbar\nVeranstalter und verlinkter Ticketshop\; kein auslesbarer Pl
+ atzbestand\nhttps://www.jointadventures.net/access-to-dance/navaridas-deut
+ inger
+URL:https://www.jointadventures.net/access-to-dance/navaridas-deutinger
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Sabbath Queen – Film und Gespräch mit Sandi DuBo
- wski
 TRIGGER:-P1D
+DESCRIPTION:Erinnerung: Emancipation of Wonder
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Sabbath Queen – Film und Gespräch mit Sandi DuBo
- wski
 TRIGGER:-PT2H
+DESCRIPTION:Erinnerung: Emancipation of Wonder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:73668c83-cb5b-56dd-9824-1c3226d4bcc1@muc-kultur
-DTSTAMP:20261119T072349Z
-DTSTART;TZID=Europe/Berlin:20261122T200000
-DTEND;TZID=Europe/Berlin:20261122T210000
-SUMMARY:Jefta van Dinther: Mercury Rising (So)
-LOCATION:schwere reiter\, Dachauer Straße 114a\, 80636 München\, Deutschl
- and
-DESCRIPTION:Tanz und Gebärdensprache verschmelzen zum eigenen Körpersyste
- m\, weit über gewöhnliche Tanzillustration hinaus.\nPreis: ca. 18–25 
- €\nTicket-/Anmeldestatus: Ticketverfügbarkeit trotz Recherche nicht fes
- tstellbar\nGeprüfter Buchungsweg: Offizielle Veranstaltungsdetailseite un
- d angegebener autorisierter Ticket- oder Buchungslink geprüft\; ein aktue
- ller\, tatsächlich buchbarer Platzbestand wurde nicht nachweisbar angezei
- gt (teils dynamischer Shop).\nHinweis: Veranstalter schwerereiter.de\, Tic
- ketshop Rausgegangen.\nVeranstaltungslink: https://schwerereiter.de/?tribe
- _events=jefta-van-dinther-mercury-rising
-URL:https://schwerereiter.de/?tribe_events=jefta-van-dinther-mercury-rising
-STATUS:CONFIRMED
+UID:d09df165-3993-5fe5-9b48-d5220b32c6c5@muc-cal
+DTSTAMP:20261126T075351Z
+DTSTART;TZID=Europe/Berlin:20261128T171500
+DTEND;TZID=Europe/Berlin:20261128T173500
+SUMMARY:Venera Kazarova – JULA Performance
+LOCATION:Einstein Kultur\, Halle 03
+DESCRIPTION:Kurze Performance über Verletzlichkeit im Rahmen der Videokuns
+ t-Ausstellung.\nEintritt frei\nEintritt frei\; keine Pflichtanmeldung ausg
+ ewiesen\nOffizielle Ausstellungsseite\, kein Pflichtanmeldehinweis\nhttps:
+ //www.einsteinkultur.de/event/videokunst-ausstellung-jula/
+URL:https://www.einsteinkultur.de/event/videokunst-ausstellung-jula/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Jefta van Dinther: Mercury Rising (So)
 TRIGGER:-P1D
+DESCRIPTION:Erinnerung: Venera Kazarova – JULA Performance
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Jefta van Dinther: Mercury Rising (So)
 TRIGGER:-PT2H
+DESCRIPTION:Erinnerung: Venera Kazarova – JULA Performance
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:c77b1638-8bc6-55be-9571-cbd7b704d611@muc-kultur
-DTSTAMP:20261119T072349Z
-DTSTART;TZID=Europe/Berlin:20261123T190000
-DTEND;TZID=Europe/Berlin:20261123T203000
-SUMMARY:Andrea Wulf: Der Reisende – Georg Forster
-LOCATION:Literaturhaus München\, Salvatorplatz 1\, 80333 München\, Deutsc
- hland
-DESCRIPTION:Weltgeschichte der Aufklärung\, Reisen und Menschlichkeit mit 
- einer renommierten Sachbuchautorin.\nPreis: 10–16 €\nTicket-/Anmeldest
- atus: Ticketverfügbarkeit trotz Recherche nicht feststellbar\nGeprüfter 
- Buchungsweg: Offizielle Veranstaltungsdetailseite und angegebener autorisi
- erter Ticket- oder Buchungslink geprüft\; ein aktueller\, tatsächlich bu
- chbarer Platzbestand wurde nicht nachweisbar angezeigt (teils dynamischer 
- Shop).\nEndzeit geschätzt.\nVeranstaltungslink: https://www.literaturhaus
- -muenchen.de/veranstaltung/der-reisende-georg-forster-und-die-entdeckung-d
- er-menschlichkeit/
-URL:https://www.literaturhaus-muenchen.de/veranstaltung/der-reisende-georg-
- forster-und-die-entdeckung-der-menschlichkeit/
-STATUS:CONFIRMED
+UID:8a82631d-282e-5d46-9c50-f497121aee7f@muc-cal
+DTSTAMP:20261126T075351Z
+DTSTART;TZID=Europe/Berlin:20261128T190000
+DTEND;TZID=Europe/Berlin:20261128T210000
+SUMMARY:SENSING SITES – Colonial Memory in Bavaria
+LOCATION:Habibi Kiosk
+DESCRIPTION:Koloniales Erbe\, Wissenssysteme\, Sammlungen und Leerstellen.\
+ nEintritt frei\nEintritt frei\; keine Pflichtanmeldung ausgewiesen\nOffizi
+ elle Veranstaltungsseite\nhttps://www.muenchner-kammerspiele.de/en/program
+ m/54019-sensing-sites-colonial-memory-in-bavaria-systems-of-knowledge-coll
+ ections-and-gaps\nEndzeit geschätzt.
+URL:https://www.muenchner-kammerspiele.de/en/programm/54019-sensing-sites-c
+ olonial-memory-in-bavaria-systems-of-knowledge-collections-and-gaps
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Andrea Wulf: Der Reisende – Georg Forster
 TRIGGER:-P1D
+DESCRIPTION:Erinnerung: SENSING SITES – Colonial Memory in Bavaria
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Andrea Wulf: Der Reisende – Georg Forster
 TRIGGER:-PT2H
+DESCRIPTION:Erinnerung: SENSING SITES – Colonial Memory in Bavaria
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:9286cc32-92c7-58ee-a20b-8eeef82f52fc@muc-kultur
-DTSTAMP:20261119T072349Z
-DTSTART;TZID=Europe/Berlin:20261123T190000
-DTEND;TZID=Europe/Berlin:20261123T210000
-SUMMARY:KINO ASYL – Filmabend im NS-Dokumentationszentrum
-LOCATION:NS-Dokumentationszentrum\, Max-Mannheimer-Platz 1\, 80333 München
- \, Deutschland
-DESCRIPTION:Von Geflüchteten selbst kuratierte Filme\, unter anderem zu Tr
- auma nach Kriegserfahrung.\nPreis: Eintritt frei\nTicket-/Anmeldestatus: E
- intritt frei\; keine Ticket- oder Pflichtanmeldung ausgewiesen\nGeprüfter
-  Buchungsweg: Offizielle Veranstaltungsseite bestätigt freien Eintritt bz
- w. nennt keine Anmeldepflicht.\nEndzeit geschätzt.\nVeranstaltungslink: h
- ttps://www.nsdoku.de/programm/aktuell/detailseite/kino-asyl-2718
-URL:https://www.nsdoku.de/programm/aktuell/detailseite/kino-asyl-2718
-STATUS:CONFIRMED
+UID:96895f01-94ac-506d-a01b-3707ba67539d@muc-cal
+DTSTAMP:20261126T075351Z
+DTSTART;TZID=Europe/Berlin:20261128T193000
+DTEND;TZID=Europe/Berlin:20261128T203000
+SUMMARY:Ten Thousand Hours – Gravity & Other Myths
+LOCATION:Tollwood\, Grand Chapiteau
+DESCRIPTION:Zeitgenössischer Zirkus macht Übung und kollektive Körperarb
+ eit zum Gegenstand.\n39–59 €\nTicketverfügbarkeit trotz Recherche nic
+ ht feststellbar\nOffizielle Terminliste und München Ticket\; kein gesiche
+ rter Platzbestand\nhttps://www.tollwood.de/veranstaltungen/2026/ten-thousa
+ nd-hours/
+URL:https://www.tollwood.de/veranstaltungen/2026/ten-thousand-hours/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: KINO ASYL – Filmabend im NS-Dokumentationszentrum
 TRIGGER:-P1D
+DESCRIPTION:Erinnerung: Ten Thousand Hours – Gravity & Other Myths
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: KINO ASYL – Filmabend im NS-Dokumentationszentrum
 TRIGGER:-PT2H
+DESCRIPTION:Erinnerung: Ten Thousand Hours – Gravity & Other Myths
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ebd17839-00e7-53a9-b64d-bb695671d620@muc-kultur
-DTSTAMP:20261119T072349Z
-DTSTART;TZID=Europe/Berlin:20261123T200000
-DTEND;TZID=Europe/Berlin:20261123T214500
-SUMMARY:Jugend ohne Gott – Kammerspiele
-LOCATION:Münchner Kammerspiele (Schauspielhaus)\, Maximilianstraße 26-28\
- , 80539 München\, Deutschland
-DESCRIPTION:Horváths Romankosmos über Anpassung und faschistoide Schüler
- welten\, kritisch inszeniert.\nPreis: ab 12 €\nTicket-/Anmeldestatus: Ti
- cketverfügbarkeit trotz Recherche nicht feststellbar\nGeprüfter Buchungs
- weg: Offizielle Veranstaltungsdetailseite und angegebener autorisierter Ti
- cket- oder Buchungslink geprüft\; ein aktueller\, tatsächlich buchbarer 
- Platzbestand wurde nicht nachweisbar angezeigt (teils dynamischer Shop).\n
- Veranstaltungslink: https://www.muenchner-kammerspiele.de/de/programm/5177
- 1-jugend-ohne-gott
-URL:https://www.muenchner-kammerspiele.de/de/programm/51771-jugend-ohne-got
- t
-STATUS:CONFIRMED
+UID:7fd497f5-dcde-5340-9854-67a40c38b962@muc-cal
+DTSTAMP:20261126T075351Z
+DTSTART;TZID=Europe/Berlin:20261128T200000
+DTEND;TZID=Europe/Berlin:20261128T210000
+SUMMARY:Colette Sadler – Learning from the Future
+LOCATION:schwere reiter
+DESCRIPTION:Tanz über digitale Körperbilder und die Zukunft körperlicher
+  Präsenz.\n10–30 €\nTicketverfügbarkeit trotz Recherche nicht festst
+ ellbar\nVeranstalter und Ticketlink\; kein bestätigter Platzbestand\nhttp
+ s://schwerereiter.de/?tribe_events=side-kicks-colette-sadler-learning-from
+ -the-future
+URL:https://schwerereiter.de/?tribe_events=side-kicks-colette-sadler-learni
+ ng-from-the-future
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Jugend ohne Gott – Kammerspiele
 TRIGGER:-P1D
+DESCRIPTION:Erinnerung: Colette Sadler – Learning from the Future
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Jugend ohne Gott – Kammerspiele
 TRIGGER:-PT2H
+DESCRIPTION:Erinnerung: Colette Sadler – Learning from the Future
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:fad049ce-d78b-5f8a-b0c7-3394587ec03f@muc-kultur
-DTSTAMP:20261119T072349Z
-DTSTART;TZID=Europe/Berlin:20261124T190000
-DTEND;TZID=Europe/Berlin:20261124T203000
-SUMMARY:Wie lange bleibt man Gast? – Özlem Özgül Dündar
-LOCATION:Monacensia im Hildebrandhaus\, Maria-Theresia-Straße 23\, 81675 M
- ünchen\, Deutschland
-DESCRIPTION:Literaturabend über Zuschreibungen\, Bleiben und die politisch
- e Sprache der Migration.\nPreis: Eintritt frei\nTicket-/Anmeldestatus: Ein
- tritt frei\; keine Ticket- oder Pflichtanmeldung ausgewiesen\nGeprüfter B
- uchungsweg: Offizielle Veranstaltungsseite bestätigt freien Eintritt bzw.
-  nennt keine Anmeldepflicht.\nEndzeit geschätzt.\nVeranstaltungslink: htt
- ps://www.muenchner-stadtbibliothek.de/veranstaltungen/details/wie-lange-bl
- eibt-man-gast-45224
-URL:https://www.muenchner-stadtbibliothek.de/veranstaltungen/details/wie-la
- nge-bleibt-man-gast-45224
-STATUS:CONFIRMED
+UID:9a046fce-41b3-54d9-9866-5952f9f4de60@muc-cal
+DTSTAMP:20261126T075351Z
+DTSTART;TZID=Europe/Berlin:20261128T200000
+DTEND;TZID=Europe/Berlin:20261128T223000
+SUMMARY:Chamber Orchestra of Europe – Brahms
+LOCATION:Isarphilharmonie
+DESCRIPTION:Yannick Nézet-Séguin und Beatrice Rana: zweites Klavierkonzer
+ t und zweite Sinfonie.\nab 45\,65 €\nTicketverfügbarkeit trotz Recherch
+ e nicht feststellbar\nGasteig und München Ticket\; Bestand nicht nachweis
+ bar\nhttps://www.gasteig.de/veranstaltungen/chamber-orchestra-of-europe/\n
+ Endzeit geschätzt.
+URL:https://www.gasteig.de/veranstaltungen/chamber-orchestra-of-europe/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Wie lange bleibt man Gast? – Özlem Özgül Dünd
- ar
 TRIGGER:-P1D
+DESCRIPTION:Erinnerung: Chamber Orchestra of Europe – Brahms
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Wie lange bleibt man Gast? – Özlem Özgül Dünd
- ar
 TRIGGER:-PT2H
+DESCRIPTION:Erinnerung: Chamber Orchestra of Europe – Brahms
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:fd53dcce-1f0f-5a11-ba14-2d1ad4e8866a@muc-kultur
-DTSTAMP:20261119T072349Z
-DTSTART;TZID=Europe/Berlin:20261124T190000
-DTEND;TZID=Europe/Berlin:20261124T210000
-SUMMARY:ensemble oktopus: Verbindung 2 – Erinnerung und Aufbruch
-LOCATION:Reaktorhalle\, Luisenstraße 37a\, 80333 München\, Deutschland
-DESCRIPTION:Profilierte Neue Musik: Murail\, Sánchez-Verdú\, Birkenkötte
- r und Uraufführung von Marvel Jem Roth.\nPreis: Eintritt frei\, Ausgabe E
- inlassbändchen ab 18 Uhr\nTicket-/Anmeldestatus: Eintritt frei\; keine Ti
- cket- oder Pflichtanmeldung ausgewiesen\nGeprüfter Buchungsweg: Offiziell
- e Veranstaltungsseite bestätigt freien Eintritt bzw. nennt keine Anmeldep
- flicht.\nHinweis: Kostenlose Einlassbändchen am Veranstaltungsort\, keine
-  Voranmeldung.\nEndzeit geschätzt.\nVeranstaltungslink: https://hmtm.de/v
- eranstaltungen/ensemble-oktopus-verbindung-2/
-URL:https://hmtm.de/veranstaltungen/ensemble-oktopus-verbindung-2/
-STATUS:CONFIRMED
+UID:f9a7afe5-1164-5b4f-8a73-9b23b3e6787c@muc-cal
+DTSTAMP:20261126T075351Z
+DTSTART;TZID=Europe/Berlin:20261129T110000
+DTEND;TZID=Europe/Berlin:20261129T180000
+SUMMARY:Andere Bücher 26 – unabhängiger Verlagsmarkt
+LOCATION:Literaturhaus München
+DESCRIPTION:Kuratierte Kleinverlage\, Comic-Ausstellung und unabhängige Li
+ teratur.\nEintritt frei\nEintritt frei\; keine Pflichtanmeldung ausgewiese
+ n\nOffizielle Marktseite\nhttps://www.literaturhaus-muenchen.de/ausstellun
+ g/andere-buecher-26/
+URL:https://www.literaturhaus-muenchen.de/ausstellung/andere-buecher-26/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: ensemble oktopus: Verbindung 2 – Erinnerung und A
- ufbruch
 TRIGGER:-P1D
+DESCRIPTION:Erinnerung: Andere Bücher 26 – unabhängiger Verlagsmarkt
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: ensemble oktopus: Verbindung 2 – Erinnerung und A
- ufbruch
 TRIGGER:-PT2H
+DESCRIPTION:Erinnerung: Andere Bücher 26 – unabhängiger Verlagsmarkt
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:37956c77-eea1-5719-ad90-60c0c232dfe4@muc-kultur
-DTSTAMP:20261119T072349Z
-DTSTART;TZID=Europe/Berlin:20261124T200000
-DTEND;TZID=Europe/Berlin:20261124T213000
-SUMMARY:Dacia Maraini: Ragazze di Palermo
-LOCATION:Literaturhaus München\, Salvatorplatz 1\, 80333 München\, Deutsc
- hland
-DESCRIPTION:Die bedeutende italienische Autorin über Frauen\, Lebensläufe
-  und antifaschistische Erinnerung.\nPreis: 10–20 €\nTicket-/Anmeldesta
- tus: Ticketverfügbarkeit trotz Recherche nicht feststellbar\nGeprüfter B
- uchungsweg: Offizielle Veranstaltungsdetailseite und angegebener autorisie
- rter Ticket- oder Buchungslink geprüft\; ein aktueller\, tatsächlich buc
- hbarer Platzbestand wurde nicht nachweisbar angezeigt (teils dynamischer S
- hop).\nEndzeit geschätzt.\nVeranstaltungslink: https://www.literaturhaus-
- muenchen.de/veranstaltung/ragazze-di-palermo/
-URL:https://www.literaturhaus-muenchen.de/veranstaltung/ragazze-di-palermo/
-STATUS:CONFIRMED
+UID:7d3dd877-8a02-5f63-8a33-0362c75cf95c@muc-cal
+DTSTAMP:20261126T075351Z
+DTSTART;TZID=Europe/Berlin:20261129T121500
+DTEND;TZID=Europe/Berlin:20261129T131500
+SUMMARY:Führung durch den Blauen Reiter
+LOCATION:Lenbachhaus
+DESCRIPTION:Vertiefender Zugang zu einer bedeutenden Sammlung der Kunstmode
+ rne.\n5 € zzgl. Eintritt\nTicketverfügbarkeit trotz Recherche nicht fes
+ tstellbar\nOffizielle Führungsseite\; konkreter Platzbestand nicht nachwe
+ isbar\nhttps://www.lenbachhaus.de/besuchen/kalender/termin/fuehrung-durch-
+ die-ausstellung-19089
+URL:https://www.lenbachhaus.de/besuchen/kalender/termin/fuehrung-durch-die-
+ ausstellung-19089
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Dacia Maraini: Ragazze di Palermo
 TRIGGER:-P1D
+DESCRIPTION:Erinnerung: Führung durch den Blauen Reiter
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Dacia Maraini: Ragazze di Palermo
 TRIGGER:-PT2H
+DESCRIPTION:Erinnerung: Führung durch den Blauen Reiter
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:14fc2c23-92e0-57ca-9dc2-b42872ef8f95@muc-kultur
-DTSTAMP:20261119T072349Z
-DTSTART;TZID=Europe/Berlin:20261124T200000
-DTEND;TZID=Europe/Berlin:20261124T220000
-SUMMARY:fastfood theater – Best of Life
-LOCATION:Wirtshaus im Schlachthof (Wirtshausbrettl)\, Zenettistraße 9\, 80
- 337 München\, Deutschland
-DESCRIPTION:Ausgezeichnetes Improvisationstheater: spontan entstehende Szen
- en statt vorgefertigter Bühnennummern.\nPreis: 22\,30 € zzgl. ggf. Geb
- ühren\nTicket-/Anmeldestatus: Tickets verfügbar\; buchbare reguläre Kat
- egorie im autorisierten Shop angezeigt\nGeprüfter Buchungsweg: Autorisier
- ter Ticketshop zeigt die reguläre Ticketkategorie mit Mengenauswahl und a
- ktivem Warenkorb.\nHinweis: Veranstalterlink führt zum Wirtshausbrettl-Ti
- cketshop mit Warenkorb.\nEndzeit geschätzt.\nVeranstaltungslink: https://
- www.fastfood-theater.de/shows/best-of-life/
-URL:https://www.fastfood-theater.de/shows/best-of-life/
-STATUS:CONFIRMED
+UID:b4d3ba13-6200-52a1-8df4-7b213ec1d155@muc-cal
+DTSTAMP:20261126T075351Z
+DTSTART;TZID=Europe/Berlin:20261129T150000
+DTEND;TZID=Europe/Berlin:20261129T160000
+SUMMARY:Emancipation of Wonder
+LOCATION:Staatliches Museum Ägyptischer Kunst
+DESCRIPTION:Künstlerisch verfremdete Museumsführung ausgehend von kindlic
+ hen Sichtweisen.\n10–15 €\nTicketverfügbarkeit trotz Recherche nicht 
+ feststellbar\nVeranstalter und verlinkter Ticketshop\; kein auslesbarer Pl
+ atzbestand\nhttps://www.jointadventures.net/access-to-dance/navaridas-deut
+ inger
+URL:https://www.jointadventures.net/access-to-dance/navaridas-deutinger
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: fastfood theater – Best of Life
 TRIGGER:-P1D
+DESCRIPTION:Erinnerung: Emancipation of Wonder
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: fastfood theater – Best of Life
 TRIGGER:-PT2H
+DESCRIPTION:Erinnerung: Emancipation of Wonder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:b363dffa-bb93-5fae-95e7-c97b800f4dec@muc-kultur
-DTSTAMP:20261119T072349Z
-DTSTART;TZID=Europe/Berlin:20261125T183000
-DTEND;TZID=Europe/Berlin:20261125T200000
-SUMMARY:Cleo Birdwell / Don DeLillo: Amazonen – Frank Heibert
-LOCATION:Literaturhaus München\, Salvatorplatz 1\, 80333 München\, Deutsc
- hland
-DESCRIPTION:Literarisch eigensinniges Gespräch über Don DeLillos Pseudony
- m und Übersetzung.\nPreis: 9–12 €\nTicket-/Anmeldestatus: Ticketverf
- ügbarkeit trotz Recherche nicht feststellbar\nGeprüfter Buchungsweg: Off
- izielle Veranstaltungsdetailseite und angegebener autorisierter Ticket- od
- er Buchungslink geprüft\; ein aktueller\, tatsächlich buchbarer Platzbes
- tand wurde nicht nachweisbar angezeigt (teils dynamischer Shop).\nEndzeit 
- geschätzt.\nVeranstaltungslink: https://www.literaturhaus-muenchen.de/ver
- anstaltung/cleo-birdwell-amazonen/
-URL:https://www.literaturhaus-muenchen.de/veranstaltung/cleo-birdwell-amazo
- nen/
-STATUS:CONFIRMED
+UID:e9130bd1-413e-5e04-a632-bab0d1960f0e@muc-cal
+DTSTAMP:20261126T075351Z
+DTSTART;TZID=Europe/Berlin:20261129T180000
+DTEND;TZID=Europe/Berlin:20261129T190000
+SUMMARY:Ten Thousand Hours – Gravity & Other Myths
+LOCATION:Tollwood\, Grand Chapiteau
+DESCRIPTION:Zeitgenössischer Zirkus macht Übung und kollektive Körperarb
+ eit zum Gegenstand.\n39–59 €\nTicketverfügbarkeit trotz Recherche nic
+ ht feststellbar\nOffizielle Terminliste und München Ticket\; kein gesiche
+ rter Platzbestand\nhttps://www.tollwood.de/veranstaltungen/2026/ten-thousa
+ nd-hours/
+URL:https://www.tollwood.de/veranstaltungen/2026/ten-thousand-hours/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Cleo Birdwell / Don DeLillo: Amazonen – Frank Hei
- bert
 TRIGGER:-P1D
+DESCRIPTION:Erinnerung: Ten Thousand Hours – Gravity & Other Myths
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: Cleo Birdwell / Don DeLillo: Amazonen – Frank Hei
- bert
 TRIGGER:-PT2H
+DESCRIPTION:Erinnerung: Ten Thousand Hours – Gravity & Other Myths
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:6302952f-e911-5707-9fb3-cbd060b1d28a@muc-kultur
-DTSTAMP:20261119T072349Z
-DTSTART;TZID=Europe/Berlin:20261125T193000
-DTEND;TZID=Europe/Berlin:20261125T220000
-SUMMARY:KINO ASYL 2026 – Filme aus unserer Heimat
-LOCATION:Münchner Kammerspiele (Werkraum)\, Hildegardstraße 1\, 80539 Mü
- nchen\, Deutschland
-DESCRIPTION:Geflüchtete kuratieren selbst einen Filmabend mit persönliche
- n Präsentationen und Q&As.\nPreis: Eintritt frei\, kostenlose Zählkarten
- \nTicket-/Anmeldestatus: Tickets verfügbar – nur wenige Restplätze (la
- ut offiziellem Spielplan)\nGeprüfter Buchungsweg: Offizieller Spielplan z
- eigt ausdrücklich Wenige Tickets / reguläre Zählkarten.\nHinweis: Offiz
- ieller Kammerspiele-Spielplan nennt wenige Tickets.\nVeranstaltungslink: h
- ttps://www.muenchner-kammerspiele.de/de/programm/54033-kino-asyl-2026
-URL:https://www.muenchner-kammerspiele.de/de/programm/54033-kino-asyl-2026
-STATUS:CONFIRMED
+UID:f8660955-b006-50f6-bfe3-39cf69e69b43@muc-cal
+DTSTAMP:20261126T075351Z
+DTSTART;TZID=Europe/Berlin:20261130T190000
+DTEND;TZID=Europe/Berlin:20261130T210000
+SUMMARY:Das Klassenfoto – Ausstellungseröffnung mit Aleida Assmann
+LOCATION:NS-Dokumentationszentrum
+DESCRIPTION:Erinnerungskultur\, Biografien und historische Rekonstruktion a
+ nhand eines Klassenfotos.\nEintritt frei\nEintritt frei\; keine Pflichtanm
+ eldung ausgewiesen\nOffizielle Veranstaltungsseite\nhttps://www.nsdoku.de/
+ programm/aktuell/detailseite/das-klassenfoto-2721\nEndzeit geschätzt.
+URL:https://www.nsdoku.de/programm/aktuell/detailseite/das-klassenfoto-2721
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: KINO ASYL 2026 – Filme aus unserer Heimat
 TRIGGER:-P1D
+DESCRIPTION:Erinnerung: Das Klassenfoto – Ausstellungseröffnung mit Alei
+ da Assmann
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: KINO ASYL 2026 – Filme aus unserer Heimat
 TRIGGER:-PT2H
+DESCRIPTION:Erinnerung: Das Klassenfoto – Ausstellungseröffnung mit Alei
+ da Assmann
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:b36411c8-86f7-5c9f-9270-9fec9812a7dd@muc-kultur
-DTSTAMP:20261119T072349Z
-DTSTART;TZID=Europe/Berlin:20261125T200000
-DTEND;TZID=Europe/Berlin:20261125T213000
-SUMMARY:hellhörig: Saiten-Bilder – Zitherorchester
-LOCATION:Reaktorhalle\, Luisenstraße 37a\, 80333 München\, Deutschland
-DESCRIPTION:Neue Zitherorchesterfassung von Mussorgskys Bilder einer Ausste
- llung\; Promenade-Motiv verbindet alte und neue Musik.\nPreis: Eintritt fr
- ei\nTicket-/Anmeldestatus: Eintritt frei\; keine Ticket- oder Pflichtanmel
- dung ausgewiesen\nGeprüfter Buchungsweg: Offizielle Veranstaltungsseite b
- estätigt freien Eintritt bzw. nennt keine Anmeldepflicht.\nHinweis: Carl-
- Orff-Auditorium\, Reaktorhallenkomplex\; genaue Raumangabe im Original.\nE
- ndzeit geschätzt.\nVeranstaltungslink: https://hmtm.de/veranstaltungen/he
- llhoerig-saiten-bilder/
-URL:https://hmtm.de/veranstaltungen/hellhoerig-saiten-bilder/
-STATUS:CONFIRMED
+UID:18173c62-2c0e-5285-9ac7-2cd080ab315e@muc-cal
+DTSTAMP:20261126T075351Z
+DTSTART;TZID=Europe/Berlin:20261201T190000
+DTEND;TZID=Europe/Berlin:20261201T203000
+SUMMARY:Die USA nach den Midterm Elections
+LOCATION:Amerikahaus
+DESCRIPTION:Politisches Fachgespräch mit Volker Depkat\, Norbert Lammert\,
+  Ursula Münch und weiteren Gästen.\nEintritt frei\nAnmeldeplätze trotz 
+ Recherche nicht feststellbar\nOffizielle Partnerseite\; Amerikahaus-Buchun
+ gszugriff nicht möglich\nhttps://www.nsdoku.de/programm/aktuell/detailsei
+ te/die-usa-nach-den-midterm-elections-2720\nEndzeit geschätzt.
+URL:https://www.nsdoku.de/programm/aktuell/detailseite/die-usa-nach-den-mid
+ term-elections-2720
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: hellhörig: Saiten-Bilder – Zitherorchester
 TRIGGER:-P1D
+DESCRIPTION:Erinnerung: Die USA nach den Midterm Elections
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Erinnerung: hellhörig: Saiten-Bilder – Zitherorchester
 TRIGGER:-PT2H
+DESCRIPTION:Erinnerung: Die USA nach den Midterm Elections
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adede897-63be-5bb1-bd81-d3c3b11b44ff@muc-cal
+DTSTAMP:20261126T075351Z
+DTSTART;TZID=Europe/Berlin:20261201T190000
+DTEND;TZID=Europe/Berlin:20261201T203000
+SUMMARY:Salon Luitpold: Ballett Extra – Carpathia
+LOCATION:Café Luitpold
+DESCRIPTION:Gespräch zum Mythos der Untoten als Stoff für Edward Clugs Ba
+ llett.\n6–52 €\nTicketverfügbarkeit trotz Recherche nicht feststellba
+ r\nOffizieller Produktshop\; Variantenbestand nicht nachweisbar\nhttps://w
+ ww.cafe-luitpold.de/produkt/salon-luitpold-ballett-extra-zu-edward-clugs-b
+ allett-carpathia-der-mythos-der-untoten-01-12-2026-19-uhr/\nEndzeit gesch
+ ätzt.
+URL:https://www.cafe-luitpold.de/produkt/salon-luitpold-ballett-extra-zu-ed
+ ward-clugs-ballett-carpathia-der-mythos-der-untoten-01-12-2026-19-uhr/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Erinnerung: Salon Luitpold: Ballett Extra – Carpathia
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Erinnerung: Salon Luitpold: Ballett Extra – Carpathia
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f86c03e3-b361-502a-bbaf-e5cacabd2ecd@muc-cal
+DTSTAMP:20261126T075351Z
+DTSTART;TZID=Europe/Berlin:20261201T190000
+DTEND;TZID=Europe/Berlin:20261201T203000
+SUMMARY:Artist Talk mit Dana von Suffrin und Christiane Huber
+LOCATION:Monacensia
+DESCRIPTION:Entstehung eines Hörspiels anhand von Hörbeispielen und küns
+ tlerischer Zusammenarbeit.\nEintritt frei\nAnmeldeplätze trotz Recherche 
+ nicht feststellbar\nE-Mail-Anmeldung laut Veranstalter\; Bestand nicht öf
+ fentlich\nhttps://www.muenchner-stadtbibliothek.de/veranstaltungen/details
+ /artist-talk-mit-dana-von-suffrin-und-christiane-huber-45228\nEndzeit gesc
+ hätzt.
+URL:https://www.muenchner-stadtbibliothek.de/veranstaltungen/details/artist
+ -talk-mit-dana-von-suffrin-und-christiane-huber-45228
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Erinnerung: Artist Talk mit Dana von Suffrin und Christiane Hub
+ er
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Erinnerung: Artist Talk mit Dana von Suffrin und Christiane Hub
+ er
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7b6b48f5-9468-5556-b9b6-0ea21e98cff9@muc-cal
+DTSTAMP:20261126T075351Z
+DTSTART;TZID=Europe/Berlin:20261202T190000
+DTEND;TZID=Europe/Berlin:20261202T203000
+SUMMARY:Salon Luitpold: Im Herzen der Macht – Kai Michel
+LOCATION:Café Luitpold
+DESCRIPTION:Archäologische Forschung hinter den nationalen Ursprungsmythen
+  Deutschlands.\n6–52 €\nTicketverfügbarkeit trotz Recherche nicht fes
+ tstellbar\nOffizieller Produktshop\; Variantenbestand nicht nachweisbar\nh
+ ttps://www.cafe-luitpold.de/produkt/salon-luitpold-im-herzen-der-macht-ein
+ -archaeologischer-krimi-ueber-die-wahren-urspruenge-deutschlands-mit-kai-m
+ ichel-und-moritz-schuffel-02-12-2026-19-uhr/\nEndzeit geschätzt.
+URL:https://www.cafe-luitpold.de/produkt/salon-luitpold-im-herzen-der-macht
+ -ein-archaeologischer-krimi-ueber-die-wahren-urspruenge-deutschlands-mit-k
+ ai-michel-und-moritz-schuffel-02-12-2026-19-uhr/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Erinnerung: Salon Luitpold: Im Herzen der Macht – Kai Michel
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Erinnerung: Salon Luitpold: Im Herzen der Macht – Kai Michel
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6e0e9052-ebdb-5ca0-a229-94cd75164667@muc-cal
+DTSTAMP:20261126T075351Z
+DTSTART;TZID=Europe/Berlin:20261202T193000
+DTEND;TZID=Europe/Berlin:20261202T202500
+SUMMARY:Triptych – Lewis Major
+LOCATION:Tollwood\, Grand Chapiteau
+DESCRIPTION:Deutschlandpremiere eines zeitgenössischen Tanztriptychons aus
+  Körper\, Licht und Klang.\n39–59 €\nTicketverfügbarkeit trotz Reche
+ rche nicht feststellbar\nOffizielle Programmseite und München Ticket Webs
+ hop\; kein gesicherter Platzbestand\nhttps://www.tollwood.de/veranstaltung
+ en/2026/triptych/
+URL:https://www.tollwood.de/veranstaltungen/2026/triptych/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Erinnerung: Triptych – Lewis Major
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Erinnerung: Triptych – Lewis Major
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ae9653ae-9f52-5d9d-a0c8-2e46acece2a8@muc-cal
+DTSTAMP:20261126T075351Z
+DTSTART;TZID=Europe/Berlin:20261202T200000
+DTEND;TZID=Europe/Berlin:20261202T223000
+SUMMARY:Orchestre National de France
+LOCATION:Isarphilharmonie
+DESCRIPTION:Julia Fischer und Daniel Müller-Schott: Brahms-Doppelkonzert\,
+  Berlioz und Dvořák.\nab 57\,20 € zzgl. Gebühren\nTicketverfügbarkei
+ t trotz Recherche nicht feststellbar\nVeranstalterseite und Ticketangebot\
+ ; Bestand nicht verifiziert\nhttps://www.muenchenmusik.de/mm/veranstaltung
+ en/orchestre-national-de-france-21226\nEndzeit geschätzt.
+URL:https://www.muenchenmusik.de/mm/veranstaltungen/orchestre-national-de-f
+ rance-21226
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Erinnerung: Orchestre National de France
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Erinnerung: Orchestre National de France
 END:VALARM
 END:VEVENT
 END:VCALENDAR
