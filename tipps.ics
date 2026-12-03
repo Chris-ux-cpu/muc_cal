@@ -1,9 +1,9 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Muenchen Kulturtipps//Kuratierte Wochenauswahl//DE
+PRODID:-//Muenchen Kulturtipps//Wochenauswahl//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:München Kulturtipps 03.–09.12.2026
+X-WR-CALNAME:Münchner Kulturtipps 03.–09.12.2026
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VTIMEZONE
 TZID:Europe/Berlin
@@ -24,22 +24,18 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:c8cf3a2e-d186-5a4b-aff4-065f9179fbf0@muc-cal.chris-ux-cpu
-DTSTAMP:20261203T083748Z
+UID:4dbd0acccb3727db38877880f7@muc-cal.chris-ux-cpu
+DTSTAMP:20261203T100000Z
 DTSTART;TZID=Europe/Berlin:20261203T190000
 DTEND;TZID=Europe/Berlin:20261203T203000
 SUMMARY:Grün über alles? Vom Raubbau zur Generativität
 LOCATION:Bayerische Akademie der Schönen Künste\, Max-Joseph-Platz 3\, 80
  539 München
-DESCRIPTION:Gerhard Schmitt diskutiert anhand von Singapur\, wie Städte me
- hr Ressourcen erzeugen als verbrauchen können\; Einführung Winfried Nerd
- inger. Konkrete Stadtforschung und politische Gestaltungsfragen.\n\nPreis:
-  Eintritt frei\n\nZugang / Verfügbarkeit: Freier Zugang ohne Anmeldung\; 
- kostenlose Platzkarten ab 18:00 Uhr am Haupteingang der Residenz.\n\nZulet
- zt geprüft: 2026-12-03T08:31:16Z\n\nVeranstaltungslink: https://www.badsk
- .de/veranstaltungen/2026/gr%C3%BCn-%C3%BCber-alles-vom-raubbau-zur-generat
- ivit%C3%A4t\n\nEndzeit geschätzt\; keine verlässlich veröffentlichte En
- dzeit gefunden.
+DESCRIPTION:Gerhard Schmitt und Winfried Nerdinger über produktive Stadten
+ twicklung und Singapur.\n\nPreis: Eintritt frei\n\nZugang: Frei\; Platzkar
+ ten ab 18 Uhr\n\nVeranstaltungslink: https://www.badsk.de/veranstaltungen/
+ 2026/gr%C3%BCn-%C3%BCber-alles-vom-raubbau-zur-generativit%C3%A4t\n\nEndze
+ it geschätzt (keine verlässliche veröffentlichte Endzeit gefunden).
 URL:https://www.badsk.de/veranstaltungen/2026/gr%C3%BCn-%C3%BCber-alles-vom
  -raubbau-zur-generativit%C3%A4t
 STATUS:CONFIRMED
@@ -56,20 +52,17 @@ DESCRIPTION:Erinnerung: Grün über alles? Vom Raubbau zur Generativität
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:8725638b-86f7-5b19-8a67-804997075eaf@muc-cal.chris-ux-cpu
-DTSTAMP:20261203T083748Z
+UID:49adf2992b9fe1504b51d46a41@muc-cal.chris-ux-cpu
+DTSTAMP:20261203T100000Z
 DTSTART;TZID=Europe/Berlin:20261203T190000
 DTEND;TZID=Europe/Berlin:20261203T203000
 SUMMARY:Michaela Benthaus: Zwischen Schwerkraft und Schwerelosigkeit
-LOCATION:Gasteig HP8\, Projektor\, Hans-Preißinger-Straße 8\, 81379 Münc
- hen
-DESCRIPTION:Lesung und Gespräch mit der Raumfahrtingenieurin über ihren W
- eg zum suborbitalen Raumflug\, technische Möglichkeiten und Selbstbestimm
- ung.\n\nPreis: Eintritt frei\n\nZugang / Verfügbarkeit: Freier Zugang ohn
- e Anmeldung.\n\nZuletzt geprüft: 2026-12-03T08:31:16Z\n\nVeranstaltungsli
- nk: https://www.gasteig.de/veranstaltungen/zwischen-schwerkraft-und-schwer
- elosigkeit/\n\nEndzeit geschätzt\; keine verlässlich veröffentlichte En
- dzeit gefunden.
+LOCATION:Gasteig HP8\, Projektor\, Hans-Preißinger-Straße 8\, München
+DESCRIPTION:Raumfahrt-Ingenieurin über suborbitalen Raumflug und Selbstbes
+ timmung.\n\nPreis: Eintritt frei\n\nZugang: Frei\, ohne Anmeldung\n\nVeran
+ staltungslink: https://www.gasteig.de/veranstaltungen/zwischen-schwerkraft
+ -und-schwerelosigkeit/\n\nEndzeit geschätzt (keine verlässliche veröffe
+ ntlichte Endzeit gefunden).
 URL:https://www.gasteig.de/veranstaltungen/zwischen-schwerkraft-und-schwere
  losigkeit/
 STATUS:CONFIRMED
@@ -88,19 +81,44 @@ DESCRIPTION:Erinnerung: Michaela Benthaus: Zwischen Schwerkraft und Schwere
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:70cf548c-3b35-5a5f-b11e-d26c5a18bbf0@muc-cal.chris-ux-cpu
-DTSTAMP:20261203T083748Z
+UID:12ec787d1e5d1e11f91bdd6838@muc-cal.chris-ux-cpu
+DTSTAMP:20261203T100000Z
+DTSTART;TZID=Europe/Berlin:20261203T190000
+DTEND;TZID=Europe/Berlin:20261203T203000
+SUMMARY:NEIN: Gegen die Militarisierung der Gegenwart
+LOCATION:NS-Dokumentationszentrum München\, Max-Mannheimer-Platz 1\, Münc
+ hen
+DESCRIPTION:Mithu Sanyal und Mirjam Zadoff über Pazifismus und Friedenspol
+ itik.\n\nPreis: Eintritt frei\n\nZugang: Frei\, ohne Anmeldung\n\nVeransta
+ ltungslink: https://www.nsdoku.de/programm/aktuell/detailseite/nein-gegen-
+ die-militarisierung-der-gegenwart-2722\n\nEndzeit geschätzt (keine verlä
+ ssliche veröffentlichte Endzeit gefunden).
+URL:https://www.nsdoku.de/programm/aktuell/detailseite/nein-gegen-die-milit
+ arisierung-der-gegenwart-2722
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Erinnerung: NEIN: Gegen die Militarisierung der Gegenwart
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Erinnerung: NEIN: Gegen die Militarisierung der Gegenwart
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:63d95c24e10aa15820a860bea6@muc-cal.chris-ux-cpu
+DTSTAMP:20261203T100000Z
 DTSTART;TZID=Europe/Berlin:20261203T190000
 DTEND;TZID=Europe/Berlin:20261203T200000
 SUMMARY:Zukünfte auf Probe
-LOCATION:Deutsches Theatermuseum\, Galeriestraße 4a\, 80539 München
-DESCRIPTION:Forschungsgespräch über Simulationen künftiger Lebensräume:
-  von Antarktis und Atacama bis zur Mondmission\, ergänzt um Baumarchive u
- nd KI. Mit Clemens Finkelstein\, Susanne Quitmann und Marcel Kückelhaus\;
-  Moderation Christopher Balme.\n\nPreis: Eintritt frei\n\nZugang / Verfüg
- barkeit: Eintritt frei\; keine Anmeldung ausgewiesen.\n\nZuletzt geprüft:
-  2026-12-03T08:31:16Z\n\nVeranstaltungslink: https://www.deutschestheaterm
- useum.de/de/programm/zukuenfte-auf-probe
+LOCATION:Deutsches Theatermuseum\, Galeriestraße 4a\, München
+DESCRIPTION:Forschungsgespräch über Simulationen künftiger Lebensräume\
+ , Theater und KI.\n\nPreis: Eintritt frei\n\nZugang: Frei\n\nVeranstaltung
+ slink: https://www.deutschestheatermuseum.de/de/programm/zukuenfte-auf-pro
+ be\n\nEndzeit laut veröffentlichtem Programm.
 URL:https://www.deutschestheatermuseum.de/de/programm/zukuenfte-auf-probe
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -116,91 +134,16 @@ DESCRIPTION:Erinnerung: Zukünfte auf Probe
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10084b7d-2f55-5452-ad93-1726bea9ff1d@muc-cal.chris-ux-cpu
-DTSTAMP:20261203T083748Z
-DTSTART;TZID=Europe/Berlin:20261203T190000
-DTEND;TZID=Europe/Berlin:20261203T203000
-SUMMARY:Barcelona moderna – Kammerkonzert der Orchesterakademie
-LOCATION:Erlöserkirche Schwabing\, Ungererstraße 13\, München
-DESCRIPTION:Die Orchesterakademie der Münchner Philharmoniker und die Kuns
- thalle setzen den katalanischen Modernisme um 1900 in ein kammermusikalisc
- hes Programm. Die Jugendstilarchitektur der Erlöserkirche gehört zum Kon
- text. Konkrete Werkfolge nicht veröffentlicht.\n\nPreis: 30 € regulär
- \; ermäßigt 20 €\n\nZugang / Verfügbarkeit: Ticketverfügbarkeit trot
- z Recherche nicht feststellbar\n\nPrüfung: Veranstalterseite und TicketFr
- itz geprüft. Nur Abendkasse ab 18:30 Uhr mit Barzahlung ausgewiesen\; akt
- ueller Restbestand nicht veröffentlicht.\n\nZuletzt geprüft: 2026-12-03T
- 08:31:24Z\n\nVeranstaltungslink: https://www.mphil.de/konzerte-und-karten/
- kalender/konzerte/kammerkonzert-der-orchesterakademie-2026-12-03\n\nEndzei
- t geschätzt\; keine verlässlich veröffentlichte Endzeit gefunden.
-URL:https://www.mphil.de/konzerte-und-karten/kalender/konzerte/kammerkonzer
- t-der-orchesterakademie-2026-12-03
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:Erinnerung: Barcelona moderna – Kammerkonzert der Orchesterak
- ademie
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT2H
-DESCRIPTION:Erinnerung: Barcelona moderna – Kammerkonzert der Orchesterak
- ademie
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:aeaa1958-c42c-5197-bf3a-0fbcb119aee3@muc-cal.chris-ux-cpu
-DTSTAMP:20261203T083748Z
-DTSTART;TZID=Europe/Berlin:20261203T190000
-DTEND;TZID=Europe/Berlin:20261203T203000
-SUMMARY:NEIN: Gegen die Militarisierung der Gegenwart – Mithu Sanyal und 
- Mirjam Zadoff
-LOCATION:NS-Dokumentationszentrum München\, Max-Mannheimer-Platz 1\, 80333
-  München
-DESCRIPTION:Politisches Gespräch über Zeitenwende\, Pazifismus und Friede
- nspolitik mit der Essayistin Mithu Sanyal und der Historikerin Mirjam Zado
- ff.\n\nPreis: Eintritt frei\n\nZugang / Verfügbarkeit: Eintritt frei\, oh
- ne Anmeldung\n\nZuletzt geprüft: 2026-12-03T08:30:29Z\n\nVeranstaltungsli
- nk: https://www.nsdoku.de/programm/aktuell/detailseite/nein-gegen-die-mili
- tarisierung-der-gegenwart-2722\n\nEndzeit geschätzt\; keine verlässlich 
- veröffentlichte Endzeit gefunden.
-URL:https://www.nsdoku.de/programm/aktuell/detailseite/nein-gegen-die-milit
- arisierung-der-gegenwart-2722
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:Erinnerung: NEIN: Gegen die Militarisierung der Gegenwart – M
- ithu Sanyal und Mirjam Zadoff
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT2H
-DESCRIPTION:Erinnerung: NEIN: Gegen die Militarisierung der Gegenwart – M
- ithu Sanyal und Mirjam Zadoff
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:f596e2bd-5cd4-5262-bac0-76c8ffca627f@muc-cal.chris-ux-cpu
-DTSTAMP:20261203T083748Z
+UID:35ac8bd606a26ab24ec8102ae0@muc-cal.chris-ux-cpu
+DTSTAMP:20261203T100000Z
 DTSTART;TZID=Europe/Berlin:20261203T193000
 DTEND;TZID=Europe/Berlin:20261203T202500
 SUMMARY:Triptych – Lewis Major Projects
-LOCATION:Tollwood Winterfestival\, Grand Chapiteau\, Theresienwiese\, Münc
- hen
-DESCRIPTION:Deutschlandpremiere eines dreiteiligen Abends des australischen
-  Choreografen Lewis Major: Prologue\, Unfolding und Epilogue entwickeln au
- s Körpern und präziser Lichtgestaltung wechselnde räumliche Bilder. 55 
- Minuten zeitgenössischer Tanz ohne Pause.\n\nPreis: 38 / 48 / 58 € regu
- lär im aktuellen Ticketshop\, ggf. Versandkosten\n\nZugang / Verfügbarke
- it: Tickets verfügbar\n\nZuletzt geprüft: 2026-12-03T09:32:23+01:00\n\nV
- eranstaltungslink: https://www.tollwood.de/veranstaltungen/2026/triptych/
- \n\nDauer 55 Minuten laut veranstaltungsspezifischer Angabe. Die allgemein
- e Veranstalter-Preistabelle nennt 39 / 49 / 59 €\; maßgeblich sind die 
- live geprüften Onlinepreise.
+LOCATION:Tollwood\, Grand Chapiteau\, Theresienwiese\, München
+DESCRIPTION:Zeitgenössischer Tanz in einer eigenständigen Licht- und Raum
+ dramaturgie.\n\nPreis: 39–59 € regulär\n\nZugang: Tickets verfügbar\
+ n\nVeranstaltungslink: https://www.tollwood.de/veranstaltungen/2026/tripty
+ ch/\n\nEndzeit laut veröffentlichtem Programm.
 URL:https://www.tollwood.de/veranstaltungen/2026/triptych/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -216,20 +159,17 @@ DESCRIPTION:Erinnerung: Triptych – Lewis Major Projects
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:3ee902be-ceda-525c-9a9f-7a476ea18456@muc-cal.chris-ux-cpu
-DTSTAMP:20261203T083748Z
+UID:992fe8db61398355c8cb643916@muc-cal.chris-ux-cpu
+DTSTAMP:20261203T100000Z
 DTSTART;TZID=Europe/Berlin:20261203T200000
 DTEND;TZID=Europe/Berlin:20261203T220000
 SUMMARY:LIX #33 – Pierre Jarawan\, Kaleb Erdmann und Rinah Lang
-LOCATION:HochX Theater und Live Art\, Entenbachstraße 37\, 81541 München
-DESCRIPTION:Kuratiertes Gespräch und Lesungen über Erinnern und Erzählve
- rfahren: Erdmann reflektiert den Erfurter Amoklauf\, Jarawan verbindet arm
- enische Geschichte mit Film und Raumfahrt\; Comiczeichnerin Rinah Lang erg
- änzt eine andere Form des Erzählens. Ihr Perimenopause-Comic ist ein Tei
- laspekt des Abends\, nicht dessen feministischer Kern.\n\nPreis: 10 € re
- gulär / 6 € ermäßigt\; Support bis 24 €\n\nZugang / Verfügbarkeit:
-  Tickets verfügbar\n\nZuletzt geprüft: 2026-12-03T08:29:51Z\n\nVeranstal
- tungslink: https://theater-hochx.de/veranstaltung/lix-33/
+LOCATION:HochX\, Entenbachstraße 37\, München
+DESCRIPTION:Kuratiertes Literaturformat über Erinnerung\, Amoklauf und Erz
+ ähltechniken.\n\nPreis: 10 €\, ermäßigt 6 €\n\nZugang: Tickets verf
+ ügbar\n\nVeranstaltungslink: https://theater-hochx.de/veranstaltung/lix-3
+ 3/\n\nEndzeit geschätzt (keine verlässliche veröffentlichte Endzeit gef
+ unden).
 URL:https://theater-hochx.de/veranstaltung/lix-33/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -247,88 +187,44 @@ DESCRIPTION:Erinnerung: LIX #33 – Pierre Jarawan\, Kaleb Erdmann und Rina
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:097ecfd9-018a-5148-b0ae-84652ca54ecd@muc-cal.chris-ux-cpu
-DTSTAMP:20261203T083748Z
-DTSTART;TZID=Europe/Berlin:20261203T200000
-DTEND;TZID=Europe/Berlin:20261203T220000
-SUMMARY:Trio Balagan – Noa Wildschut\, Pablo Barragán & Amadeus Wiesense
- e
-LOCATION:bosco\, Großer Saal\, Oberer Kirchenweg 1\, 82131 Gauting
-DESCRIPTION:Bartóks Contrasts und Paul Schoenfields Trio rahmen Brahms' er
- ste Violinsonate und zweite Klarinettensonate: profilierte Kammermusik mit
-  drei starken jungen Solisten. Einführung mit Heinrich Klug und dem Trio 
- um 19:15 Uhr.\n\nPreis: 42 €\; bis 25 Jahre 15 €\; Reservix zzgl. 2 
- € Servicegebühr je Bestellung\n\nZugang / Verfügbarkeit: Ticketverfüg
- barkeit trotz Recherche nicht feststellbar\n\nPrüfung: Veranstalterseite 
- und konkreter Reservix-Shop geprüft. Der Saalplan ließ sich wegen eines 
- WebGL-Fehlers nicht darstellen\; Bestand dadurch nicht prüfbar.\n\nZuletz
- t geprüft: 2026-12-03T08:31:24Z\n\nVeranstaltungslink: https://bosco-gaut
- ing.de/veranstaltungen/noa-wildschut-pablo-barragan-amadeus-wiesensee\n\nE
- ndzeit geschätzt\; keine verlässlich veröffentlichte Endzeit gefunden.
-URL:https://bosco-gauting.de/veranstaltungen/noa-wildschut-pablo-barragan-a
- madeus-wiesensee
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:Erinnerung: Trio Balagan – Noa Wildschut\, Pablo Barragán & 
- Amadeus Wiesensee
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT2H
-DESCRIPTION:Erinnerung: Trio Balagan – Noa Wildschut\, Pablo Barragán & 
- Amadeus Wiesensee
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:16f85fb8-b1cf-5e82-a204-0bcacc5ce06f@muc-cal.chris-ux-cpu
-DTSTAMP:20261203T083748Z
+UID:f513760772609970510e674f13@muc-cal.chris-ux-cpu
+DTSTAMP:20261203T100000Z
 DTSTART;TZID=Europe/Berlin:20261203T200000
 DTEND;TZID=Europe/Berlin:20261203T213000
-SUMMARY:Zwischenruf: Ostalgie\, Nostalgie – mit Cathrin Kahlweit\, Volker
-  Weiß und Lukas Rietzschel
-LOCATION:Residenztheater\, Marstall\, Marstallplatz 4\, 80539 München
-DESCRIPTION:Osteuropaexpertin Cathrin Kahlweit\, Historiker Volker Weiß un
- d Schriftsteller Lukas Rietzschel verbinden Analyse rechter Geschichtspoli
- tik mit DDR- und Nachwendeerfahrung: Woher kommt die Sehnsucht nach autori
- tärer Ordnung?\n\nPreis: 25 €\n\nZugang / Verfügbarkeit: Tickets verf
- ügbar\n\nZuletzt geprüft: 2026-12-03T08:29:51Z\n\nVeranstaltungslink: ht
- tps://www.residenztheater.de/stuecke/detail/zwischenruf\n\nEndzeit geschä
- tzt\; keine verlässlich veröffentlichte Endzeit gefunden.
+SUMMARY:Zwischenruf: Ostalgie\, Nostalgie
+LOCATION:Residenztheater\, Marstall\, Marstallplatz 4\, München
+DESCRIPTION:Cathrin Kahlweit\, Volker Weiß und Lukas Rietzschel über auto
+ ritäre Sehnsucht und Geschichtsbilder.\n\nPreis: 25 €\n\nZugang: Ticket
+ s verfügbar\n\nVeranstaltungslink: https://www.residenztheater.de/stuecke
+ /detail/zwischenruf\n\nEndzeit geschätzt (keine verlässliche veröffentl
+ ichte Endzeit gefunden).
 URL:https://www.residenztheater.de/stuecke/detail/zwischenruf
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Erinnerung: Zwischenruf: Ostalgie\, Nostalgie – mit Cathrin K
- ahlweit\, Volker Weiß und Lukas Rietzschel
+DESCRIPTION:Erinnerung: Zwischenruf: Ostalgie\, Nostalgie
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT2H
-DESCRIPTION:Erinnerung: Zwischenruf: Ostalgie\, Nostalgie – mit Cathrin K
- ahlweit\, Volker Weiß und Lukas Rietzschel
+DESCRIPTION:Erinnerung: Zwischenruf: Ostalgie\, Nostalgie
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:f57d8c15-be03-57b9-abec-2265bd3d7d14@muc-cal.chris-ux-cpu
-DTSTAMP:20261203T083748Z
+UID:fbf6e689d1ef316b6262a54c27@muc-cal.chris-ux-cpu
+DTSTAMP:20261203T100000Z
 DTSTART;TZID=Europe/Berlin:20261204T190000
 DTEND;TZID=Europe/Berlin:20261204T210000
-SUMMARY:Comic als Medium der Grenzerkundung – Eröffnung der Comicexpansi
- on 3
-LOCATION:Literaturhaus München\, Saal\, Salvatorplatz 1\, 80333 München
-DESCRIPTION:Besonders eigenständiges Format: Zhenya Oliinyk spricht über 
- Zeichnen im Krieg\; Barbara Yelin und Domi Wendland diskutieren Grenzen de
- r Wahrnehmung. Anschließend wird Wendlands Comic mit Florian Eibs Audiode
- skription in ein gemeinsames Hör- und Leseerlebnis übersetzt.\n\nPreis: 
- 10 € / 5 €\; Reservix zzgl. 2 € pro Bestellung\n\nZugang / Verfügba
- rkeit: Tickets verfügbar\n\nZuletzt geprüft: 2026-12-03T08:29:51Z\n\nVer
- anstaltungslink: https://www.literaturhaus-muenchen.de/veranstaltung/comic
- -als-medium-der-grenzerkundung/
+SUMMARY:Comic als Medium der Grenzerkundung – Comicexpansion 3
+LOCATION:Literaturhaus\, Salvatorplatz 1\, München
+DESCRIPTION:Krieg zeichnen\, Bildsprache und Audiodeskription: Zhenya Oliin
+ yk\, Barbara Yelin und Domi Wendland.\n\nPreis: 10 €\, ermäßigt 5 €\
+ , zzgl. Gebühr\n\nZugang: Tickets verfügbar\n\nVeranstaltungslink: https
+ ://www.literaturhaus-muenchen.de/veranstaltung/comic-als-medium-der-grenze
+ rkundung/\n\nEndzeit geschätzt (keine verlässliche veröffentlichte Endz
+ eit gefunden).
 URL:https://www.literaturhaus-muenchen.de/veranstaltung/comic-als-medium-de
  r-grenzerkundung/
 STATUS:CONFIRMED
@@ -336,101 +232,27 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Erinnerung: Comic als Medium der Grenzerkundung – Eröffnung 
- der Comicexpansion 3
+DESCRIPTION:Erinnerung: Comic als Medium der Grenzerkundung – Comicexpans
+ ion 3
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT2H
-DESCRIPTION:Erinnerung: Comic als Medium der Grenzerkundung – Eröffnung 
- der Comicexpansion 3
+DESCRIPTION:Erinnerung: Comic als Medium der Grenzerkundung – Comicexpans
+ ion 3
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:4e67dcf3-dafd-5c94-9f3b-463ee3b40e55@muc-cal.chris-ux-cpu
-DTSTAMP:20261203T083748Z
-DTSTART;TZID=Europe/Berlin:20261204T190000
-DTEND;TZID=Europe/Berlin:20261204T210000
-SUMMARY:Dezember in Paris – französische Kammermusik
-LOCATION:Schloss Nymphenburg\, Johannissaal\, München
-DESCRIPTION:Ein inhaltlich geschlossenes französisches Kammermusikprogramm
-  über Erinnerung und Vergänglichkeit: Faurés erstes Klavierquintett bil
- det das Zentrum\, dazu Lili Boulangers D’un soir triste\, Chaussons Poè
- me sowie Debussy und Ravel. Mit Kei Solvang\, Simon Luethy\, Erik Maier\, 
- Kairi Fuse und Constantin Heise\; persönliche Einführungen.\n\nPreis: 41
-  € Standard\, zzgl. 0\,50 € pro Ticket und 4\,5 % pro Bestellung\n\nZu
- gang / Verfügbarkeit: Tickets verfügbar\n\nZuletzt geprüft: 2026-12-03T
- 08:33:29Z\n\nVeranstaltungslink: https://elysiumconcerts.com/konzerte/deze
- mber-in-paris/\n\nVeranstalter veröffentlicht ca. 2 Stunden inklusive Pau
- se\; Endzeit aus dieser ungefähren Dauer abgeleitet. Endzeit aus der ver
- öffentlichten ungefähren Dauer geschätzt.\n\nEndzeit geschätzt\; keine
-  verlässlich veröffentlichte Endzeit gefunden.
-URL:https://elysiumconcerts.com/konzerte/dezember-in-paris/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:Erinnerung: Dezember in Paris – französische Kammermusik
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT2H
-DESCRIPTION:Erinnerung: Dezember in Paris – französische Kammermusik
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:49ab7357-1f68-5d5f-8d31-f0341b47f9d2@muc-cal.chris-ux-cpu
-DTSTAMP:20261203T083748Z
-DTSTART;TZID=Europe/Berlin:20261204T193000
-DTEND;TZID=Europe/Berlin:20261204T213000
-SUMMARY:Hayato Sumino – Chopin Orbit
-LOCATION:Prinzregententheater\, Prinzregentenplatz 12\, München
-DESCRIPTION:Ein überwiegend klassischer Klavierabend mit Chopins komplette
- r zweiter Sonate und weiteren großen Klavierwerken. Die konkrete Idee ist
-  ein Dialog zwischen Chopins Formen\, Adès' Mazurka und Suminos eigenen m
- usikalischen Antworten\; darunter eine Improvisation über das Berceuse-Os
- tinato.\n\nPreis: veröffentlichter Preis ab 54 €\, zzgl. 2 € Systemge
- bühr/Ticket und ggf. 4 € je Bestellung\; tatsächlicher Abendkassenprei
- s unbekannt\n\nZugang / Verfügbarkeit: Ticketverfügbarkeit trotz Recherc
- he nicht feststellbar\n\nPrüfung: MünchenMusik und München Ticket gepr
- üft: Onlinevorverkauf beendet\; mögliche Restkarten an der Abendkasse ni
- cht bestätigt.\n\nZuletzt geprüft: 2026-12-03T08:31:24Z\n\nVeranstaltung
- slink: https://www.muenchenmusik.de/mm/veranstaltungen/hayato-sumino-41226
- \n\nEndzeit geschätzt\; keine verlässlich veröffentlichte Endzeit gefun
- den.
-URL:https://www.muenchenmusik.de/mm/veranstaltungen/hayato-sumino-41226
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:Erinnerung: Hayato Sumino – Chopin Orbit
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT2H
-DESCRIPTION:Erinnerung: Hayato Sumino – Chopin Orbit
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:8da2451a-ed44-5cc0-a49a-a7456cdf3c1b@muc-cal.chris-ux-cpu
-DTSTAMP:20261203T083748Z
+UID:dc67848240f70674497f9a2b6e@muc-cal.chris-ux-cpu
+DTSTAMP:20261203T100000Z
 DTSTART;TZID=Europe/Berlin:20261204T193000
 DTEND;TZID=Europe/Berlin:20261204T202500
 SUMMARY:Triptych – Lewis Major Projects
-LOCATION:Tollwood Winterfestival\, Grand Chapiteau\, Theresienwiese\, Münc
- hen
-DESCRIPTION:Deutschlandpremiere eines dreiteiligen Abends des australischen
-  Choreografen Lewis Major: Prologue\, Unfolding und Epilogue entwickeln au
- s Körpern und präziser Lichtgestaltung wechselnde räumliche Bilder. 55 
- Minuten zeitgenössischer Tanz ohne Pause.\n\nPreis: 38 / 48 / 58 € regu
- lär im aktuellen Ticketshop\, ggf. Versandkosten\n\nZugang / Verfügbarke
- it: Tickets verfügbar\n\nZuletzt geprüft: 2026-12-03T09:32:23+01:00\n\nV
- eranstaltungslink: https://www.tollwood.de/veranstaltungen/2026/triptych/
- \n\nDauer 55 Minuten laut veranstaltungsspezifischer Angabe. Die allgemein
- e Veranstalter-Preistabelle nennt 39 / 49 / 59 €\; maßgeblich sind die 
- live geprüften Onlinepreise.
+LOCATION:Tollwood\, Grand Chapiteau\, Theresienwiese\, München
+DESCRIPTION:Zeitgenössischer Tanz in einer eigenständigen Licht- und Raum
+ dramaturgie.\n\nPreis: 39–59 € regulär\n\nZugang: Tickets verfügbar\
+ n\nVeranstaltungslink: https://www.tollwood.de/veranstaltungen/2026/tripty
+ ch/\n\nEndzeit laut veröffentlichtem Programm.
 URL:https://www.tollwood.de/veranstaltungen/2026/triptych/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -446,21 +268,18 @@ DESCRIPTION:Erinnerung: Triptych – Lewis Major Projects
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:f58c05cf-2913-5bb8-8a8b-dab3581f96eb@muc-cal.chris-ux-cpu
-DTSTAMP:20261203T083748Z
+UID:182d050c4fc992aeae0bfe9fc1@muc-cal.chris-ux-cpu
+DTSTAMP:20261203T100000Z
 DTSTART;TZID=Europe/Berlin:20261204T200000
 DTEND;TZID=Europe/Berlin:20261204T220000
 SUMMARY:Danton
 LOCATION:Münchner Kammerspiele\, Schauspielhaus\, Maximilianstraße 26–2
  8\, München
-DESCRIPTION:Post Paradies entwickelt mit dem Ensemble Büchners Revolutions
- stoff über drei historische europäische Umbruchsmomente weiter. Der Aben
- d fragt nach Gewalt\, Radikalisierung und politischer Handlungsfähigkeit
- \; eine eigenständige politische Theaterarbeit zum 100-jährigen Schauspi
- elhaus-Jubiläum.\n\nPreis: 18–54 € regulär für diesen Termin\n\nZug
- ang / Verfügbarkeit: Tickets verfügbar\n\nZuletzt geprüft: 2026-12-03T0
- 9:32:23+01:00\n\nVeranstaltungslink: https://www.muenchner-kammerspiele.de
- /de/programm/51507-danton?activity=53891
+DESCRIPTION:Post Paradies verbindet Büchners Revolutionstext mit historisc
+ hen Umbrüchen und heutiger Politik.\n\nPreis: 18–54 €\n\nZugang: Tick
+ ets verfügbar\n\nVeranstaltungslink: https://www.muenchner-kammerspiele.d
+ e/de/programm/51507-danton?activity=53891\n\nEndzeit geschätzt (keine ver
+ lässliche veröffentlichte Endzeit gefunden).
 URL:https://www.muenchner-kammerspiele.de/de/programm/51507-danton?activity
  =53891
 STATUS:CONFIRMED
@@ -477,55 +296,18 @@ DESCRIPTION:Erinnerung: Danton
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:3b45bb2a-b1a6-5770-b413-9847e870f97a@muc-cal.chris-ux-cpu
-DTSTAMP:20261203T083748Z
-DTSTART;TZID=Europe/Berlin:20261204T200000
-DTEND;TZID=Europe/Berlin:20261204T220000
-SUMMARY:der/gelbe/klang: Stummfilmkonzert – Buster Keaton @ Martin Matalo
- n
-LOCATION:schwere reiter\, Dachauer Straße 114a\, 80636 München
-DESCRIPTION:Martin Matalons 2021 komponierte Partituren zu drei Keaton-Kurz
- filmen bilden eine eigene Beziehung zwischen Filmschnitt\, musikalischer Z
- eit und szenischer Komik. Spezialistenensemble der/gelbe/klang unter Arman
- do Merino\; konkrete zeitgenössische Komposition statt bloßer improvisie
- rter Filmuntermalung.\n\nPreis: 20 € regulär\; 14 € ermäßigt\; 6 
- € Schüler*innen\n\nZugang / Verfügbarkeit: Tickets verfügbar\n\nZulet
- zt geprüft: 2026-12-03T09:32:23+01:00\n\nVeranstaltungslink: https://schw
- erereiter.de/?tribe_events=der-gelbe-klang-stummfilmkonzert-buster-keaton-
- martin-matalon
-URL:https://schwerereiter.de/?tribe_events=der-gelbe-klang-stummfilmkonzert
- -buster-keaton-martin-matalon
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:Erinnerung: der/gelbe/klang: Stummfilmkonzert – Buster Keaton
-  @ Martin Matalon
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT2H
-DESCRIPTION:Erinnerung: der/gelbe/klang: Stummfilmkonzert – Buster Keaton
-  @ Martin Matalon
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:80b3bd82-b059-57c5-ae29-b1c961356c79@muc-cal.chris-ux-cpu
-DTSTAMP:20261203T083748Z
+UID:6e52ac1792b0cb1564796e13f6@muc-cal.chris-ux-cpu
+DTSTAMP:20261203T100000Z
 DTSTART;TZID=Europe/Berlin:20261205T180000
 DTEND;TZID=Europe/Berlin:20261205T221000
 SUMMARY:Meister und Margarita
 LOCATION:Münchner Kammerspiele\, Schauspielhaus\, Maximilianstraße 26–2
  8\, München
-DESCRIPTION:Jette Steckels groß angelegte Bulgakow-Inszenierung nutzt fant
- astische Bilder\, Video und Schauspiel für einen politischen Stoff über 
- Kunst unter Zensur\, Macht und moralische Feigheit. Ein anspruchsvoller la
- nger Theaterabend (4 Stunden 10 Minuten inklusive Pause).\n\nPreis: 18–5
- 4 € regulär\n\nZugang / Verfügbarkeit: Tickets verfügbar\n\nZuletzt g
- eprüft: 2026-12-03T09:32:23+01:00\n\nVeranstaltungslink: https://www.muen
- chner-kammerspiele.de/de/programm/42859-meister-und-margarita?activity=538
- 62
+DESCRIPTION:Jette Steckels große Bulgakow-Inszenierung über Kunst unter Z
+ ensur\, Macht und moralische Feigheit.\n\nPreis: 18–54 €\n\nZugang: Ti
+ ckets verfügbar\n\nVeranstaltungslink: https://www.muenchner-kammerspiele
+ .de/de/programm/42859-meister-und-margarita?activity=53862\n\nEndzeit laut
+  veröffentlichtem Programm.
 URL:https://www.muenchner-kammerspiele.de/de/programm/42859-meister-und-mar
  garita?activity=53862
 STATUS:CONFIRMED
@@ -542,57 +324,17 @@ DESCRIPTION:Erinnerung: Meister und Margarita
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:c72495cd-b93e-57d0-aefa-6cc1ce20276c@muc-cal.chris-ux-cpu
-DTSTAMP:20261203T083748Z
-DTSTART;TZID=Europe/Berlin:20261205T190000
-DTEND;TZID=Europe/Berlin:20261205T210000
-SUMMARY:Münchner Philharmoniker – Gaffigan\, Piñeira: Korngold\, Willia
- ms\, Prokofjew
-LOCATION:Isarphilharmonie\, Gasteig HP8\, Hans-Preißinger-Straße 8\, Mün
- chen
-DESCRIPTION:John Williams' eigenständiges Hornkonzert mit Matías Piñeira
- \, kombiniert mit Korngolds Sea-Hawk-Ouvertüre und Prokofjews Romeo-und-J
- ulia-Ballettmusik. James Gaffigan leitet das Orchester\; der Schwerpunkt l
- iegt auf ausgearbeiteter sinfonischer Musik.\n\nPreis: 24–88 €\; U30 1
- 1/14/18 €\n\nZugang / Verfügbarkeit: Tickets verfügbar – nur wenige 
- Restplätze\n\nZuletzt geprüft: 2026-12-03T08:31:24Z\n\nVeranstaltungslin
- k: https://www.mphil.de/konzerte-und-karten/kalender/konzerte/prokofjew-ko
- rngold-williams-2026-12-05-19-00-00\n\nOffizieller Konzerttermin nennt Dau
- er ca. 2 Stunden. Endzeit aus der veröffentlichten ungefähren Dauer gesc
- hätzt.\n\nEndzeit geschätzt\; keine verlässlich veröffentlichte Endzei
- t gefunden.
-URL:https://www.mphil.de/konzerte-und-karten/kalender/konzerte/prokofjew-ko
- rngold-williams-2026-12-05-19-00-00
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:Erinnerung: Münchner Philharmoniker – Gaffigan\, Piñeira: K
- orngold\, Williams\, Prokofjew
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT2H
-DESCRIPTION:Erinnerung: Münchner Philharmoniker – Gaffigan\, Piñeira: K
- orngold\, Williams\, Prokofjew
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:f73e8a47-81c2-520e-9624-244845bb0825@muc-cal.chris-ux-cpu
-DTSTAMP:20261203T083748Z
+UID:5bfb10240f41dc8b0cad9a2a22@muc-cal.chris-ux-cpu
+DTSTAMP:20261203T100000Z
 DTSTART;TZID=Europe/Berlin:20261205T190000
 DTEND;TZID=Europe/Berlin:20261205T220000
 SUMMARY:Nicht vermuten – Fragen! Methoden des Erinnerns
-LOCATION:Habibi Kiosk der Münchner Kammerspiele\, München
-DESCRIPTION:Filmemacherin Yara Haskiel zeigt Material ihrer langjährigen R
- echerche zur sephardisch-jüdischen Familiengeschichte zwischen Thessaloni
- ki und München. Screening\, Gespräch und anschließender Workshop fragen
-  konkret nach verschwiegenen Geschichten\, Staatenlosigkeit und den Method
- en eigener Erinnerungsforschung.\n\nPreis: Eintritt frei\n\nZugang / Verf
- ügbarkeit: Eintritt frei\n\nZuletzt geprüft: 2026-12-03T09:32:23+01:00\n
- \nVeranstaltungslink: https://www.muenchner-kammerspiele.de/de/programm/55
- 311-nicht-vermuten-fragen
+LOCATION:Habibi Kiosk\, Münchner Kammerspiele\, München
+DESCRIPTION:Recherche zu sephardisch-jüdischer Familiengeschichte\; Film\,
+  Gespräch und Workshop.\n\nPreis: Eintritt frei\n\nZugang: Frei\n\nVerans
+ taltungslink: https://www.muenchner-kammerspiele.de/de/programm/55311-nich
+ t-vermuten-fragen\n\nEndzeit geschätzt (keine verlässliche veröffentlic
+ hte Endzeit gefunden).
 URL:https://www.muenchner-kammerspiele.de/de/programm/55311-nicht-vermuten-
  fragen
 STATUS:CONFIRMED
@@ -609,23 +351,16 @@ DESCRIPTION:Erinnerung: Nicht vermuten – Fragen! Methoden des Erinnerns
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:38342f0f-d83b-529f-99b3-5fd20dd19b3f@muc-cal.chris-ux-cpu
-DTSTAMP:20261203T083748Z
+UID:b32bacd6fb9d6becb3e9d24a9b@muc-cal.chris-ux-cpu
+DTSTAMP:20261203T100000Z
 DTSTART;TZID=Europe/Berlin:20261205T193000
 DTEND;TZID=Europe/Berlin:20261205T202500
 SUMMARY:Triptych – Lewis Major Projects
-LOCATION:Tollwood Winterfestival\, Grand Chapiteau\, Theresienwiese\, Münc
- hen
-DESCRIPTION:Deutschlandpremiere eines dreiteiligen Abends des australischen
-  Choreografen Lewis Major: Prologue\, Unfolding und Epilogue entwickeln au
- s Körpern und präziser Lichtgestaltung wechselnde räumliche Bilder. 55 
- Minuten zeitgenössischer Tanz ohne Pause.\n\nPreis: 38 / 48 / 58 € regu
- lär im aktuellen Ticketshop\, ggf. Versandkosten\n\nZugang / Verfügbarke
- it: Tickets verfügbar\n\nZuletzt geprüft: 2026-12-03T09:32:23+01:00\n\nV
- eranstaltungslink: https://www.tollwood.de/veranstaltungen/2026/triptych/
- \n\nDauer 55 Minuten laut veranstaltungsspezifischer Angabe. Die allgemein
- e Veranstalter-Preistabelle nennt 39 / 49 / 59 €\; maßgeblich sind die 
- live geprüften Onlinepreise.
+LOCATION:Tollwood\, Grand Chapiteau\, Theresienwiese\, München
+DESCRIPTION:Zeitgenössischer Tanz in einer eigenständigen Licht- und Raum
+ dramaturgie.\n\nPreis: 39–59 € regulär\n\nZugang: Tickets verfügbar\
+ n\nVeranstaltungslink: https://www.tollwood.de/veranstaltungen/2026/tripty
+ ch/\n\nEndzeit laut veröffentlichtem Programm.
 URL:https://www.tollwood.de/veranstaltungen/2026/triptych/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -641,59 +376,18 @@ DESCRIPTION:Erinnerung: Triptych – Lewis Major Projects
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:30e39ca4-79b8-5858-ab42-0c8fa073af4a@muc-cal.chris-ux-cpu
-DTSTAMP:20261203T083748Z
-DTSTART;TZID=Europe/Berlin:20261206T110000
-DTEND;TZID=Europe/Berlin:20261206T130000
-SUMMARY:Münchner Philharmoniker – Gaffigan\, Piñeira: Korngold\, Willia
- ms\, Prokofjew
-LOCATION:Isarphilharmonie\, Gasteig HP8\, Hans-Preißinger-Straße 8\, Mün
- chen
-DESCRIPTION:John Williams' Hornkonzert mit Matías Piñeira\, Korngolds Sea
- -Hawk-Ouvertüre und Prokofjews Romeo-und-Julia-Ballettmusik unter James G
- affigan.\n\nPreis: 24–88 €\; U30 11/14/18 €\n\nZugang / Verfügbarke
- it: Tickets verfügbar\n\nZuletzt geprüft: 2026-12-03T08:31:24Z\n\nVerans
- taltungslink: https://www.mphil.de/konzerte-und-karten/kalender/konzerte/p
- rokofjew-korngold-williams-2026-12-06-11-00-00\n\nIdentisches Programm zum
-  05.12.\; dort veröffentlicht ca. 2 Stunden. Endzeit für diesen Termin d
- araus abgeleitet und als geschätzt gekennzeichnet. Endzeit aus der veröf
- fentlichten ungefähren Dauer geschätzt.\n\nEndzeit geschätzt\; keine ve
- rlässlich veröffentlichte Endzeit gefunden.
-URL:https://www.mphil.de/konzerte-und-karten/kalender/konzerte/prokofjew-ko
- rngold-williams-2026-12-06-11-00-00
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:Erinnerung: Münchner Philharmoniker – Gaffigan\, Piñeira: K
- orngold\, Williams\, Prokofjew
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT2H
-DESCRIPTION:Erinnerung: Münchner Philharmoniker – Gaffigan\, Piñeira: K
- orngold\, Williams\, Prokofjew
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:982238b0-47c6-5c2f-a49f-f8a1f9001dfd@muc-cal.chris-ux-cpu
-DTSTAMP:20261203T083748Z
+UID:ae6ea6fb7666d1f404db8f652c@muc-cal.chris-ux-cpu
+DTSTAMP:20261203T100000Z
 DTSTART;TZID=Europe/Berlin:20261206T150000
 DTEND;TZID=Europe/Berlin:20261206T221500
 SUMMARY:Wallenstein – Ein Schlachtfest in sieben Gängen
 LOCATION:Münchner Kammerspiele\, Schauspielhaus\, Maximilianstraße 26–2
  8\, München
-DESCRIPTION:Jan-Christoph Gockel verbindet Schillers Trilogie mit recherchi
- erten Stimmen aus heutigen Söldnerkriegen\; Kochen und gemeinsames Essen 
- sind Teil der Inszenierung über Macht\, Loyalität und Friedensmöglichke
- iten. Rund sieben Stunden mit drei Pausen\; Theatertreffen 2026\, Inszenie
- rung des Jahres und FAUST-Regiepreis laut Haus.\n\nPreis: Reguläre Restpl
- ätze zu 30 bzw. 45 € im Saalplan\; allgemeine Preisspanne 30–85 €\n
- \nZugang / Verfügbarkeit: Tickets verfügbar – nur wenige Restplätze\n
- \nZuletzt geprüft: 2026-12-03T09:32:23+01:00\n\nVeranstaltungslink: https
- ://www.muenchner-kammerspiele.de/de/programm/42815-wallenstein?activity=53
- 860
+DESCRIPTION:Politischer Theatermarathon mit Kochen und gemeinsamem Essen al
+ s Teil der Dramaturgie.\n\nPreis: 30–85 €\, Restplätze 30/45 €\n\nZ
+ ugang: Tickets verfügbar\, wenige Restplätze\n\nVeranstaltungslink: http
+ s://www.muenchner-kammerspiele.de/de/programm/42815-wallenstein?activity=5
+ 3860\n\nEndzeit laut veröffentlichtem Programm.
 URL:https://www.muenchner-kammerspiele.de/de/programm/42815-wallenstein?act
  ivity=53860
 STATUS:CONFIRMED
@@ -710,23 +404,16 @@ DESCRIPTION:Erinnerung: Wallenstein – Ein Schlachtfest in sieben Gängen
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:bf955820-d01b-5c76-a4fd-0bbe035809f0@muc-cal.chris-ux-cpu
-DTSTAMP:20261203T083748Z
+UID:a70d163e4bd021a02a88c560d6@muc-cal.chris-ux-cpu
+DTSTAMP:20261203T100000Z
 DTSTART;TZID=Europe/Berlin:20261206T180000
 DTEND;TZID=Europe/Berlin:20261206T185500
 SUMMARY:Triptych – Lewis Major Projects
-LOCATION:Tollwood Winterfestival\, Grand Chapiteau\, Theresienwiese\, Münc
- hen
-DESCRIPTION:Deutschlandpremiere eines dreiteiligen Abends des australischen
-  Choreografen Lewis Major: Prologue\, Unfolding und Epilogue entwickeln au
- s Körpern und präziser Lichtgestaltung wechselnde räumliche Bilder. 55 
- Minuten zeitgenössischer Tanz ohne Pause.\n\nPreis: 38 / 48 / 58 € regu
- lär im aktuellen Ticketshop\, ggf. Versandkosten\n\nZugang / Verfügbarke
- it: Tickets verfügbar\n\nZuletzt geprüft: 2026-12-03T09:32:23+01:00\n\nV
- eranstaltungslink: https://www.tollwood.de/veranstaltungen/2026/triptych/
- \n\nDauer 55 Minuten laut veranstaltungsspezifischer Angabe. Die allgemein
- e Veranstalter-Preistabelle nennt 39 / 49 / 59 €\; maßgeblich sind die 
- live geprüften Onlinepreise.
+LOCATION:Tollwood\, Grand Chapiteau\, Theresienwiese\, München
+DESCRIPTION:Zeitgenössischer Tanz in einer eigenständigen Licht- und Raum
+ dramaturgie.\n\nPreis: 39–59 € regulär\n\nZugang: Tickets verfügbar\
+ n\nVeranstaltungslink: https://www.tollwood.de/veranstaltungen/2026/tripty
+ ch/\n\nEndzeit laut veröffentlichtem Programm.
 URL:https://www.tollwood.de/veranstaltungen/2026/triptych/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -742,20 +429,47 @@ DESCRIPTION:Erinnerung: Triptych – Lewis Major Projects
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:d67f1f8e-ca38-5523-975e-afde2b6b7c05@muc-cal.chris-ux-cpu
-DTSTAMP:20261203T083748Z
+UID:415e9261c12590658938faf2d7@muc-cal.chris-ux-cpu
+DTSTAMP:20261203T100000Z
+DTSTART;TZID=Europe/Berlin:20261206T190000
+DTEND;TZID=Europe/Berlin:20261206T201500
+SUMMARY:Light in Music. Music in Light. – Vivien Walser & Ligyung
+LOCATION:Bergson\, Elektra Tonquartier\, Am Bergson Kunstkraftwerk 2\, Mün
+ chen
+DESCRIPTION:Eigenständige\, im Moment entstehende Lichtinstallation zu Mus
+ ik von Schumann\, Skrjabin\, Messiaen und Crumb.\n\nPreis: 28/44/56 €\n\
+ nZugang: Tickets verfügbar\, wenige Restplätze laut Veranstalter\n\nVera
+ nstaltungslink: https://bergson.com/event/light-in-music-music-in-light-06
+ -dezember-2026\n\nEndzeit laut veröffentlichtem Programm.
+URL:https://bergson.com/event/light-in-music-music-in-light-06-dezember-202
+ 6
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Erinnerung: Light in Music. Music in Light. – Vivien Walser &
+  Ligyung
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Erinnerung: Light in Music. Music in Light. – Vivien Walser &
+  Ligyung
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aac3edb7837797b2c38ba0384d@muc-cal.chris-ux-cpu
+DTSTAMP:20261203T100000Z
 DTSTART;TZID=Europe/Berlin:20261206T200000
 DTEND;TZID=Europe/Berlin:20261206T220000
 SUMMARY:Trio Æther: Temporary Architecture
-LOCATION:schwere reiter\, Dachauer Straße 114a\, 80636 München
-DESCRIPTION:Substanzielles Neue-Musik-Programm mit mehreren Uraufführungen
- . Saxophon\, Viola und Akkordeon werden um Objekte\, Elektronik und Multim
- edia erweitert\; Kourliandskis titelgebende Uraufführung gestaltet ausdr
- ücklich eine temporäre audiovisuelle Raumarchitektur. Außerdem Pesson\,
-  Jung\, Mattevi und Chernegin.\n\nPreis: 18 € regulär\; 12 € ermäßi
- gt\n\nZugang / Verfügbarkeit: Tickets verfügbar\n\nZuletzt geprüft: 202
- 6-12-03T09:32:23+01:00\n\nVeranstaltungslink: https://schwerereiter.de/?tr
- ibe_events=trio-aether-temporary-architecture
+LOCATION:schwere reiter\, Dachauer Straße 114a\, München
+DESCRIPTION:Neue Musik und Uraufführungen für Saxofon\, Viola\, Akkordeon
+ \, Objekte und Elektronik.\n\nPreis: 18 €\, ermäßigt 12 €\n\nZugang:
+  Tickets verfügbar\n\nVeranstaltungslink: https://schwerereiter.de/?tribe
+ _events=trio-aether-temporary-architecture\n\nEndzeit geschätzt (keine ve
+ rlässliche veröffentlichte Endzeit gefunden).
 URL:https://schwerereiter.de/?tribe_events=trio-aether-temporary-architectu
  re
 STATUS:CONFIRMED
@@ -772,22 +486,18 @@ DESCRIPTION:Erinnerung: Trio Æther: Temporary Architecture
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:e6438c20-061f-51d4-924c-5c507f8078f6@muc-cal.chris-ux-cpu
-DTSTAMP:20261203T083748Z
+UID:efbe3f8b1ac721a7be9c07cc0a@muc-cal.chris-ux-cpu
+DTSTAMP:20261203T100000Z
 DTSTART;TZID=Europe/Berlin:20261207T181500
 DTEND;TZID=Europe/Berlin:20261207T194500
-SUMMARY:Und ich werde dein Redewender – Ulrich Blumenbach über das Über
- setzen von Finnegans Wake
-LOCATION:Lyrik Kabinett\, Lyrik-Bibliothek\, Amalienstraße 83a\, 80799 Mü
- nchen
-DESCRIPTION:Einblick in ein literarisches Extremprojekt: Wie lassen sich Jo
- yces Mehrsprachigkeit\, Wortkomik\, Musikalität und Sinnlichkeit neu auf 
- Deutsch erschaffen? Blumenbach erläutert seine laufende Übersetzung\, mo
- deriert von Tobias Döring.\n\nPreis: Eintritt frei\n\nZugang / Verfügbar
- keit: Eintritt frei\, keine Anmeldung ausgewiesen\n\nZuletzt geprüft: 202
- 6-12-03T08:30:29Z\n\nVeranstaltungslink: https://www.lyrik-kabinett.de/ver
- anstaltungen/event/zum-uebersetzen-von-finnegans-wake-ein-abend-mit-ulrich
- -blumenbach-und-tobias-doering/
+SUMMARY:Und ich werde dein Redewender – Ulrich Blumenbach
+LOCATION:Lyrik Kabinett\, Amalienstraße 83a\, München
+DESCRIPTION:Einblicke in die Übersetzung von Joyces Finnegans Wake und spr
+ achliche Mehrdeutigkeit.\n\nPreis: Eintritt frei\n\nZugang: Frei\n\nVerans
+ taltungslink: https://www.lyrik-kabinett.de/veranstaltungen/event/zum-uebe
+ rsetzen-von-finnegans-wake-ein-abend-mit-ulrich-blumenbach-und-tobias-doer
+ ing/\n\nEndzeit geschätzt (keine verlässliche veröffentlichte Endzeit g
+ efunden).
 URL:https://www.lyrik-kabinett.de/veranstaltungen/event/zum-uebersetzen-von
  -finnegans-wake-ein-abend-mit-ulrich-blumenbach-und-tobias-doering/
 STATUS:CONFIRMED
@@ -796,31 +506,26 @@ BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
 DESCRIPTION:Erinnerung: Und ich werde dein Redewender – Ulrich Blumenbach
-  über das Übersetzen von Finnegans Wake
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT2H
 DESCRIPTION:Erinnerung: Und ich werde dein Redewender – Ulrich Blumenbach
-  über das Übersetzen von Finnegans Wake
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:3599c808-133b-59f9-83fb-a018b086a697@muc-cal.chris-ux-cpu
-DTSTAMP:20261203T083748Z
+UID:e23738e144a8ca5d5b3cef7db7@muc-cal.chris-ux-cpu
+DTSTAMP:20261203T100000Z
 DTSTART;TZID=Europe/Berlin:20261207T190000
 DTEND;TZID=Europe/Berlin:20261207T203000
 SUMMARY:Klassenfoto 1937 – Kristina Milz und Julia Schneidawind
-LOCATION:NS-Dokumentationszentrum München\, Max-Mannheimer-Platz 1\, 80333
-  München
-DESCRIPTION:48 Kinder auf einem Münchner Klassenfoto von1937: Zwei Histori
- kerinnen rekonstruieren Lebenswege aus Tagebüchern und Interviews. Lesung
-  Sofie Gross\, Gespräch mit Niels Beintker – konkrete Mikrogeschichte m
- it Blick auf die Folgen über Generationen.\n\nPreis: Eintritt frei\n\nZug
- ang / Verfügbarkeit: Eintritt frei\, ohne Anmeldung\n\nZuletzt geprüft: 
- 2026-12-03T08:30:29Z\n\nVeranstaltungslink: https://www.literaturhaus-muen
- chen.de/veranstaltung/klassenfoto/\n\nEndzeit geschätzt\; keine verlässl
- ich veröffentlichte Endzeit gefunden.
+LOCATION:NS-Dokumentationszentrum München\, Max-Mannheimer-Platz 1\, Münc
+ hen
+DESCRIPTION:48 Kinder auf einem Klassenfoto\; aus persönlichen Quellen rek
+ onstruierte Biografien.\n\nPreis: Eintritt frei\n\nZugang: Frei\, ohne Anm
+ eldung\n\nVeranstaltungslink: https://www.literaturhaus-muenchen.de/verans
+ taltung/klassenfoto/\n\nEndzeit geschätzt (keine verlässliche veröffent
+ lichte Endzeit gefunden).
 URL:https://www.literaturhaus-muenchen.de/veranstaltung/klassenfoto/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -838,20 +543,17 @@ DESCRIPTION:Erinnerung: Klassenfoto 1937 – Kristina Milz und Julia Schnei
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:f9f858af-31bd-5042-8cb3-6dad56772586@muc-cal.chris-ux-cpu
-DTSTAMP:20261203T083748Z
+UID:a0a76d721b3796c04ddcdd4d95@muc-cal.chris-ux-cpu
+DTSTAMP:20261203T100000Z
 DTSTART;TZID=Europe/Berlin:20261207T200000
 DTEND;TZID=Europe/Berlin:20261207T213000
 SUMMARY:Planet MEER – Terra X live mit Uli Kunz
-LOCATION:Tollwood Winterfestival\, Grand Chapiteau\, Theresienwiese\, Münc
- hen
-DESCRIPTION:Meeresbiologe und Forschungstaucher Uli Kunz verbindet Unterwas
- serfotografie mit Einblicken in Arktis\, Kelpwälder und Meeresschutz. Pro
- filierter wissenschaftlicher Bildvortrag.\n\nPreis: 15 €\, ermäßigt 10
-  €\; einschließlich Gebühren und MVV\n\nZugang / Verfügbarkeit: Ticke
- ts verfügbar\; nur wenige Restplätze laut aktueller Veranstaltermeldung
- \n\nZuletzt geprüft: 2026-12-03T08:31:59Z\n\nVeranstaltungslink: https://
- www.tollwood.de/veranstaltungen/2026/planet-meer-terra-x-live/
+LOCATION:Tollwood\, Grand Chapiteau\, Theresienwiese\, München
+DESCRIPTION:Meeresbiologischer Vortrag mit Unterwasserfotografie\, Expediti
+ onen und Naturschutz.\n\nPreis: 15 €\, ermäßigt 10 €\n\nZugang: Tick
+ ets verfügbar\, wenige Restplätze\n\nVeranstaltungslink: https://www.tol
+ lwood.de/veranstaltungen/2026/planet-meer-terra-x-live/\n\nEndzeit geschä
+ tzt (keine verlässliche veröffentlichte Endzeit gefunden).
 URL:https://www.tollwood.de/veranstaltungen/2026/planet-meer-terra-x-live/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -867,25 +569,19 @@ DESCRIPTION:Erinnerung: Planet MEER – Terra X live mit Uli Kunz
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:f70a9596-14be-5af5-a116-2947ecdb578d@muc-cal.chris-ux-cpu
-DTSTAMP:20261203T083748Z
+UID:b5a532bdeab5b8e2b4d061d2ee@muc-cal.chris-ux-cpu
+DTSTAMP:20261203T100000Z
 DTSTART;TZID=Europe/Berlin:20261208T190000
 DTEND;TZID=Europe/Berlin:20261208T203000
 SUMMARY:Alles in schöner Verwirrung – Münchner Reden zur Poesie
-LOCATION:Lyrik Kabinett\, Lyrik-Bibliothek\, Amalienstraße 83a\, 80799 Mü
- nchen
-DESCRIPTION:Buchpremiere von20Jahren poetischer Selbstverständigung: Nico 
- Bleutge\, Lothar Müller und Insa Wilke diskutieren poetische\, philosophi
- sche und literaturgeschichtliche Positionen\; Julia Cortis liest. Ein konz
- entrierter Abend über die ästhetischen Möglichkeiten gegenwärtiger Poe
- sie.\n\nPreis: 10 € / 7 €\; Mitglieder frei\n\nZugang / Verfügbarkeit
- : Ticketverfügbarkeit trotz Recherche nicht feststellbar\n\nPrüfung: Off
- izielle Detailseite und Programm geprüft. Karten ausschließlich an der A
- bendkasse\; kein aktueller Restbestand veröffentlicht.\n\nZuletzt geprüf
- t: 2026-12-03T08:30:29Z\n\nVeranstaltungslink: https://www.lyrik-kabinett.
- de/veranstaltungen/event/alles-in-schoener-verwirrung-muenchner-reden-zur-
- poesie-die-buchpremiere-der-gesammelten-reden/\n\nEndzeit geschätzt\; kei
- ne verlässlich veröffentlichte Endzeit gefunden.
+LOCATION:Lyrik Kabinett\, Amalienstraße 83a\, München
+DESCRIPTION:Buchpremiere und poetologisches Gespräch mit Bleutge\, Müller
+ \, Wilke und Cortis.\n\nPreis: 10 €\, ermäßigt 7 €\n\nZugang: Ticket
+ verfügbarkeit trotz Recherche nicht feststellbar\n\nVeranstaltungslink: h
+ ttps://www.lyrik-kabinett.de/veranstaltungen/event/alles-in-schoener-verwi
+ rrung-muenchner-reden-zur-poesie-die-buchpremiere-der-gesammelten-reden/\n
+ \nEndzeit geschätzt (keine verlässliche veröffentlichte Endzeit gefunde
+ n).
 URL:https://www.lyrik-kabinett.de/veranstaltungen/event/alles-in-schoener-v
  erwirrung-muenchner-reden-zur-poesie-die-buchpremiere-der-gesammelten-rede
  n/
@@ -905,24 +601,19 @@ DESCRIPTION:Erinnerung: Alles in schöner Verwirrung – Münchner Reden zu
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ff49da3c-dacb-5650-a5ab-68739d4889c7@muc-cal.chris-ux-cpu
-DTSTAMP:20261203T083748Z
+UID:f096edeac85e7a67883dd05cbe@muc-cal.chris-ux-cpu
+DTSTAMP:20261203T100000Z
 DTSTART;TZID=Europe/Berlin:20261208T190000
 DTEND;TZID=Europe/Berlin:20261208T210000
 SUMMARY:Im Strudel der Zeiten – Gérard Grisey: Vortex temporum
 LOCATION:Bayerische Akademie der Schönen Künste\, Max-Joseph-Platz 3\, M
  ünchen
-DESCRIPTION:Besonders starke Passung: Griseys spektrale Klang- und Zeitfors
- chung in Périodes und Vortex temporum wird mit Texten von Fleming\, Augus
- tinus\, Proust und Benjamin verschränkt. Peter Hirsch konzipiert und leit
- et\; Sibylle Canonica liest\, Salome Kammer begrüßt. Die kompositorische
-  Arbeit mit gedehnter und gestauchter Zeit bestimmt den ganzen Abend.\n\nP
- reis: Eintritt frei\, ohne Anmeldung\; Platzkarten ab 18 Uhr am Haupteinga
- ng der Residenz\n\nZugang / Verfügbarkeit: Eintritt frei\, keine Anmeldun
- g erforderlich\n\nZuletzt geprüft: 2026-12-03T08:33:29Z\n\nVeranstaltungs
- link: https://www.badsk.de/veranstaltungen/2026/im-strudel-der-zeiten-g%C3
- %A9rard-grisey-%E2%80%93-%C2%BBvortex-temporum%C2%AB\n\nEndzeit geschätzt
- \; keine verlässlich veröffentlichte Endzeit gefunden.
+DESCRIPTION:Spektralmusik von Grisey mit Texten zu musikalischer Zeitwahrne
+ hmung.\n\nPreis: Eintritt frei\n\nZugang: Frei\, ohne Anmeldung\; Platzkar
+ ten ab 18 Uhr\n\nVeranstaltungslink: https://www.badsk.de/veranstaltungen/
+ 2026/im-strudel-der-zeiten-g%C3%A9rard-grisey-%E2%80%93-%C2%BBvortex-tempo
+ rum%C2%AB\n\nEndzeit geschätzt (keine verlässliche veröffentlichte Endz
+ eit gefunden).
 URL:https://www.badsk.de/veranstaltungen/2026/im-strudel-der-zeiten-g%C3%A9
  rard-grisey-%E2%80%93-%C2%BBvortex-temporum%C2%AB
 STATUS:CONFIRMED
@@ -941,23 +632,45 @@ DESCRIPTION:Erinnerung: Im Strudel der Zeiten – Gérard Grisey: Vortex te
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:b1e40021-5af3-52b1-b204-c87b85eef17f@muc-cal.chris-ux-cpu
-DTSTAMP:20261203T083748Z
+UID:ed328d25912743a69d266fb061@muc-cal.chris-ux-cpu
+DTSTAMP:20261203T100000Z
+DTSTART;TZID=Europe/Berlin:20261208T190000
+DTEND;TZID=Europe/Berlin:20261208T203000
+SUMMARY:Können wir die Welt retten? – Dirk Steffens und Marc Elsberg
+LOCATION:Bergson\, Elektra Tonquartier\, Am Bergson Kunstkraftwerk 2\, Mün
+ chen
+DESCRIPTION:Gespräch über Biodiversität\, Klimawandel\, Forschung und lo
+ kale Lösungsansätze.\n\nPreis: 15/20/25 €\n\nZugang: Ticketverfügbark
+ eit trotz Recherche nicht feststellbar\n\nVeranstaltungslink: https://berg
+ son.com/event/koennen-wir-die-welt-retten-8-dezember-2026\n\nEndzeit laut 
+ veröffentlichtem Programm.
+URL:https://bergson.com/event/koennen-wir-die-welt-retten-8-dezember-2026
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Erinnerung: Können wir die Welt retten? – Dirk Steffens und 
+ Marc Elsberg
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Erinnerung: Können wir die Welt retten? – Dirk Steffens und 
+ Marc Elsberg
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7fe7d5f4da877e57631fbc5997@muc-cal.chris-ux-cpu
+DTSTAMP:20261203T100000Z
 DTSTART;TZID=Europe/Berlin:20261208T193000
 DTEND;TZID=Europe/Berlin:20261208T202500
 SUMMARY:Triptych – Lewis Major Projects
-LOCATION:Tollwood Winterfestival\, Grand Chapiteau\, Theresienwiese\, Münc
- hen
-DESCRIPTION:Deutschlandpremiere eines dreiteiligen Abends des australischen
-  Choreografen Lewis Major: Prologue\, Unfolding und Epilogue entwickeln au
- s Körpern und präziser Lichtgestaltung wechselnde räumliche Bilder. 55 
- Minuten zeitgenössischer Tanz ohne Pause.\n\nPreis: 38 / 48 / 58 € regu
- lär im aktuellen Ticketshop\, ggf. Versandkosten\n\nZugang / Verfügbarke
- it: Tickets verfügbar\n\nZuletzt geprüft: 2026-12-03T09:32:23+01:00\n\nV
- eranstaltungslink: https://www.tollwood.de/veranstaltungen/2026/triptych/
- \n\nDauer 55 Minuten laut veranstaltungsspezifischer Angabe. Die allgemein
- e Veranstalter-Preistabelle nennt 39 / 49 / 59 €\; maßgeblich sind die 
- live geprüften Onlinepreise.
+LOCATION:Tollwood\, Grand Chapiteau\, Theresienwiese\, München
+DESCRIPTION:Zeitgenössischer Tanz in einer eigenständigen Licht- und Raum
+ dramaturgie.\n\nPreis: 39–59 € regulär\n\nZugang: Tickets verfügbar\
+ n\nVeranstaltungslink: https://www.tollwood.de/veranstaltungen/2026/tripty
+ ch/\n\nEndzeit laut veröffentlichtem Programm.
 URL:https://www.tollwood.de/veranstaltungen/2026/triptych/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -973,20 +686,17 @@ DESCRIPTION:Erinnerung: Triptych – Lewis Major Projects
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:cb4989e1-d9fb-5f98-b2a0-898f1d18723e@muc-cal.chris-ux-cpu
-DTSTAMP:20261203T083748Z
+UID:b704a715cbc5d1d89251870be7@muc-cal.chris-ux-cpu
+DTSTAMP:20261203T100000Z
 DTSTART;TZID=Europe/Berlin:20261208T200000
 DTEND;TZID=Europe/Berlin:20261208T220000
 SUMMARY:fastfood theater: Best of Life
-LOCATION:Wirtshaus im Schlachthof\, Wirtshausbrettl\, München
-DESCRIPTION:Das erfahrene fastfood-Ensemble entwickelt aus Publikumsimpulse
- n spontan Szenen\, Kurzgeschichten und Figuren. Ein klarer Improtheater-Tr
- effer mit hoher handwerklicher Spielkultur\; die musikalischen Teile sind 
- Bestandteile der Theaterimprovisation.\n\nPreis: 22\,30 € + 2\,95 € Se
- rvicegebühr pro Bestellung\n\nZugang / Verfügbarkeit: Tickets verfügbar
- \n\nZuletzt geprüft: 2026-12-03T09:32:23+01:00\n\nVeranstaltungslink: htt
- ps://im-schlachthof.fairetickets.de/yehcp/\n\nEndzeit geschätzt\; keine v
- erlässlich veröffentlichte Endzeit gefunden.
+LOCATION:Wirtshaus im Schlachthof\, München
+DESCRIPTION:Improvisationstheater aus Publikumsimpulsen mit hohem handwerkl
+ ichem Anspruch.\n\nPreis: 22\,30 €\, zzgl. 2\,95 € Gebühr\n\nZugang: 
+ Tickets verfügbar\n\nVeranstaltungslink: https://im-schlachthof.fairetick
+ ets.de/yehcp/\n\nEndzeit geschätzt (keine verlässliche veröffentlichte 
+ Endzeit gefunden).
 URL:https://im-schlachthof.fairetickets.de/yehcp/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1002,23 +712,17 @@ DESCRIPTION:Erinnerung: fastfood theater: Best of Life
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:5cde6d3b-51c4-5233-80dd-368f05c6031c@muc-cal.chris-ux-cpu
-DTSTAMP:20261203T083748Z
+UID:bcf8350c2db2fbd54e29f105d5@muc-cal.chris-ux-cpu
+DTSTAMP:20261203T100000Z
 DTSTART;TZID=Europe/Berlin:20261209T170000
 DTEND;TZID=Europe/Berlin:20261209T190000
 SUMMARY:Library of Dreams – XR-Präsentation
-LOCATION:Deutsches Theatermuseum\, Galeriestraße 4a\, 80539 München
-DESCRIPTION:Interaktive VR aus dokumentierten Träumen im NS-Deutschland\, 
- der Sowjetunion und im heutigen Russland: Eine Berliner Wohnung von 1936 w
- ird zur surrealen Traumlandschaft über das Eindringen politischer Repress
- ion in die Psyche. Individuelle Experience ca. 25 Minuten innerhalb des Ve
- ranstaltungsfensters.\n\nPreis: Museumseintritt 7 €\, ermäßigt 5 €\;
-  VR-Erlebnis ohne Aufpreis\n\nZugang / Verfügbarkeit: Tickets verfügbar 
- (Museumseintritt)\; XR-Erlebnis ohne Anmeldung\n\nZuletzt geprüft: 2026-1
- 2-03T08:31:59Z\n\nBuchung / Anmeldung: https://deutschestheatermuseum.shop
- /#/tickets/time?group=day&date=2026-12-09\n\nVeranstaltungslink: https://w
- ww.deutschestheatermuseum.de/de/programm/after-work-opening-und-xr-praesen
- tation-2
+LOCATION:Deutsches Theatermuseum\, Galeriestraße 4a\, München
+DESCRIPTION:Begehbare VR aus historischen Traumaufzeichnungen über politis
+ chen Druck.\n\nPreis: Museumseintritt 7/5 €\n\nZugang: Tickets verfügba
+ r\; XR ohne Anmeldung\n\nVeranstaltungslink: https://www.deutschestheaterm
+ useum.de/de/programm/after-work-opening-und-xr-praesentation-2\n\nEndzeit 
+ laut veröffentlichtem Programm.
 URL:https://www.deutschestheatermuseum.de/de/programm/after-work-opening-un
  d-xr-praesentation-2
 STATUS:CONFIRMED
@@ -1035,23 +739,17 @@ DESCRIPTION:Erinnerung: Library of Dreams – XR-Präsentation
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:2b63576d-d6fd-5495-91d0-b02bb287172b@muc-cal.chris-ux-cpu
-DTSTAMP:20261203T083748Z
+UID:772adbd803a1da15626378c758@muc-cal.chris-ux-cpu
+DTSTAMP:20261203T100000Z
 DTSTART;TZID=Europe/Berlin:20261209T183000
 DTEND;TZID=Europe/Berlin:20261209T193000
 SUMMARY:Musik im Kunstareal – Contemplatio\, Choräle und Dialoge
 LOCATION:Sammlung Schack\, Prinzregentenstraße 9\, München
-DESCRIPTION:Julian Prégardien konzipiert und leitet ein moderiertes\, eins
- tündiges Konzert seiner Oratorienklasse mit Auszügen aus Bachs Weihnacht
- soratorium und weiteren Adventswerken. Es entsteht aus einem einwöchigen 
- Workshop zur Interpretation des Oratoriums: ein konzentriertes\, künstler
- isch geleitetes Hochschulformat mit Einordnung\, keine Führung. Der konkr
- ete Interpretationsansatz und die musikalische Arbeit begründen die Aufna
- hme\; eine nicht belegte Bild-Musik-Dramaturgie wird nicht behauptet.\n\nP
- reis: 7 €\; ermäßigt 5 €\, jeweils inklusive Museumseintritt\n\nZuga
- ng / Verfügbarkeit: Tickets verfügbar\n\nZuletzt geprüft: 2026-12-03T08
- :35:59Z\n\nVeranstaltungslink: https://hmtm.de/veranstaltungen/musik-im-ku
- nstareal/
+DESCRIPTION:Konzentriertes Hochschulkonzert als Ergebnis einer einwöchigen
+  Interpretationswerkstatt zu Bachs Weihnachtsoratorium.\n\nPreis: 7 €\, 
+ ermäßigt 5 €\n\nZugang: Ticketverfügbarkeit trotz Recherche nicht fes
+ tstellbar\; Abendkasse\n\nVeranstaltungslink: https://hmtm.de/veranstaltun
+ gen/musik-im-kunstareal/\n\nEndzeit laut veröffentlichtem Programm.
 URL:https://hmtm.de/veranstaltungen/musik-im-kunstareal/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1069,19 +767,16 @@ DESCRIPTION:Erinnerung: Musik im Kunstareal – Contemplatio\, Choräle und
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ad1e61ab-9e71-5159-9849-ce1131b25d85@muc-cal.chris-ux-cpu
-DTSTAMP:20261203T083748Z
+UID:a087eafebe55111147a56e7672@muc-cal.chris-ux-cpu
+DTSTAMP:20261203T100000Z
 DTSTART;TZID=Europe/Berlin:20261209T190000
 DTEND;TZID=Europe/Berlin:20261209T201500
 SUMMARY:Über den Klee – United Puppets
-LOCATION:Lenbachhaus\, Knorrsaal\, Luisenstraße 33\, München
-DESCRIPTION:United Puppets belebt Repliken der Handpuppen\, die Paul Klee f
- ür seinen Sohn Felix schuf. Künstlerbiografie und die Grenze zwischen Ku
- nstwerk und Spielzeug werden als eigenständiges Figurentheater verhandelt
-  – ein ungewöhnlicher Abend im Museum\, keine Führung.\n\nPreis: Eintr
- itt frei\n\nZugang / Verfügbarkeit: Eintritt frei – ohne Anmeldung\n\nZ
- uletzt geprüft: 2026-12-03T09:34:14+01:00\n\nVeranstaltungslink: https://
- www.lenbachhaus.de/besuchen/kalender/termin/ueber-den-klee-19177
+LOCATION:Lenbachhaus\, Luisenstraße 33\, München
+DESCRIPTION:Figurentheater mit Nachbildungen von Paul Klees Handpuppen.\n\n
+ Preis: Eintritt frei\n\nZugang: Frei\, ohne Anmeldung\n\nVeranstaltungslin
+ k: https://www.lenbachhaus.de/besuchen/kalender/termin/ueber-den-klee-1917
+ 7\n\nEndzeit laut veröffentlichtem Programm.
 URL:https://www.lenbachhaus.de/besuchen/kalender/termin/ueber-den-klee-1917
  7
 STATUS:CONFIRMED
@@ -1098,23 +793,16 @@ DESCRIPTION:Erinnerung: Über den Klee – United Puppets
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:600fadc7-815e-5051-8518-b309f8629fbb@muc-cal.chris-ux-cpu
-DTSTAMP:20261203T083748Z
+UID:47317cd7b3895a4f6cff053c92@muc-cal.chris-ux-cpu
+DTSTAMP:20261203T100000Z
 DTSTART;TZID=Europe/Berlin:20261209T193000
 DTEND;TZID=Europe/Berlin:20261209T202500
 SUMMARY:Triptych – Lewis Major Projects
-LOCATION:Tollwood Winterfestival\, Grand Chapiteau\, Theresienwiese\, Münc
- hen
-DESCRIPTION:Deutschlandpremiere eines dreiteiligen Abends des australischen
-  Choreografen Lewis Major: Prologue\, Unfolding und Epilogue entwickeln au
- s Körpern und präziser Lichtgestaltung wechselnde räumliche Bilder. 55 
- Minuten zeitgenössischer Tanz ohne Pause.\n\nPreis: 38 / 48 / 58 € regu
- lär im aktuellen Ticketshop\, ggf. Versandkosten\n\nZugang / Verfügbarke
- it: Tickets verfügbar\n\nZuletzt geprüft: 2026-12-03T09:32:23+01:00\n\nV
- eranstaltungslink: https://www.tollwood.de/veranstaltungen/2026/triptych/
- \n\nDauer 55 Minuten laut veranstaltungsspezifischer Angabe. Die allgemein
- e Veranstalter-Preistabelle nennt 39 / 49 / 59 €\; maßgeblich sind die 
- live geprüften Onlinepreise.
+LOCATION:Tollwood\, Grand Chapiteau\, Theresienwiese\, München
+DESCRIPTION:Zeitgenössischer Tanz in einer eigenständigen Licht- und Raum
+ dramaturgie.\n\nPreis: 39–59 € regulär\n\nZugang: Tickets verfügbar\
+ n\nVeranstaltungslink: https://www.tollwood.de/veranstaltungen/2026/tripty
+ ch/\n\nEndzeit laut veröffentlichtem Programm.
 URL:https://www.tollwood.de/veranstaltungen/2026/triptych/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1130,23 +818,19 @@ DESCRIPTION:Erinnerung: Triptych – Lewis Major Projects
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:82526828-9e2c-5d2e-8e37-251e0eee0f9a@muc-cal.chris-ux-cpu
-DTSTAMP:20261203T083748Z
+UID:820bff54e90500e1a2148fcebc@muc-cal.chris-ux-cpu
+DTSTAMP:20261203T100000Z
 DTSTART;TZID=Europe/Berlin:20261209T200000
 DTEND;TZID=Europe/Berlin:20261209T213000
-SUMMARY:Michel Friedman spricht mit Joschka Fischer – über Weltpolitik
+SUMMARY:Michel Friedman spricht mit Joschka Fischer
 LOCATION:Münchner Kammerspiele\, Schauspielhaus\, Maximilianstraße 26–2
  8\, München
-DESCRIPTION:Direkte Passung zu Politik und Zeitgeschichte: Michel Friedman 
- befragt den früheren Außenminister und Vizekanzler Joschka Fischer zur W
- eltpolitik\, ergänzt durch literarischen Input.\n\nPreis: 25 €\n\nZugan
- g / Verfügbarkeit: Ticketverfügbarkeit trotz Recherche nicht feststellba
- r\n\nPrüfung: Offizielle Terminseite und Tixly-Saalplan zweimal geprüft:
-  Der Kalender meldet verfügbar\, doch sämtliche Plätze sind nicht ausw
- ählbar. Der Widerspruch blieb ungeklärt.\n\nZuletzt geprüft: 2026-12-03
- T09:32:23+01:00\n\nVeranstaltungslink: https://www.muenchner-kammerspiele.
- de/de/programm/55026-michel-friedman-spricht-mit-joschka-fischer?activity=
- 55029
+DESCRIPTION:Zeitgeschichtliches Gespräch über Weltpolitik und Verantwortu
+ ng.\n\nPreis: 25 €\n\nZugang: Ticketverfügbarkeit trotz Recherche nicht
+  feststellbar\; Saalplan widersprüchlich\n\nVeranstaltungslink: https://w
+ ww.muenchner-kammerspiele.de/de/programm/55026-michel-friedman-spricht-mit
+ -joschka-fischer?activity=55029\n\nEndzeit laut veröffentlichtem Programm
+ .
 URL:https://www.muenchner-kammerspiele.de/de/programm/55026-michel-friedman
  -spricht-mit-joschka-fischer?activity=55029
 STATUS:CONFIRMED
@@ -1154,32 +838,26 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Erinnerung: Michel Friedman spricht mit Joschka Fischer – üb
- er Weltpolitik
+DESCRIPTION:Erinnerung: Michel Friedman spricht mit Joschka Fischer
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT2H
-DESCRIPTION:Erinnerung: Michel Friedman spricht mit Joschka Fischer – üb
- er Weltpolitik
+DESCRIPTION:Erinnerung: Michel Friedman spricht mit Joschka Fischer
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:258370d0-e0d2-5435-8124-7792249fb43a@muc-cal.chris-ux-cpu
-DTSTAMP:20261203T083748Z
+UID:bc4c8bb046ceeadb96e4f2b40e@muc-cal.chris-ux-cpu
+DTSTAMP:20261203T100000Z
 DTSTART;TZID=Europe/Berlin:20261209T200000
 DTEND;TZID=Europe/Berlin:20261209T213000
 SUMMARY:Propellerinsel – ein investigatives Recherchekonzert
 LOCATION:Einstein Kultur\, Halle 4\, München
-DESCRIPTION:Jules Vernes künstliche Milliardärsinsel wird als gegenwärti
- ge Recherche über Reichtum\, kulturelle Distinktion und gesellschaftliche
-  Verantwortung inszeniert. Opera Opaque und Zentaur-Quartett verbinden Lec
- ture-Performance mit Leon Zmeltys neuer Komposition\; der konkrete dramatu
- rgische Rahmen trägt den Abend.\n\nPreis: 20 € regulär\; 15 € ermä
- ßigt\n\nZugang / Verfügbarkeit: Anmeldung möglich\n\nZuletzt geprüft: 
- 2026-12-03T09:32:23+01:00\n\nVeranstaltungslink: https://www.einsteinkultu
- r.de/event/propellerinsel/\n\nEndzeit geschätzt\; keine verlässlich ver
- öffentlichte Endzeit gefunden.
+DESCRIPTION:Jules Verne\, Reichtum und Verantwortung als dramaturgisches Re
+ cherchekonzert mit neuer Streichquartettmusik.\n\nPreis: 20 €\, ermäßi
+ gt 15 €\n\nZugang: Anmeldung möglich\n\nVeranstaltungslink: https://www
+ .einsteinkultur.de/event/propellerinsel/\n\nEndzeit geschätzt (keine verl
+ ässliche veröffentlichte Endzeit gefunden).
 URL:https://www.einsteinkultur.de/event/propellerinsel/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1197,26 +875,19 @@ DESCRIPTION:Erinnerung: Propellerinsel – ein investigatives Recherchekonz
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:1f87293c-b864-514c-86bc-fd3bbf25a197@muc-cal.chris-ux-cpu
-DTSTAMP:20261203T083748Z
+UID:8f05df624a207bf8fa704d1efe@muc-cal.chris-ux-cpu
+DTSTAMP:20261203T100000Z
 DTSTART;TZID=Europe/Berlin:20261209T200000
 DTEND;TZID=Europe/Berlin:20261209T213000
 SUMMARY:Regine Heß: Von der Weltausstellung zur Bauausstellung
-LOCATION:Alte Bibliothek im Thiersch-Bau der TUM\, Raum2350\, Eingang Ecke 
- Luisen-/Gabelsbergerstraße\,2.OG\, München
-DESCRIPTION:Wissenschaftlich fundierte Buchvorstellung zur Kultur- und Arch
- itekturgeschichte großer Ausstellungen1851–1957. Die Autorin untersucht
-  anhand17 Ausstellungen deren politische Repräsentationsmacht\, industrie
- lle Architektur und koloniale Ausgrenzung\; eigenständige Präsentation i
- n der Alten Bibliothek.\n\nPreis: Preis nicht veröffentlicht\n\nZugang / 
- Verfügbarkeit: Anmeldeplätze trotz Recherche nicht feststellbar\n\nPrüf
- ung: TUM-Detailseite und Architekturmuseum geprüft. Weder Preis noch Anme
- ldepflicht oder Buchungsweg veröffentlicht\; Zugang deshalb ungeklärt.\n
- \nZuletzt geprüft: 2026-12-03T09:32:23+01:00\n\nVeranstaltungslink: https
- ://www.arc.ed.tum.de/arc/ueber-uns/aktuelles/news-single-view/article/buch
- vorstellung-von-der-weltausstellung-zur-bauausstellung-von-regine-hess/\n
- \nEndzeit geschätzt\; keine verlässlich veröffentlichte Endzeit gefunde
- n.
+LOCATION:TUM\, Alte Bibliothek im Thiersch-Bau\, Raum 2350\, München
+DESCRIPTION:Buchvorstellung zur Kultur-\, Architektur- und Kolonialgeschich
+ te großer Ausstellungen 1851–1957.\n\nPreis: Preis nicht veröffentlich
+ t\n\nZugang: Anmeldeplätze trotz Recherche nicht feststellbar\n\nVeransta
+ ltungslink: https://www.arc.ed.tum.de/arc/ueber-uns/aktuelles/news-single-
+ view/article/buchvorstellung-von-der-weltausstellung-zur-bauausstellung-vo
+ n-regine-hess/\n\nEndzeit geschätzt (keine verlässliche veröffentlichte
+  Endzeit gefunden).
 URL:https://www.arc.ed.tum.de/arc/ueber-uns/aktuelles/news-single-view/arti
  cle/buchvorstellung-von-der-weltausstellung-zur-bauausstellung-von-regine-
  hess/
