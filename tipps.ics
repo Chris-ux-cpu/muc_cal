@@ -1,627 +1,318 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Muenchner Kulturtipps//DE
-CALSCALE:GREGORIAN
-METHOD:PUBLISH
-X-WR-CALNAME:Münchner Kulturtipps 10.–16.12.2026
-X-WR-TIMEZONE:Europe/Berlin
+PRODID:-//Muc Cal//Kulturtipps//DE
 BEGIN:VTIMEZONE
 TZID:Europe/Berlin
-BEGIN:STANDARD
-DTSTART:19961027T030000
-RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
-TZOFFSETFROM:+0200
-TZOFFSETTO:+0100
-TZNAME:CET
-END:STANDARD
 BEGIN:DAYLIGHT
-DTSTART:19960331T020000
-RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+DTSTART:19700329T020000
 TZOFFSETFROM:+0100
 TZOFFSETTO:+0200
-TZNAME:CEST
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
 END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:19701025T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:6767bce5-8016-5c9e-b329-fc1ae5fc1fc1@muc-cal
-DTSTAMP:20261210T074747Z
-DTSTART;TZID=Europe/Berlin:20261210T183000
-DTEND;TZID=Europe/Berlin:20261210T200000
-SUMMARY:The Attention Economy from Sensory Overload to Slow Cinema
-LOCATION:HMTM\, Carl-Orff-Auditorium\, Luisenstraße 37a\, München
-DESCRIPTION:Neepa Majumdar (University of Pittsburgh) über Aufmerksamkeit 
- zwischen GIF-Schleifen\, Reizüberflutung und Slow Cinema. Vortrag auf Eng
- lisch.\nPreis: Eintritt frei\nFreier Eintritt\; keine Anmeldung ausgewiese
- n.\nEndzeit geschätzt.\nhttps://hmtm.de/veranstaltungen/ringvorlesung-aud
- iovisuelle-narrative-12/
-URL:https://hmtm.de/veranstaltungen/ringvorlesung-audiovisuelle-narrative-1
- 2/
+UID:20261217T190000-0@muc-cal
+DTSTAMP:20261217T105643Z
+DTSTART;TZID=Europe/Berlin:20261217T190000
+DTEND;TZID=Europe/Berlin:20261217T203000
+SUMMARY:Preis des NS-Dokumentationszentrums – keine.erinnerungskultur
+LOCATION:NS-Dokumentationszentrum München\, Max-Mannheimer-Platz 1
+URL:https://ru.muenchen.de/2026/239/Preis-des-NS-Dokumentationszentrums-202
+ 6-127472
+DESCRIPTION:Susanne Siegerts Arbeit über einzelne Verfolgte des NS-Regimes
+ .\nEintritt frei\nKeine Anmeldung möglich.\nEndzeit geschätzt.\nhttps://
+ ru.muenchen.de/2026/239/Preis-des-NS-Dokumentationszentrums-2026-127472
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Erinnerung: The Attention Economy from Sensory Overload to Slow
-  Cinema
+DESCRIPTION:Erinnerung: Preis des NS-Dokumentationszentrums – keine.erinn
+ erungskultur
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT2H
-DESCRIPTION:Erinnerung: The Attention Economy from Sensory Overload to Slow
-  Cinema
+DESCRIPTION:Erinnerung: Preis des NS-Dokumentationszentrums – keine.erinn
+ erungskultur
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:45d4b415-4676-5692-9544-ffaa61a5df13@muc-cal
-DTSTAMP:20261210T074747Z
-DTSTART;TZID=Europe/Berlin:20261210T190000
-DTEND;TZID=Europe/Berlin:20261210T203000
-SUMMARY:Rote Juden – Der jiddisch-sowjetische Kulturentwurf 1917–1934
-LOCATION:Jüdisches Gemeindezentrum\, St.-Jakobs-Platz 18\, München
-DESCRIPTION:Daria Vakhrushova und Efrat Gal-Ed über Nisters Wandel vom Sym
- bolismus zum sozialistischen Realismus. Beginn 19 Uhr laut LMU\; abweichen
- de c.t.-Angabe beim Veranstalter.\nPreis: 8 €\; ggf. frei\nAnmeldeplätz
- e trotz Recherche nicht feststellbar: LMU-Termin und E-Mail-Anmeldung kart
- en@ikg-m.de\; kein öffentlicher Bestand.\nEndzeit geschätzt.\nhttps://ww
- w.geschichte.uni-muenchen.de/v_zentralkalender/rote-juden/index.html
-URL:https://www.geschichte.uni-muenchen.de/v_zentralkalender/rote-juden/ind
- ex.html
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:Erinnerung: Rote Juden – Der jiddisch-sowjetische Kulturentwu
- rf 1917–1934
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT2H
-DESCRIPTION:Erinnerung: Rote Juden – Der jiddisch-sowjetische Kulturentwu
- rf 1917–1934
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:f30dde67-2828-505d-957c-c9213292ff40@muc-cal
-DTSTAMP:20261210T074747Z
-DTSTART;TZID=Europe/Berlin:20261210T190000
-DTEND;TZID=Europe/Berlin:20261210T203000
-SUMMARY:Ich hatte einst ein schönes Vaterland
-LOCATION:Literaturhaus\, Salvatorplatz 1\, München
-DESCRIPTION:Literarischer Exilabend mit Texten von Heine\, Seghers und Brec
- ht: Vertreibung und Heimatverlust über mehrere Epochen.\nPreis: 20 € / 
- 12 € ermäßigt\, zzgl. 2 € Bestellgebühr\nTicketverfügbarkeit trotz
-  Recherche nicht feststellbar: Literaturhaus und konkrete Reservix-Termins
- eite zeigen Preise\, aber keinen verifizierten Restbestand.\nEndzeit gesch
- ätzt.\nhttps://www.literaturhaus-muenchen.de/veranstaltung/ich-hatte-eins
- t-ein-schoenes-vaterland-4/
-URL:https://www.literaturhaus-muenchen.de/veranstaltung/ich-hatte-einst-ein
- -schoenes-vaterland-4/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:Erinnerung: Ich hatte einst ein schönes Vaterland
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT2H
-DESCRIPTION:Erinnerung: Ich hatte einst ein schönes Vaterland
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:7d714495-2908-578f-a79e-0a71af0ec2c9@muc-cal
-DTSTAMP:20261210T074747Z
-DTSTART;TZID=Europe/Berlin:20261210T190000
-DTEND;TZID=Europe/Berlin:20261210T210000
-SUMMARY:Yellow Carpet
+UID:20261217T190000-1@muc-cal
+DTSTAMP:20261217T105643Z
+DTSTART;TZID=Europe/Berlin:20261217T190000
+DTEND;TZID=Europe/Berlin:20261217T210000
+SUMMARY:Yellow Carpet – Roenneberg und Roller im Gespräch mit Steinbichl
+ er
 LOCATION:Bayerische Akademie der Schönen Künste\, Max-Joseph-Platz 3\, M
  ünchen
-DESCRIPTION:Daniela Magnani Hüller und Welf Reinhard im Gespräch mit Bett
- ina Reitz über ihre Filme und künstlerischen Konzepte.\nPreis: Eintritt 
- frei\nKostenlose Platzkarten ab 18 Uhr\; keine Voranmeldung ausgewiesen.\n
- Endzeit geschätzt.\nhttps://www.badsk.de/veranstaltungen/2026/yellow-carp
- et
-URL:https://www.badsk.de/veranstaltungen/2026/yellow-carpet
+URL:https://www.badsk.de/veranstaltungen/2026/yellow-carpet-0
+DESCRIPTION:Filmvorführung und Werkgespräch.\nEintritt frei\nPlatzkarten 
+ ab 18 Uhr am Haupteingang. Keine Anmeldung.\nEndzeit geschätzt.\nhttps://
+ www.badsk.de/veranstaltungen/2026/yellow-carpet-0
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Erinnerung: Yellow Carpet
+DESCRIPTION:Erinnerung: Yellow Carpet – Roenneberg und Roller im Gespräc
+ h mit Steinbichler
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT2H
-DESCRIPTION:Erinnerung: Yellow Carpet
+DESCRIPTION:Erinnerung: Yellow Carpet – Roenneberg und Roller im Gespräc
+ h mit Steinbichler
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:4273095f-9d1c-5f46-be59-b6c2a2745e3f@muc-cal
-DTSTAMP:20261210T074747Z
-DTSTART;TZID=Europe/Berlin:20261210T190000
-DTEND;TZID=Europe/Berlin:20261210T203000
-SUMMARY:Sehnsucht nach Freiheit – Leslie Mandoki und Joachim Herrmann
-LOCATION:Salon Luitpold\, Brienner Straße 11\, München
-DESCRIPTION:Zeitzeugengespräch über Flucht aus Ungarn 1975 und politische
-  Lehren aus 1956 und 1989\; kein Konzert.\nPreis: 6–52 € je Kategorie
- \nTicketverfügbarkeit trotz Recherche nicht feststellbar: konkreter Shop 
- mit Auswahl und Warenkorb\; Bestand der Varianten nicht sichtbar.\nEndzeit
-  geschätzt.\nhttps://www.cafe-luitpold.de/produkt/salon-luitpold-leslie-m
- andoki-sehnsucht-nach-freiheit-10-12-2026-19-uhr/
-URL:https://www.cafe-luitpold.de/produkt/salon-luitpold-leslie-mandoki-sehn
- sucht-nach-freiheit-10-12-2026-19-uhr/
+UID:20261218T170000-2@muc-cal
+DTSTAMP:20261217T105643Z
+DTSTART;TZID=Europe/Berlin:20261218T170000
+DTEND;TZID=Europe/Berlin:20261218T220000
+SUMMARY:Erster veganer Weihnachtsmarkt auf der Praterinsel
+LOCATION:Praterinsel\, München
+URL:https://this-is-vegan.com/event/veganer-weihnachtsmarkt-praterinsel-mue
+ nchen-2026/
+DESCRIPTION:Über 30 rein pflanzliche Stände. Kochvorführungen ohne gesic
+ herte Einzelzeiten.\nTicketverfügbarkeit trotz Recherche nicht feststellb
+ ar\nEintritt und Zugangsbedingungen nicht bestätigt. Kein konkreter Shop 
+ gefunden.\nhttps://this-is-vegan.com/event/veganer-weihnachtsmarkt-prateri
+ nsel-muenchen-2026/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Erinnerung: Sehnsucht nach Freiheit – Leslie Mandoki und Joac
- him Herrmann
+DESCRIPTION:Erinnerung: Erster veganer Weihnachtsmarkt auf der Praterinsel
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT2H
-DESCRIPTION:Erinnerung: Sehnsucht nach Freiheit – Leslie Mandoki und Joac
- him Herrmann
+DESCRIPTION:Erinnerung: Erster veganer Weihnachtsmarkt auf der Praterinsel
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:55ed9290-4cf1-53a4-b459-5c63440607db@muc-cal
-DTSTAMP:20261210T074747Z
-DTSTART;TZID=Europe/Berlin:20261210T190000
-DTEND;TZID=Europe/Berlin:20261210T210000
-SUMMARY:Die Räuber – Erstes internationales Schlachthoftheater (öffentl
- iche Fotoprobe)
-LOCATION:Münchner Volkstheater\, Bühne 2\, Tumblingerstraße 29\, Münche
- n
-DESCRIPTION:Lorenz Nolting und Sofie Boiten bearbeiten Schiller im Hinblick
-  auf Protest\, Radikalisierung und Generationskonflikte. Publikum möglich
- erweise auf Stückfotos sichtbar.\nPreis: Preis nicht feststellbar\nTicket
- verfügbarkeit trotz Recherche nicht feststellbar: Theater meldet Restkart
- en\; verlinkter Münchenticket-Shop nicht abrufbar.\nEndzeit geschätzt.\n
- https://www.muenchner-volkstheater.de/programm/schauspiel/die-raeuber-erst
- es-internationales-schlachthoftheater
-URL:https://www.muenchner-volkstheater.de/programm/schauspiel/die-raeuber-e
- rstes-internationales-schlachthoftheater
+UID:20261218T200000-3@muc-cal
+DTSTAMP:20261217T105643Z
+DTSTART;TZID=Europe/Berlin:20261218T200000
+DTEND;TZID=Europe/Berlin:20261218T213000
+SUMMARY:Christofer Varner – Radikal Analog
+LOCATION:Einstein Kultur\, Halle 04\, München
+URL:https://www.einsteinkultur.de/event/radikal-analog/
+DESCRIPTION:Floreys Im Verzerrspiegelraum und Varners Komposition für Posa
+ une und Videoinstallation. 18 €\, ermäßigt 12 €.\nTicketverfügbarke
+ it trotz Recherche nicht feststellbar\nNur Abendkasse ohne Bestandsanzeige
+ .\nEndzeit geschätzt.\nhttps://www.einsteinkultur.de/event/radikal-analog
+ /
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Erinnerung: Die Räuber – Erstes internationales Schlachthoft
- heater (öffentliche Fotoprobe)
+DESCRIPTION:Erinnerung: Christofer Varner – Radikal Analog
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT2H
-DESCRIPTION:Erinnerung: Die Räuber – Erstes internationales Schlachthoft
- heater (öffentliche Fotoprobe)
+DESCRIPTION:Erinnerung: Christofer Varner – Radikal Analog
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:a6c3401d-8b2b-56d6-8c34-a5826050eab4@muc-cal
-DTSTAMP:20261210T074747Z
-DTSTART;TZID=Europe/Berlin:20261211T193000
-DTEND;TZID=Europe/Berlin:20261211T211500
-SUMMARY:Ein Volksfeind
-LOCATION:Münchner Volkstheater\, Bühne 1\, Tumblingerstraße 29\, Münche
- n
-DESCRIPTION:Sapir Heller führt Ibsens Konflikt zwischen Fakten\, wirtschaf
- tlichen Interessen und öffentlicher Meinung in eine Schleife konkurrieren
- der Wahrheitsversionen weiter.\nPreis: 15–43 € (Preisspanne)\nTicketve
- rfügbarkeit trotz Recherche nicht feststellbar: Theater nennt Restkarten
- \; kein verifizierter konkreter Saalbestand.\nhttps://www.muenchner-volkst
- heater.de/programm/schauspiel/ein-volksfeind?from=premieren
-URL:https://www.muenchner-volkstheater.de/programm/schauspiel/ein-volksfein
- d?from=premieren
+UID:20261219T120000-2@muc-cal
+DTSTAMP:20261217T105643Z
+DTSTART;TZID=Europe/Berlin:20261219T120000
+DTEND;TZID=Europe/Berlin:20261219T220000
+SUMMARY:Erster veganer Weihnachtsmarkt auf der Praterinsel
+LOCATION:Praterinsel\, München
+URL:https://this-is-vegan.com/event/veganer-weihnachtsmarkt-praterinsel-mue
+ nchen-2026/
+DESCRIPTION:Über 30 rein pflanzliche Stände. Kochvorführungen ohne gesic
+ herte Einzelzeiten.\nTicketverfügbarkeit trotz Recherche nicht feststellb
+ ar\nEintritt und Zugangsbedingungen nicht bestätigt. Kein konkreter Shop 
+ gefunden.\nhttps://this-is-vegan.com/event/veganer-weihnachtsmarkt-prateri
+ nsel-muenchen-2026/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Erinnerung: Ein Volksfeind
+DESCRIPTION:Erinnerung: Erster veganer Weihnachtsmarkt auf der Praterinsel
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT2H
-DESCRIPTION:Erinnerung: Ein Volksfeind
+DESCRIPTION:Erinnerung: Erster veganer Weihnachtsmarkt auf der Praterinsel
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:238088bf-305f-5eaf-92a7-c2e15e8b8e03@muc-cal
-DTSTAMP:20261210T074747Z
-DTSTART;TZID=Europe/Berlin:20261212T180000
-DTEND;TZID=Europe/Berlin:20261212T190000
-SUMMARY:IS THAT ALL THERE IS – Tabea Martin & SoundSisters Morocco
-LOCATION:schwere reiter\, Dachauer Straße 114a\, München
-DESCRIPTION:Drei Tänzer erforschen Einsamkeit\, Polarisierung\, Nähe und 
- Abhängigkeit. Konkrete choreografische Fragestellung statt reiner Erlebni
- sästhetik.\nPreis: 8–40 €\; regulär 23/25 € je Kategorie\nTicketve
- rfügbarkeit trotz Recherche nicht feststellbar: Tanztendenz und Rausgegan
- gen für diesen Termin geprüft\; kein verlässlicher Restbestand.\nhttps:
- //www.tanztendenz.de/de/tanzkalender/tabea-martin-soundsisters-morocco-is-
- that-all-there-is
-URL:https://www.tanztendenz.de/de/tanzkalender/tabea-martin-soundsisters-mo
- rocco-is-that-all-there-is
+UID:20261219T183000-4@muc-cal
+DTSTAMP:20261217T105643Z
+DTSTART;TZID=Europe/Berlin:20261219T183000
+DTEND;TZID=Europe/Berlin:20261219T190000
+SUMMARY:Radical Embrace
+LOCATION:schwere reiter Studio\, Dachauer Straße 114a\, München
+URL:https://schwerereiter.de/?tribe_events=rosalie-wanka-mayaan-liebman-sha
+ ron-aron-nowak-of-roaring-and-dripping
+DESCRIPTION:Wanka und Nowak untersuchen die Umarmung als Konfrontation. 10
+ –20 €.\nTicketverfügbarkeit trotz Recherche nicht feststellbar\nRausg
+ egangen zeigt keinen bestätigten Bestand.\nhttps://schwerereiter.de/?trib
+ e_events=rosalie-wanka-mayaan-liebman-sharon-aron-nowak-of-roaring-and-dri
+ pping
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Erinnerung: IS THAT ALL THERE IS – Tabea Martin & SoundSister
- s Morocco
+DESCRIPTION:Erinnerung: Radical Embrace
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT2H
-DESCRIPTION:Erinnerung: IS THAT ALL THERE IS – Tabea Martin & SoundSister
- s Morocco
+DESCRIPTION:Erinnerung: Radical Embrace
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:0a8d9acf-1097-5ed6-b619-adcde9f6f52d@muc-cal
-DTSTAMP:20261210T074747Z
-DTSTART;TZID=Europe/Berlin:20261212T193000
-DTEND;TZID=Europe/Berlin:20261212T213000
-SUMMARY:Echtzeitalter
-LOCATION:Münchner Volkstheater\, Bühne 1\, Tumblingerstraße 29\, Münche
- n
-DESCRIPTION:Jan Friedrichs Bühnenfassung des Buchpreisromans von Tonio Sch
- achinger: Kritik am elitären Bildungsbürgertum\, institutioneller Macht 
- und virtuellen Gegenwelten.\nPreis: bis 43 € laut Veranstaltungslisting
- \; genauer Preis nicht bestätigt\nTicketverfügbarkeit trotz Recherche ni
- cht feststellbar: offizieller Termin und Münchenticket-Listing\; direkter
-  Buchungslink nicht abrufbar.\nhttps://www.muenchner-volkstheater.de/progr
- amm/schauspiel/echtzeitalter
-URL:https://www.muenchner-volkstheater.de/programm/schauspiel/echtzeitalter
+UID:20261219T193000-5@muc-cal
+DTSTAMP:20261217T105643Z
+DTSTART;TZID=Europe/Berlin:20261219T193000
+DTEND;TZID=Europe/Berlin:20261219T200000
+SUMMARY:Radical Embrace
+LOCATION:schwere reiter Studio\, Dachauer Straße 114a\, München
+URL:https://schwerereiter.de/?tribe_events=rosalie-wanka-mayaan-liebman-sha
+ ron-radical-embrace
+DESCRIPTION:Wanka und Nowak untersuchen die Umarmung als Konfrontation. 10
+ –20 €.\nTicketverfügbarkeit trotz Recherche nicht feststellbar\nRausg
+ egangen zeigt keinen bestätigten Bestand.\nhttps://schwerereiter.de/?trib
+ e_events=rosalie-wanka-mayaan-liebman-sharon-radical-embrace
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Erinnerung: Echtzeitalter
+DESCRIPTION:Erinnerung: Radical Embrace
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT2H
-DESCRIPTION:Erinnerung: Echtzeitalter
+DESCRIPTION:Erinnerung: Radical Embrace
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:c033337e-561b-5464-9990-9c5247927ca5@muc-cal
-DTSTAMP:20261210T074747Z
-DTSTART;TZID=Europe/Berlin:20261212T200000
-DTEND;TZID=Europe/Berlin:20261212T213000
-SUMMARY:Ingeborg Bachmanns München – Nicola Bardola
-LOCATION:Optimal Records\, Kolosseumstraße 6\, München
-DESCRIPTION:Literaturgespräch auf Basis neu ausgewerteter\, teils unveröf
- fentlichter Briefe und Dokumente über Bachmanns Münchner Jahre. Ende 21:
- 30 laut LiteraturSeiten\, 22 Uhr laut in-muenchen.\nPreis: 8 €\nTicketve
- rfügbarkeit trotz Recherche nicht feststellbar: konkreter Eintrag bei Lit
- eraturSeiten\, kein öffentlich sichtbarer Kartenbestand.\nEndzeit geschä
- tzt.\nhttps://www.literaturseiten-muenchen.de/veranstaltungen/ingeborg-bac
- hmanns-muenchen-lesung-und-gespraech-mit-nicola-bardola/
-URL:https://www.literaturseiten-muenchen.de/veranstaltungen/ingeborg-bachma
- nns-muenchen-lesung-und-gespraech-mit-nicola-bardola/
+UID:20261219T200000-9@muc-cal
+DTSTAMP:20261217T105643Z
+DTSTART;TZID=Europe/Berlin:20261219T200000
+DTEND;TZID=Europe/Berlin:20261219T213000
+SUMMARY:Benjamin Truong – Ersatzverwandte (Premiere)
+LOCATION:HochX\, Entenbachstraße 37\, München
+URL:https://t.rausgegangen.de/tickets/benjamin-truong-ersatzverwandte
+DESCRIPTION:Schauspiel und Tanz über vietdeutsche Familiengeschichten. Reg
+ ulär 20 €\, Preisstufen 6–34 €.\nTicketverfügbarkeit trotz Recherc
+ he nicht feststellbar\nShop listet Preise und zeigt einen mehrdeutigen Feh
+ lerhinweis. Keine sichere Bestandsauskunft.\nhttps://t.rausgegangen.de/tic
+ kets/benjamin-truong-ersatzverwandte
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Erinnerung: Ingeborg Bachmanns München – Nicola Bardola
+DESCRIPTION:Erinnerung: Benjamin Truong – Ersatzverwandte (Premiere)
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT2H
-DESCRIPTION:Erinnerung: Ingeborg Bachmanns München – Nicola Bardola
+DESCRIPTION:Erinnerung: Benjamin Truong – Ersatzverwandte (Premiere)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:089bb421-e6a9-5d03-ac8a-e857b885d7b4@muc-cal
-DTSTAMP:20261210T074747Z
-DTSTART;TZID=Europe/Berlin:20261213T180000
-DTEND;TZID=Europe/Berlin:20261213T190000
-SUMMARY:IS THAT ALL THERE IS – Tabea Martin & SoundSisters Morocco
-LOCATION:schwere reiter\, Dachauer Straße 114a\, München
-DESCRIPTION:Choreografische Untersuchung von Einsamkeit\, Polarisierung\, N
- ähe und Selbstbestimmung.\nPreis: 8–40 €\; regulär 23/25 € je Kate
- gorie\nTicketverfügbarkeit trotz Recherche nicht feststellbar: Tanztenden
- z und Rausgegangen für diesen Termin geprüft\; kein verlässlicher Restb
- estand.\nhttps://www.tanztendenz.de/de/tanzkalender/tabea-martin-soundsist
- ers-morocco-is-that-all-there-is
-URL:https://www.tanztendenz.de/de/tanzkalender/tabea-martin-soundsisters-mo
- rocco-is-that-all-there-is
+UID:20261220T120000-2@muc-cal
+DTSTAMP:20261217T105643Z
+DTSTART;TZID=Europe/Berlin:20261220T120000
+DTEND;TZID=Europe/Berlin:20261220T200000
+SUMMARY:Erster veganer Weihnachtsmarkt auf der Praterinsel
+LOCATION:Praterinsel\, München
+URL:https://this-is-vegan.com/event/veganer-weihnachtsmarkt-praterinsel-mue
+ nchen-2026/
+DESCRIPTION:Über 30 rein pflanzliche Stände. Kochvorführungen ohne gesic
+ herte Einzelzeiten.\nTicketverfügbarkeit trotz Recherche nicht feststellb
+ ar\nEintritt und Zugangsbedingungen nicht bestätigt. Kein konkreter Shop 
+ gefunden.\nhttps://this-is-vegan.com/event/veganer-weihnachtsmarkt-prateri
+ nsel-muenchen-2026/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Erinnerung: IS THAT ALL THERE IS – Tabea Martin & SoundSister
- s Morocco
+DESCRIPTION:Erinnerung: Erster veganer Weihnachtsmarkt auf der Praterinsel
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT2H
-DESCRIPTION:Erinnerung: IS THAT ALL THERE IS – Tabea Martin & SoundSister
- s Morocco
+DESCRIPTION:Erinnerung: Erster veganer Weihnachtsmarkt auf der Praterinsel
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:8979c1fa-d9d0-55de-b7e9-ac0944eec9f0@muc-cal
-DTSTAMP:20261210T074747Z
-DTSTART;TZID=Europe/Berlin:20261214T171500
-DTEND;TZID=Europe/Berlin:20261214T184500
-SUMMARY:The Ultra-Orthodox and Israeli Democracy
-LOCATION:LMU\, Raum M014\, Geschwister-Scholl-Platz 1\, München
-DESCRIPTION:Kimmy Caplan und Ghilad Shenhav diskutieren das Verhältnis ult
- raorthodoxer Gemeinschaften zur israelischen Demokratie. Englisch.\nPreis:
-  Preis nicht ausgewiesen\nAnmeldeplätze trotz Recherche nicht feststellba
- r: verpflichtende Anmeldung laut LMU\, online oder telefonisch 089 2180 55
- 70\; kein sichtbarer Platzbestand.\nEndzeit geschätzt.\nhttps://www.gesch
- ichte.uni-muenchen.de/v_zentralkalender/gespraechsreihe-9-vortrag/index.ht
- ml
-URL:https://www.geschichte.uni-muenchen.de/v_zentralkalender/gespraechsreih
- e-9-vortrag/index.html
+UID:20261220T180000-10@muc-cal
+DTSTAMP:20261217T105643Z
+DTSTART;TZID=Europe/Berlin:20261220T180000
+DTEND;TZID=Europe/Berlin:20261220T203000
+SUMMARY:Benjamin Truong – Ersatzverwandte mit Nachgespräch
+LOCATION:HochX\, Entenbachstraße 37\, München
+URL:https://t.rausgegangen.de/tickets/benjamin-truong-ersatzverwandte-1
+DESCRIPTION:Schauspiel und Tanz über vietdeutsche Familiengeschichten. Reg
+ ulär 20 €\, Preisstufen 6–34 €.\nTicketverfügbarkeit trotz Recherc
+ he nicht feststellbar\nShop listet Preise und zeigt einen mehrdeutigen Feh
+ lerhinweis. Keine sichere Bestandsauskunft.\nhttps://t.rausgegangen.de/tic
+ kets/benjamin-truong-ersatzverwandte-1
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Erinnerung: The Ultra-Orthodox and Israeli Democracy
+DESCRIPTION:Erinnerung: Benjamin Truong – Ersatzverwandte mit Nachgesprä
+ ch
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT2H
-DESCRIPTION:Erinnerung: The Ultra-Orthodox and Israeli Democracy
+DESCRIPTION:Erinnerung: Benjamin Truong – Ersatzverwandte mit Nachgesprä
+ ch
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:d0ac2474-fc0b-5fdf-be6b-e7182f58bde6@muc-cal
-DTSTAMP:20261210T074747Z
-DTSTART;TZID=Europe/Berlin:20261214T190000
-DTEND;TZID=Europe/Berlin:20261214T203000
-SUMMARY:Die Kraft des freien Wortes – Volha Hapeyeva
-LOCATION:Literaturhaus\, Salvatorplatz 1\, München
-DESCRIPTION:Erste Verleihung des Thomas-Mann-Stipendiums an die belarussisc
- he Exilautorin\; Literatur\, Verfolgung\, Sprache und politische Freiheit.
- \nPreis: Eintritt frei mit Anmeldung\nAnmeldeplätze trotz Recherche nicht
-  feststellbar: Literaturhaus\, Anmeldung per E-Mail\; kein Platzbestand si
- chtbar.\nEndzeit geschätzt.\nhttps://www.literaturhaus-muenchen.de/verans
- taltung/die-kraft-des-freien-wortes/
-URL:https://www.literaturhaus-muenchen.de/veranstaltung/die-kraft-des-freie
- n-wortes/
+UID:20261221T200000-11@muc-cal
+DTSTAMP:20261217T105643Z
+DTSTART;TZID=Europe/Berlin:20261221T200000
+DTEND;TZID=Europe/Berlin:20261221T213000
+SUMMARY:Benjamin Truong – Ersatzverwandte
+LOCATION:HochX\, Entenbachstraße 37\, München
+URL:https://t.rausgegangen.de/tickets/benjamin-truong-ersatzverwandte-2
+DESCRIPTION:Schauspiel und Tanz über vietdeutsche Familiengeschichten. Reg
+ ulär 20 €\, Preisstufen 6–34 €.\nTicketverfügbarkeit trotz Recherc
+ he nicht feststellbar\nShop listet Preise und zeigt einen mehrdeutigen Feh
+ lerhinweis. Keine sichere Bestandsauskunft.\nhttps://t.rausgegangen.de/tic
+ kets/benjamin-truong-ersatzverwandte-2
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Erinnerung: Die Kraft des freien Wortes – Volha Hapeyeva
+DESCRIPTION:Erinnerung: Benjamin Truong – Ersatzverwandte
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT2H
-DESCRIPTION:Erinnerung: Die Kraft des freien Wortes – Volha Hapeyeva
+DESCRIPTION:Erinnerung: Benjamin Truong – Ersatzverwandte
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:78fa5ef9-1a8b-50b0-a000-f32b7da1625e@muc-cal
-DTSTAMP:20261210T074747Z
-DTSTART;TZID=Europe/Berlin:20261214T193000
-DTEND;TZID=Europe/Berlin:20261214T213000
-SUMMARY:Die Räuber – Erstes internationales Schlachthoftheater (öffentl
- iche Filmprobe)
-LOCATION:Münchner Volkstheater\, Bühne 2\, Tumblingerstraße 29\, Münche
- n
-DESCRIPTION:Einblick in die Erarbeitung von Schillers Drama als Untersuchun
- g radikaler Protestformen. Publikum möglicherweise im Trailer sichtbar.\n
- Preis: Preis nicht feststellbar\nTicketverfügbarkeit trotz Recherche nich
- t feststellbar: Theater nennt Karten\; Münchenticket-Shop nicht abrufbar.
- \nEndzeit geschätzt.\nhttps://www.muenchner-volkstheater.de/programm/scha
- uspiel/die-raeuber-erstes-internationales-schlachthoftheater
-URL:https://www.muenchner-volkstheater.de/programm/schauspiel/die-raeuber-e
- rstes-internationales-schlachthoftheater
+UID:20261222T190000-13@muc-cal
+DTSTAMP:20261217T105643Z
+DTSTART;TZID=Europe/Berlin:20261222T190000
+DTEND;TZID=Europe/Berlin:20261222T210000
+SUMMARY:Salon Luitpold – Was gibt uns Hoffnung?
+LOCATION:Café Luitpold\, Brienner Straße 11\, München
+URL:https://www.cafe-luitpold.de/produkt/salon-luitpold-was-gibt-uns-hoffnu
+ ng-u-a-mit-dr-elisabeht-sandmann-und-michael-bordt-sj-22-12-2026-19-uhr/
+DESCRIPTION:Mona Fuchs\, Elisabeth Sandmann\, Michael Bordt und Florian Wie
+ gand. Tischgespräche mit Rückfragen ans Podium. 6–52 €.\nTicketverf
+ ügbarkeit trotz Recherche nicht feststellbar\nShop zeigt keine Bestände 
+ der Ticketvarianten.\nEndzeit geschätzt.\nhttps://www.cafe-luitpold.de/pr
+ odukt/salon-luitpold-was-gibt-uns-hoffnung-u-a-mit-dr-elisabeht-sandmann-u
+ nd-michael-bordt-sj-22-12-2026-19-uhr/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Erinnerung: Die Räuber – Erstes internationales Schlachthoft
- heater (öffentliche Filmprobe)
+DESCRIPTION:Erinnerung: Salon Luitpold – Was gibt uns Hoffnung?
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT2H
-DESCRIPTION:Erinnerung: Die Räuber – Erstes internationales Schlachthoft
- heater (öffentliche Filmprobe)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:c7958033-81d2-530f-be05-884fa7b1a451@muc-cal
-DTSTAMP:20261210T074747Z
-DTSTART;TZID=Europe/Berlin:20261215T170000
-DTEND;TZID=Europe/Berlin:20261215T183000
-SUMMARY:Wie KI die Wildtierforschung verändert
-LOCATION:TUM Think Tank\, Richard-Wagner-Straße 1\, München
-DESCRIPTION:Anthropologin Emily M. Wanderer über die Folgen von Tracking u
- nd KI-Daten für Wissenschaft\, Tiere und menschliche Entscheidungen. Engl
- isch.\nPreis: Eintritt frei\nEintritt frei laut AHA\; öffentliche Veranst
- altung laut TUM. Keine Anmeldung auf den beiden Terminseiten ausgewiesen.
- \nhttps://www.tum.de/aktuelles/veranstaltungen/details/wie-ki-die-wildtier
- forschung-veraendert
-URL:https://www.tum.de/aktuelles/veranstaltungen/details/wie-ki-die-wildtie
- rforschung-veraendert
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:Erinnerung: Wie KI die Wildtierforschung verändert
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT2H
-DESCRIPTION:Erinnerung: Wie KI die Wildtierforschung verändert
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:bde352a3-e963-5f76-bab0-08427c3b73a8@muc-cal
-DTSTAMP:20261210T074747Z
-DTSTART;TZID=Europe/Berlin:20261216T190000
-DTEND;TZID=Europe/Berlin:20261216T203000
-SUMMARY:Grün über alles? Vom Süden lernen!
-LOCATION:Bayerische Akademie der Schönen Künste\, Max-Joseph-Platz 3\, M
- ünchen
-DESCRIPTION:Thomas Auer über klimagerechte Architektur und Erkenntnisse au
- s dem Bauen in wärmeren Regionen.\nPreis: Eintritt frei\nKostenlose Platz
- karten ab 18 Uhr\; keine Voranmeldung ausgewiesen.\nEndzeit geschätzt.\nh
- ttps://www.badsk.de/veranstaltungen/2026/gr%C3%BCn-%C3%BCber-alles-vom-s%C
- 3%BCden-lernen
-URL:https://www.badsk.de/veranstaltungen/2026/gr%C3%BCn-%C3%BCber-alles-vom
- -s%C3%BCden-lernen
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:Erinnerung: Grün über alles? Vom Süden lernen!
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT2H
-DESCRIPTION:Erinnerung: Grün über alles? Vom Süden lernen!
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:af1160b2-8dfa-5f40-8084-a4d3c16a52c2@muc-cal
-DTSTAMP:20261210T074747Z
-DTSTART;TZID=Europe/Berlin:20261216T190000
-DTEND;TZID=Europe/Berlin:20261216T203000
-SUMMARY:VISION – Mut zur Möglichkeit
-LOCATION:Salon Luitpold\, Brienner Straße 11\, München
-DESCRIPTION:Nathalie Amiri\, Andrea Taubenböck und Reiner Anselm diskutier
- en gesellschaftliche Zukunftsgestaltung\, Zusammenhalt und Verantwortung.
- \nPreis: 6–52 € je Kategorie\nTicketverfügbarkeit trotz Recherche nic
- ht feststellbar: offizieller Produktshop zeigt Varianten und Warenkorb\; R
- estbestand nicht sichtbar.\nEndzeit geschätzt.\nhttps://www.cafe-luitpold
- .de/produkt/salon-luitpold-vision-mut-zur-moeglichkeit-welche-zukunft-woll
- en-wir-gestalten-mit-nathalie-amiri-andrea-taubenboeck-und-reiner-anselm-1
- 6-12-2026-19-uhr/
-URL:https://www.cafe-luitpold.de/produkt/salon-luitpold-vision-mut-zur-moeg
- lichkeit-welche-zukunft-wollen-wir-gestalten-mit-nathalie-amiri-andrea-tau
- benboeck-und-reiner-anselm-16-12-2026-19-uhr/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:Erinnerung: VISION – Mut zur Möglichkeit
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT2H
-DESCRIPTION:Erinnerung: VISION – Mut zur Möglichkeit
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:9876a402-78eb-54ce-9fbf-fa2cdd26ef90@muc-cal
-DTSTAMP:20261210T074747Z
-DTSTART;TZID=Europe/Berlin:20261216T190000
-DTEND;TZID=Europe/Berlin:20261216T224000
-SUMMARY:Mephisto
-LOCATION:Münchner Kammerspiele\, Schauspielhaus\, Maximilianstraße 26–2
- 8\, München
-DESCRIPTION:Jette Steckels Klaus-Mann-Inszenierung über Karriere\, Opportu
- nismus\, Kunstfreiheit und Verantwortung unter der Diktatur.\nPreis: ab 18
-  €\nTicketverfügbarkeit trotz Recherche nicht feststellbar: konkrete Sp
- ielplanseite mit Ticketlink\; Buchungsseite nicht abrufbar.\nhttps://www.m
- uenchner-kammerspiele.de/simple/programm/32919-mephisto
-URL:https://www.muenchner-kammerspiele.de/simple/programm/32919-mephisto
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:Erinnerung: Mephisto
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT2H
-DESCRIPTION:Erinnerung: Mephisto
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:b948874a-168c-515f-8310-762ad683f2d4@muc-cal
-DTSTAMP:20261210T074747Z
-DTSTART;TZID=Europe/Berlin:20261216T193000
-DTEND;TZID=Europe/Berlin:20261216T211500
-SUMMARY:Der blinde Passagier
-LOCATION:Münchner Volkstheater\, Bühne 1\, Tumblingerstraße 29\, Münche
- n
-DESCRIPTION:Adrian Figueroa inszeniert Maria Lazars wiederentdecktes Exildr
- ama über die Rettung eines verfolgten Arztes 1938. Einführung 19 Uhr.\nP
- reis: ab 15 € laut Veranstaltungseintrag\; genauer Preis nicht bestätig
- t\nTicketverfügbarkeit trotz Recherche nicht feststellbar: offizielle Ter
- minseite mit Kartenlink\; Münchenticket-Shop nicht abrufbar.\nhttps://www
- .muenchner-volkstheater.de/programm/schauspiel/der-blinde-passagier
-URL:https://www.muenchner-volkstheater.de/programm/schauspiel/der-blinde-pa
- ssagier
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:Erinnerung: Der blinde Passagier
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT2H
-DESCRIPTION:Erinnerung: Der blinde Passagier
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:64a20c06-7da1-5903-9fa9-3be429e68730@muc-cal
-DTSTAMP:20261210T074747Z
-DTSTART;TZID=Europe/Berlin:20261216T200000
-DTEND;TZID=Europe/Berlin:20261216T233000
-SUMMARY:Sound and Experiment – SAE002 Release
-LOCATION:Import Export\, Schwere-Reiter-Straße 2h\, München
-DESCRIPTION:Florian Heckers AdBK-Programm: CD mit 99 Werken zu je 54 Sekund
- en als Kompositionsvorgabe\; neue Arbeiten zu elektromagnetischen Feldern
- \, Klangmodellen und computergestützter Komposition. Einlass 19:30\, Begi
- nn 20 Uhr.\nPreis: 15 € Spendenempfehlung\nTicketverfügbarkeit trotz Re
- cherche nicht feststellbar: offizielle Import-Export-Seite nennt Spende/Vo
- rverkauf/Abendkasse\, kein sichtbarer Restbestand.\nEndzeit geschätzt.\nh
- ttps://import-export.cc/event/sound-and-experiment-sae002-release/
-URL:https://import-export.cc/event/sound-and-experiment-sae002-release/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:Erinnerung: Sound and Experiment – SAE002 Release
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT2H
-DESCRIPTION:Erinnerung: Sound and Experiment – SAE002 Release
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:85fe0253-dbbb-56df-98ed-72a041fe3bd9@muc-cal
-DTSTAMP:20261210T074747Z
-DTSTART;TZID=Europe/Berlin:20261216T200000
-DTEND;TZID=Europe/Berlin:20261216T213000
-SUMMARY:MGNM Galeriekonzert – Peyee Chen\, Sopran
-LOCATION:Galerie Florian Sundheimer\, Odeonsplatz 16\, München
-DESCRIPTION:Substanzielle zeitgenössische Vokalmusik von Feldman\, Finniss
- y\, Walshe\, Saunders\, Pagh-Paan und weiteren Komponierenden\, darunter M
- aría Lihuen Sirvents Vara.\nPreis: 15 € / 10 € ermäßigt\, zzgl. 0\,
- 38 / 0\,25 €\nTicketverfügbarkeit trotz Recherche nicht feststellbar: k
- onkretes MGNM-Bestellformular mit regulären und ermäßigten Kategorien u
- nd Kassenfunktion\, aber kein verifizierter Restbestand.\nEndzeit geschät
- zt.\nhttps://www.mgnm.de/termine/peyee-chen-2026
-URL:https://www.mgnm.de/termine/peyee-chen-2026
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:Erinnerung: MGNM Galeriekonzert – Peyee Chen\, Sopran
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT2H
-DESCRIPTION:Erinnerung: MGNM Galeriekonzert – Peyee Chen\, Sopran
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:81831745-af0a-5fec-8ac4-6fcdef51495b@muc-cal
-DTSTAMP:20261210T074747Z
-DTSTART;TZID=Europe/Berlin:20261216T200000
-DTEND;TZID=Europe/Berlin:20261216T220000
-SUMMARY:Die Räuber – Erstes internationales Schlachthoftheater (Premiere
- )
-LOCATION:Münchner Volkstheater\, Bühne 2\, Tumblingerstraße 29\, Münche
- n
-DESCRIPTION:Uraufführung der Schiller-Bearbeitung von Lorenz Nolting und S
- ofie Boiten über Protest\, Radikalisierung und ideologische Generationsgr
- äben.\nPreis: Preis nicht feststellbar\nTicketverfügbarkeit trotz Recher
- che nicht feststellbar: Theater meldet Restkarten\; Münchenticket-Shop ni
- cht abrufbar.\nEndzeit geschätzt.\nhttps://www.muenchner-volkstheater.de/
- programm/schauspiel/die-raeuber-erstes-internationales-schlachthoftheater
-URL:https://www.muenchner-volkstheater.de/programm/schauspiel/die-raeuber-e
- rstes-internationales-schlachthoftheater
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:Erinnerung: Die Räuber – Erstes internationales Schlachthoft
- heater (Premiere)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT2H
-DESCRIPTION:Erinnerung: Die Räuber – Erstes internationales Schlachthoft
- heater (Premiere)
+DESCRIPTION:Erinnerung: Salon Luitpold – Was gibt uns Hoffnung?
 END:VALARM
 END:VEVENT
 END:VCALENDAR
