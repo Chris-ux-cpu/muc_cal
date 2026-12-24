@@ -1,318 +1,378 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Muc Cal//Kulturtipps//DE
+PRODID:-//Muenchen Kulturtipps//Kuratierte Wochenauswahl//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:München Kulturtipps 24.–30.12.2026
+X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VTIMEZONE
 TZID:Europe/Berlin
+X-LIC-LOCATION:Europe/Berlin
 BEGIN:DAYLIGHT
-DTSTART:19700329T020000
+DTSTART:19960331T020000
 TZOFFSETFROM:+0100
 TZOFFSETTO:+0200
+TZNAME:CEST
 RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
 END:DAYLIGHT
 BEGIN:STANDARD
-DTSTART:19701025T030000
+DTSTART:19961027T030000
 TZOFFSETFROM:+0200
 TZOFFSETTO:+0100
+TZNAME:CET
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:20261217T190000-0@muc-cal
-DTSTAMP:20261217T105643Z
-DTSTART;TZID=Europe/Berlin:20261217T190000
-DTEND;TZID=Europe/Berlin:20261217T203000
-SUMMARY:Preis des NS-Dokumentationszentrums – keine.erinnerungskultur
-LOCATION:NS-Dokumentationszentrum München\, Max-Mannheimer-Platz 1
-URL:https://ru.muenchen.de/2026/239/Preis-des-NS-Dokumentationszentrums-202
- 6-127472
-DESCRIPTION:Susanne Siegerts Arbeit über einzelne Verfolgte des NS-Regimes
- .\nEintritt frei\nKeine Anmeldung möglich.\nEndzeit geschätzt.\nhttps://
- ru.muenchen.de/2026/239/Preis-des-NS-Dokumentationszentrums-2026-127472
+UID:e6466e93-a5f0-5765-ba90-9458a46adedf@muc-cal.chris-ux-cpu
+DTSTAMP:20261224T111611Z
+DTSTART;TZID=Europe/Berlin:20261225T190000
+DTEND;TZID=Europe/Berlin:20261225T203000
+SUMMARY:Reigen. Variationen
+LOCATION:Marstall\, München
+DESCRIPTION:Anja Hilling verlegt Schnitzlers zehn Begegnungen in den Englis
+ chen Garten und untersucht\, was Nähe zwischen Fremden ermöglicht.\n\nPr
+ eis: 33 €\n\nZugang / Verfügbarkeit: Ticketverfügbarkeit trotz Recherc
+ he nicht feststellbar\n\nPrüfung: Der Spielplan nennt Karten\, der Shop m
+ eldet eine abgelaufene Sitzung.\n\nZuletzt geprüft: 2026-12-24T11:15:57.9
+ 66Z\n\nBuchung / Anmeldung: https://tickets.staatstheater.bayern/rth.websh
+ op/webticket/selectseat?eventId=43331\n\nVeranstaltungslink: https://www.r
+ esidenztheater.de/stuecke/detail/reigen-variationen
+URL:https://www.residenztheater.de/stuecke/detail/reigen-variationen
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Erinnerung: Preis des NS-Dokumentationszentrums – keine.erinn
- erungskultur
+DESCRIPTION:Erinnerung: Reigen. Variationen
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT2H
-DESCRIPTION:Erinnerung: Preis des NS-Dokumentationszentrums – keine.erinn
- erungskultur
+DESCRIPTION:Erinnerung: Reigen. Variationen
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261217T190000-1@muc-cal
-DTSTAMP:20261217T105643Z
-DTSTART;TZID=Europe/Berlin:20261217T190000
-DTEND;TZID=Europe/Berlin:20261217T210000
-SUMMARY:Yellow Carpet – Roenneberg und Roller im Gespräch mit Steinbichl
- er
-LOCATION:Bayerische Akademie der Schönen Künste\, Max-Joseph-Platz 3\, M
- ünchen
-URL:https://www.badsk.de/veranstaltungen/2026/yellow-carpet-0
-DESCRIPTION:Filmvorführung und Werkgespräch.\nEintritt frei\nPlatzkarten 
- ab 18 Uhr am Haupteingang. Keine Anmeldung.\nEndzeit geschätzt.\nhttps://
- www.badsk.de/veranstaltungen/2026/yellow-carpet-0
+UID:b0a0ef35-c77c-5681-b4f8-d5e8163a8086@muc-cal.chris-ux-cpu
+DTSTAMP:20261224T111611Z
+DTSTART;TZID=Europe/Berlin:20261225T193000
+DTEND;TZID=Europe/Berlin:20261225T213000
+SUMMARY:Echtzeitalter
+LOCATION:Volkstheater\, Bühne 1\, München
+DESCRIPTION:Tonio Schachingers Roman über die widersprüchlichen Regeln vo
+ n Elitegymnasium und kompetitivem Computerspiel.\n\nPreis: 15–43 €\n\n
+ Zugang / Verfügbarkeit: Tickets verfügbar\n\nZuletzt geprüft: 2026-12-2
+ 4T11:15:58.286Z\n\nBuchung / Anmeldung: https://tickets.muenchenticket.net
+ /shop/215/link/event/452760\n\nVeranstaltungslink: https://www.muenchner-v
+ olkstheater.de/programm/schauspiel/echtzeitalter
+URL:https://www.muenchner-volkstheater.de/programm/schauspiel/echtzeitalter
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Erinnerung: Yellow Carpet – Roenneberg und Roller im Gespräc
- h mit Steinbichler
+DESCRIPTION:Erinnerung: Echtzeitalter
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT2H
-DESCRIPTION:Erinnerung: Yellow Carpet – Roenneberg und Roller im Gespräc
- h mit Steinbichler
+DESCRIPTION:Erinnerung: Echtzeitalter
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261218T170000-2@muc-cal
-DTSTAMP:20261217T105643Z
-DTSTART;TZID=Europe/Berlin:20261218T170000
-DTEND;TZID=Europe/Berlin:20261218T220000
-SUMMARY:Erster veganer Weihnachtsmarkt auf der Praterinsel
-LOCATION:Praterinsel\, München
-URL:https://this-is-vegan.com/event/veganer-weihnachtsmarkt-praterinsel-mue
- nchen-2026/
-DESCRIPTION:Über 30 rein pflanzliche Stände. Kochvorführungen ohne gesic
- herte Einzelzeiten.\nTicketverfügbarkeit trotz Recherche nicht feststellb
- ar\nEintritt und Zugangsbedingungen nicht bestätigt. Kein konkreter Shop 
- gefunden.\nhttps://this-is-vegan.com/event/veganer-weihnachtsmarkt-prateri
- nsel-muenchen-2026/
+UID:30012dc5-8334-53ad-8fb5-d62a46ae9916@muc-cal.chris-ux-cpu
+DTSTAMP:20261224T111611Z
+DTSTART;TZID=Europe/Berlin:20261225T200000
+DTEND;TZID=Europe/Berlin:20261225T214500
+SUMMARY:Jugend ohne Gott
+LOCATION:Kammerspiele\, Schauspielhaus\, München
+DESCRIPTION:Horváths Roman über Anpassung in einer autoritären Schule tr
+ ifft auf neue Szenen von Anne Habermehl.\n\nPreis: 15 € im Shop\n\nZugan
+ g / Verfügbarkeit: Tickets verfügbar\n\nZuletzt geprüft: 2026-12-24T11:
+ 15:57.830Z\n\nBuchung / Anmeldung: https://tickets.muenchner-kammerspiele.
+ de/de/buyingflow/tickets/16482/46387\n\nVeranstaltungslink: https://www.mu
+ enchner-kammerspiele.de/de/programm/51771-jugend-ohne-gott?activity=54632
+URL:https://www.muenchner-kammerspiele.de/de/programm/51771-jugend-ohne-got
+ t?activity=54632
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Erinnerung: Erster veganer Weihnachtsmarkt auf der Praterinsel
+DESCRIPTION:Erinnerung: Jugend ohne Gott
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT2H
-DESCRIPTION:Erinnerung: Erster veganer Weihnachtsmarkt auf der Praterinsel
+DESCRIPTION:Erinnerung: Jugend ohne Gott
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261218T200000-3@muc-cal
-DTSTAMP:20261217T105643Z
-DTSTART;TZID=Europe/Berlin:20261218T200000
-DTEND;TZID=Europe/Berlin:20261218T213000
-SUMMARY:Christofer Varner – Radikal Analog
-LOCATION:Einstein Kultur\, Halle 04\, München
-URL:https://www.einsteinkultur.de/event/radikal-analog/
-DESCRIPTION:Floreys Im Verzerrspiegelraum und Varners Komposition für Posa
- une und Videoinstallation. 18 €\, ermäßigt 12 €.\nTicketverfügbarke
- it trotz Recherche nicht feststellbar\nNur Abendkasse ohne Bestandsanzeige
- .\nEndzeit geschätzt.\nhttps://www.einsteinkultur.de/event/radikal-analog
- /
+UID:b947d193-7f77-5430-916f-d68351b33bf4@muc-cal.chris-ux-cpu
+DTSTAMP:20261224T111611Z
+DTSTART;TZID=Europe/Berlin:20261226T180000
+DTEND;TZID=Europe/Berlin:20261226T200000
+SUMMARY:Danton
+LOCATION:Kammerspiele\, Schauspielhaus\, München
+DESCRIPTION:Post Paradies und das inklusive Ensemble verbinden Büchners Re
+ volution mit drei historischen Wendepunkten zum 100. Jubiläum des Hauses 
+ an der Maximilianstraße.\n\nPreis: 15 € im Shop\n\nZugang / Verfügbark
+ eit: Tickets verfügbar\n\nZuletzt geprüft: 2026-12-24T11:15:58.000Z\n\nB
+ uchung / Anmeldung: https://tickets.muenchner-kammerspiele.de/de/buyingflo
+ w/tickets/16481/46412\n\nVeranstaltungslink: https://www.muenchner-kammers
+ piele.de/de/programm/51507-danton
+URL:https://www.muenchner-kammerspiele.de/de/programm/51507-danton
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Erinnerung: Christofer Varner – Radikal Analog
+DESCRIPTION:Erinnerung: Danton
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT2H
-DESCRIPTION:Erinnerung: Christofer Varner – Radikal Analog
+DESCRIPTION:Erinnerung: Danton
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261219T120000-2@muc-cal
-DTSTAMP:20261217T105643Z
-DTSTART;TZID=Europe/Berlin:20261219T120000
-DTEND;TZID=Europe/Berlin:20261219T220000
-SUMMARY:Erster veganer Weihnachtsmarkt auf der Praterinsel
-LOCATION:Praterinsel\, München
-URL:https://this-is-vegan.com/event/veganer-weihnachtsmarkt-praterinsel-mue
- nchen-2026/
-DESCRIPTION:Über 30 rein pflanzliche Stände. Kochvorführungen ohne gesic
- herte Einzelzeiten.\nTicketverfügbarkeit trotz Recherche nicht feststellb
- ar\nEintritt und Zugangsbedingungen nicht bestätigt. Kein konkreter Shop 
- gefunden.\nhttps://this-is-vegan.com/event/veganer-weihnachtsmarkt-prateri
- nsel-muenchen-2026/
+UID:b20b3721-f51f-5af4-afe2-5036215a08ad@muc-cal.chris-ux-cpu
+DTSTAMP:20261224T111611Z
+DTSTART;TZID=Europe/Berlin:20261226T193000
+DTEND;TZID=Europe/Berlin:20261226T211500
+SUMMARY:Der blinde Passagier
+LOCATION:Volkstheater\, Bühne 1\, München
+DESCRIPTION:Maria Lazars Drama über eine Schiffsbesatzung\, die 1938 entsc
+ heiden muss\, ob sie einem verfolgten jüdischen Arzt hilft.\n\nPreis: 15
+ –43 €\n\nZugang / Verfügbarkeit: Tickets verfügbar\n\nZuletzt geprü
+ ft: 2026-12-24T11:15:57.826Z\n\nBuchung / Anmeldung: https://tickets.muenc
+ henticket.net/shop/215/link/event/452599\n\nVeranstaltungslink: https://ww
+ w.muenchner-volkstheater.de/programm/schauspiel/der-blinde-passagier
+URL:https://www.muenchner-volkstheater.de/programm/schauspiel/der-blinde-pa
+ ssagier
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Erinnerung: Erster veganer Weihnachtsmarkt auf der Praterinsel
+DESCRIPTION:Erinnerung: Der blinde Passagier
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT2H
-DESCRIPTION:Erinnerung: Erster veganer Weihnachtsmarkt auf der Praterinsel
+DESCRIPTION:Erinnerung: Der blinde Passagier
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261219T183000-4@muc-cal
-DTSTAMP:20261217T105643Z
-DTSTART;TZID=Europe/Berlin:20261219T183000
-DTEND;TZID=Europe/Berlin:20261219T190000
-SUMMARY:Radical Embrace
-LOCATION:schwere reiter Studio\, Dachauer Straße 114a\, München
-URL:https://schwerereiter.de/?tribe_events=rosalie-wanka-mayaan-liebman-sha
- ron-aron-nowak-of-roaring-and-dripping
-DESCRIPTION:Wanka und Nowak untersuchen die Umarmung als Konfrontation. 10
- –20 €.\nTicketverfügbarkeit trotz Recherche nicht feststellbar\nRausg
- egangen zeigt keinen bestätigten Bestand.\nhttps://schwerereiter.de/?trib
- e_events=rosalie-wanka-mayaan-liebman-sharon-aron-nowak-of-roaring-and-dri
- pping
+UID:4a9057a6-841e-55b4-b3df-bd2c076cf172@muc-cal.chris-ux-cpu
+DTSTAMP:20261224T111611Z
+DTSTART;TZID=Europe/Berlin:20261226T200000
+DTEND;TZID=Europe/Berlin:20261226T215000
+SUMMARY:Die Räuber – Erstes internationales Schlachthoftheater
+LOCATION:Volkstheater\, Bühne 2\, München
+DESCRIPTION:Boiten und Nolting lesen Schillers Familienkonflikt als Untersu
+ chung heutiger Protestbewegungen und politischer Radikalisierung.\n\nPreis
+ : 15–31 €\n\nZugang / Verfügbarkeit: Tickets verfügbar – nur wenig
+ e Restplätze\n\nZuletzt geprüft: 2026-12-24T11:15:57.856Z\n\nBuchung / A
+ nmeldung: https://tickets.muenchenticket.net/shop/215/link/event/452591\n
+ \nVeranstaltungslink: https://www.muenchner-volkstheater.de/programm/schau
+ spiel/die-raeuber-erstes-internationales-schlachthoftheater
+URL:https://www.muenchner-volkstheater.de/programm/schauspiel/die-raeuber-e
+ rstes-internationales-schlachthoftheater
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Erinnerung: Radical Embrace
+DESCRIPTION:Erinnerung: Die Räuber – Erstes internationales Schlachthoft
+ heater
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT2H
-DESCRIPTION:Erinnerung: Radical Embrace
+DESCRIPTION:Erinnerung: Die Räuber – Erstes internationales Schlachthoft
+ heater
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261219T193000-5@muc-cal
-DTSTAMP:20261217T105643Z
-DTSTART;TZID=Europe/Berlin:20261219T193000
-DTEND;TZID=Europe/Berlin:20261219T200000
-SUMMARY:Radical Embrace
-LOCATION:schwere reiter Studio\, Dachauer Straße 114a\, München
-URL:https://schwerereiter.de/?tribe_events=rosalie-wanka-mayaan-liebman-sha
- ron-radical-embrace
-DESCRIPTION:Wanka und Nowak untersuchen die Umarmung als Konfrontation. 10
- –20 €.\nTicketverfügbarkeit trotz Recherche nicht feststellbar\nRausg
- egangen zeigt keinen bestätigten Bestand.\nhttps://schwerereiter.de/?trib
- e_events=rosalie-wanka-mayaan-liebman-sharon-radical-embrace
+UID:648bad80-5b67-5a09-bcda-36f016fd1c2d@muc-cal.chris-ux-cpu
+DTSTAMP:20261224T111611Z
+DTSTART;TZID=Europe/Berlin:20261227T190000
+DTEND;TZID=Europe/Berlin:20261227T202500
+SUMMARY:Die Gewehre der Frau Carrar / Würgendes Blei
+LOCATION:Marstall\, München
+DESCRIPTION:Brecht und Björn SC Deigner über Neutralität im Krieg. Ende 
+ laut Tagesplan\, die Werkseite nennt zehn Minuten mehr.\n\nPreis: 33 €\n
+ \nZugang / Verfügbarkeit: Ticketverfügbarkeit trotz Recherche nicht fest
+ stellbar\n\nPrüfung: Der Spielplan nennt Karten\, der Shop meldet eine ab
+ gelaufene Sitzung.\n\nZuletzt geprüft: 2026-12-24T11:15:57.876Z\n\nBuchun
+ g / Anmeldung: https://tickets.staatstheater.bayern/rth.webshop/webticket/
+ selectseat?eventId=43333\n\nVeranstaltungslink: https://www.residenztheate
+ r.de/stuecke/detail/die-gewehre-der-frau-carrar-wuergendes-blei
+URL:https://www.residenztheater.de/stuecke/detail/die-gewehre-der-frau-carr
+ ar-wuergendes-blei
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Erinnerung: Radical Embrace
+DESCRIPTION:Erinnerung: Die Gewehre der Frau Carrar / Würgendes Blei
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT2H
-DESCRIPTION:Erinnerung: Radical Embrace
+DESCRIPTION:Erinnerung: Die Gewehre der Frau Carrar / Würgendes Blei
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261219T200000-9@muc-cal
-DTSTAMP:20261217T105643Z
-DTSTART;TZID=Europe/Berlin:20261219T200000
-DTEND;TZID=Europe/Berlin:20261219T213000
-SUMMARY:Benjamin Truong – Ersatzverwandte (Premiere)
-LOCATION:HochX\, Entenbachstraße 37\, München
-URL:https://t.rausgegangen.de/tickets/benjamin-truong-ersatzverwandte
-DESCRIPTION:Schauspiel und Tanz über vietdeutsche Familiengeschichten. Reg
- ulär 20 €\, Preisstufen 6–34 €.\nTicketverfügbarkeit trotz Recherc
- he nicht feststellbar\nShop listet Preise und zeigt einen mehrdeutigen Feh
- lerhinweis. Keine sichere Bestandsauskunft.\nhttps://t.rausgegangen.de/tic
- kets/benjamin-truong-ersatzverwandte
+UID:649774a2-f286-5581-ba57-1bbba12f9b94@muc-cal.chris-ux-cpu
+DTSTAMP:20261224T111611Z
+DTSTART;TZID=Europe/Berlin:20261229T193000
+DTEND;TZID=Europe/Berlin:20261229T211200
+SUMMARY:Crescendo – #MakeMusicNotWar
+LOCATION:Kino Breitwand\, Kino 3\, Gauting
+DESCRIPTION:Abschluss der Reihe Grenzen. Dror Zahavis Spielfilm untersucht 
+ die politischen Konflikte in einem israelisch-palästinensischen Jugendorc
+ hester.\n\nPreis: 12 €\, ermäßigt 11 €\n\nZugang / Verfügbarkeit: T
+ ickets verfügbar\n\nZuletzt geprüft: 2026-12-24T11:15:57.936Z\n\nBuchung
+  / Anmeldung: https://iframe.cineorder.breitwand.com/landingpage?center=A1
+ 200000014QYNKXPD&language=de&page=seatingplan&performance=1A765000023QYNKX
+ PD\n\nVeranstaltungslink: https://bosco-gauting.de/veranstaltungen/crescen
+ do-makemusicnotwar\n\nEndzeit geschätzt\; keine verlässlich veröffentli
+ chte Endzeit gefunden.
+URL:https://bosco-gauting.de/veranstaltungen/crescendo-makemusicnotwar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Erinnerung: Benjamin Truong – Ersatzverwandte (Premiere)
+DESCRIPTION:Erinnerung: Crescendo – #MakeMusicNotWar
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT2H
-DESCRIPTION:Erinnerung: Benjamin Truong – Ersatzverwandte (Premiere)
+DESCRIPTION:Erinnerung: Crescendo – #MakeMusicNotWar
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261220T120000-2@muc-cal
-DTSTAMP:20261217T105643Z
-DTSTART;TZID=Europe/Berlin:20261220T120000
-DTEND;TZID=Europe/Berlin:20261220T200000
-SUMMARY:Erster veganer Weihnachtsmarkt auf der Praterinsel
-LOCATION:Praterinsel\, München
-URL:https://this-is-vegan.com/event/veganer-weihnachtsmarkt-praterinsel-mue
- nchen-2026/
-DESCRIPTION:Über 30 rein pflanzliche Stände. Kochvorführungen ohne gesic
- herte Einzelzeiten.\nTicketverfügbarkeit trotz Recherche nicht feststellb
- ar\nEintritt und Zugangsbedingungen nicht bestätigt. Kein konkreter Shop 
- gefunden.\nhttps://this-is-vegan.com/event/veganer-weihnachtsmarkt-prateri
- nsel-muenchen-2026/
+UID:542b7fd1-33b9-5d03-97f5-0e6834828b88@muc-cal.chris-ux-cpu
+DTSTAMP:20261224T111611Z
+DTSTART;TZID=Europe/Berlin:20261229T200000
+DTEND;TZID=Europe/Berlin:20261229T223000
+SUMMARY:Lach- und Schießgesellschaft – Satirischer Jahresrückblick 2026
+LOCATION:Theater Drehleier\, München
+DESCRIPTION:Das gesamte Ensemble rekonstruiert das politische Jahr in Pamph
+ leten\, Reimen und Parodien.\n\nPreis: 35 €\, ermäßigt 29 €\n\nZugan
+ g / Verfügbarkeit: Tickets verfügbar\n\nZuletzt geprüft: 2026-12-24T11:
+ 15:58.147Z\n\nBuchung / Anmeldung: https://tickets.muenchenticket.de/shop/
+ 250/link/event/451192\n\nVeranstaltungslink: https://www.theater-drehleier
+ .de/programm/event/20261229_muenchner_lach_und_schiessgesellschaft__satiri
+ scher_jahresrueckblick_2026\n\nEndzeit geschätzt\; keine verlässlich ver
+ öffentlichte Endzeit gefunden.
+URL:https://www.theater-drehleier.de/programm/event/20261229_muenchner_lach
+ _und_schiessgesellschaft__satirischer_jahresrueckblick_2026
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Erinnerung: Erster veganer Weihnachtsmarkt auf der Praterinsel
+DESCRIPTION:Erinnerung: Lach- und Schießgesellschaft – Satirischer Jahre
+ srückblick 2026
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT2H
-DESCRIPTION:Erinnerung: Erster veganer Weihnachtsmarkt auf der Praterinsel
+DESCRIPTION:Erinnerung: Lach- und Schießgesellschaft – Satirischer Jahre
+ srückblick 2026
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261220T180000-10@muc-cal
-DTSTAMP:20261217T105643Z
-DTSTART;TZID=Europe/Berlin:20261220T180000
-DTEND;TZID=Europe/Berlin:20261220T203000
-SUMMARY:Benjamin Truong – Ersatzverwandte mit Nachgespräch
-LOCATION:HochX\, Entenbachstraße 37\, München
-URL:https://t.rausgegangen.de/tickets/benjamin-truong-ersatzverwandte-1
-DESCRIPTION:Schauspiel und Tanz über vietdeutsche Familiengeschichten. Reg
- ulär 20 €\, Preisstufen 6–34 €.\nTicketverfügbarkeit trotz Recherc
- he nicht feststellbar\nShop listet Preise und zeigt einen mehrdeutigen Feh
- lerhinweis. Keine sichere Bestandsauskunft.\nhttps://t.rausgegangen.de/tic
- kets/benjamin-truong-ersatzverwandte-1
+UID:c2c05100-f296-50dd-b33f-2a039d34bf4c@muc-cal.chris-ux-cpu
+DTSTAMP:20261224T111611Z
+DTSTART;TZID=Europe/Berlin:20261230T190000
+DTEND;TZID=Europe/Berlin:20261230T224000
+SUMMARY:Mephisto
+LOCATION:Kammerspiele\, Schauspielhaus\, München
+DESCRIPTION:Jette Steckel inszeniert Klaus Manns Roman über Karriere und A
+ npassung im NS-Kulturbetrieb. Einführung ab 18:30 Uhr.\n\nPreis: 20–60 
+ € im Shop\n\nZugang / Verfügbarkeit: Tickets verfügbar\n\nZuletzt gepr
+ üft: 2026-12-24T11:15:58.160Z\n\nBuchung / Anmeldung: https://tickets.mue
+ nchner-kammerspiele.de/de/buyingflow/tickets/14137/46405\n\nVeranstaltungs
+ link: https://www.muenchner-kammerspiele.de/de/programm/32919-mephisto?act
+ ivity=54642
+URL:https://www.muenchner-kammerspiele.de/de/programm/32919-mephisto?activi
+ ty=54642
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Erinnerung: Benjamin Truong – Ersatzverwandte mit Nachgesprä
- ch
+DESCRIPTION:Erinnerung: Mephisto
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT2H
-DESCRIPTION:Erinnerung: Benjamin Truong – Ersatzverwandte mit Nachgesprä
- ch
+DESCRIPTION:Erinnerung: Mephisto
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261221T200000-11@muc-cal
-DTSTAMP:20261217T105643Z
-DTSTART;TZID=Europe/Berlin:20261221T200000
-DTEND;TZID=Europe/Berlin:20261221T213000
-SUMMARY:Benjamin Truong – Ersatzverwandte
-LOCATION:HochX\, Entenbachstraße 37\, München
-URL:https://t.rausgegangen.de/tickets/benjamin-truong-ersatzverwandte-2
-DESCRIPTION:Schauspiel und Tanz über vietdeutsche Familiengeschichten. Reg
- ulär 20 €\, Preisstufen 6–34 €.\nTicketverfügbarkeit trotz Recherc
- he nicht feststellbar\nShop listet Preise und zeigt einen mehrdeutigen Feh
- lerhinweis. Keine sichere Bestandsauskunft.\nhttps://t.rausgegangen.de/tic
- kets/benjamin-truong-ersatzverwandte-2
+UID:42e513e3-70d3-5b54-8496-fe108127955e@muc-cal.chris-ux-cpu
+DTSTAMP:20261224T111611Z
+DTSTART;TZID=Europe/Berlin:20261230T200000
+DTEND;TZID=Europe/Berlin:20261230T215000
+SUMMARY:Die Räuber – Erstes internationales Schlachthoftheater
+LOCATION:Volkstheater\, Bühne 2\, München
+DESCRIPTION:Boiten und Nolting lesen Schillers Familienkonflikt als Untersu
+ chung heutiger Protestbewegungen und politischer Radikalisierung.\n\nPreis
+ : 15–31 €\n\nZugang / Verfügbarkeit: Tickets verfügbar\n\nZuletzt ge
+ prüft: 2026-12-24T11:15:57.838Z\n\nBuchung / Anmeldung: https://tickets.m
+ uenchenticket.net/shop/215/link/event/452593\n\nVeranstaltungslink: https:
+ //www.muenchner-volkstheater.de/programm/schauspiel/die-raeuber-erstes-int
+ ernationales-schlachthoftheater
+URL:https://www.muenchner-volkstheater.de/programm/schauspiel/die-raeuber-e
+ rstes-internationales-schlachthoftheater
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Erinnerung: Benjamin Truong – Ersatzverwandte
+DESCRIPTION:Erinnerung: Die Räuber – Erstes internationales Schlachthoft
+ heater
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT2H
-DESCRIPTION:Erinnerung: Benjamin Truong – Ersatzverwandte
+DESCRIPTION:Erinnerung: Die Räuber – Erstes internationales Schlachthoft
+ heater
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261222T190000-13@muc-cal
-DTSTAMP:20261217T105643Z
-DTSTART;TZID=Europe/Berlin:20261222T190000
-DTEND;TZID=Europe/Berlin:20261222T210000
-SUMMARY:Salon Luitpold – Was gibt uns Hoffnung?
-LOCATION:Café Luitpold\, Brienner Straße 11\, München
-URL:https://www.cafe-luitpold.de/produkt/salon-luitpold-was-gibt-uns-hoffnu
- ng-u-a-mit-dr-elisabeht-sandmann-und-michael-bordt-sj-22-12-2026-19-uhr/
-DESCRIPTION:Mona Fuchs\, Elisabeth Sandmann\, Michael Bordt und Florian Wie
- gand. Tischgespräche mit Rückfragen ans Podium. 6–52 €.\nTicketverf
- ügbarkeit trotz Recherche nicht feststellbar\nShop zeigt keine Bestände 
- der Ticketvarianten.\nEndzeit geschätzt.\nhttps://www.cafe-luitpold.de/pr
- odukt/salon-luitpold-was-gibt-uns-hoffnung-u-a-mit-dr-elisabeht-sandmann-u
- nd-michael-bordt-sj-22-12-2026-19-uhr/
+UID:96ed4cd7-3088-5355-aca7-fde0372e6fdc@muc-cal.chris-ux-cpu
+DTSTAMP:20261224T111611Z
+DTSTART;TZID=Europe/Berlin:20261230T200000
+DTEND;TZID=Europe/Berlin:20261230T212500
+SUMMARY:Ein sanfter Tod
+LOCATION:Marstall\, München
+DESCRIPTION:Simone de Beauvoir untersucht am Sterbebett ihrer Mutter das Ve
+ rhältnis zwischen familiärer Distanz und Trauer.\n\nPreis: 33 €\n\nZug
+ ang / Verfügbarkeit: Ticketverfügbarkeit trotz Recherche nicht feststell
+ bar\n\nPrüfung: Der Spielplan nennt Karten\, der Shop meldet eine abgelau
+ fene Sitzung.\n\nZuletzt geprüft: 2026-12-24T11:15:58.334Z\n\nBuchung / A
+ nmeldung: https://tickets.staatstheater.bayern/rth.webshop/webticket/selec
+ tseat?eventId=43299\n\nVeranstaltungslink: https://www.residenztheater.de/
+ stuecke/detail/ein-sanfter-tod
+URL:https://www.residenztheater.de/stuecke/detail/ein-sanfter-tod
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Erinnerung: Salon Luitpold – Was gibt uns Hoffnung?
+DESCRIPTION:Erinnerung: Ein sanfter Tod
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT2H
-DESCRIPTION:Erinnerung: Salon Luitpold – Was gibt uns Hoffnung?
+DESCRIPTION:Erinnerung: Ein sanfter Tod
 END:VALARM
 END:VEVENT
 END:VCALENDAR
